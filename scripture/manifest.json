@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "282ec81332356cb45fb414471de4f588e8339dcd0338cfa7ac3e0e559b3aafa5",
+  "integrity": "b3d4521f49fc83aa27602dc93674c6402cef6466ea28f24e3cf6d7623ffea618",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -201355,6 +201355,31 @@
       ],
       "record_hash": "2c86752ee3edd9c68d3aa45cfa5f1ab5ea8dff768f9655d73c9921b2d44642e9"
     },
+    "60de3363-d9fc-4137-ad60-dee9097b154b:he:7fc0ecfe52c8035b133e1aa41e5af073d2797a5cfe702c4d9f3fc9ff0e61ee2e:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "60de3363-d9fc-4137-ad60-dee9097b154b",
+      "locale": "he",
+      "content_hash": "7fc0ecfe52c8035b133e1aa41e5af073d2797a5cfe702c4d9f3fc9ff0e61ee2e",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "ca83fe29e6909bc08770389c",
+          "quote": "אל הפיליפים 4:11",
+          "before": "י להיות שבע רצון בכל מצב שבו אני נמצא — ",
+          "after": ".",
+          "spans": [
+            [
+              416,
+              432
+            ]
+          ],
+          "osis": "Phil.4.11",
+          "queries": [
+            "50 4:11"
+          ]
+        }
+      ],
+      "record_hash": "aad2bde0afbdb92c7cc1fd6a049a8c92b7073eda7d408efe97f1d9130da16b5f"
+    },
     "60de3363-d9fc-4137-ad60-dee9097b154b:hi:b05458c16203bef9abef84087018150d7572a24191033bd1731a45ba3b2145ad:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "60de3363-d9fc-4137-ad60-dee9097b154b",
       "locale": "hi",
@@ -394795,6 +394820,48 @@
         }
       ],
       "record_hash": "3d0aa373cce0a476e2d08c29edf5a27df3c5b0167294e68bcdf63b76a1722b6d"
+    },
+    "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1:nb:2594a7777e785bb115a50a4c7c7e18552bd2aee0dcddf25f41138aa2d64e380c:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
+      "locale": "nb",
+      "content_hash": "2594a7777e785bb115a50a4c7c7e18552bd2aee0dcddf25f41138aa2d64e380c",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "512ac2d98848c821c42e15e4",
+          "quote": "1 Pet 5:4",
+          "before": "r mye. Kom inn til din herres glede!’» (",
+          "after": "; Matt 24:31; 25:2).",
+          "spans": [
+            [
+              5839,
+              5848
+            ]
+          ],
+          "osis": "1Pet.5.4",
+          "queries": [
+            "60 5:4"
+          ]
+        },
+        {
+          "id": "0d320f640072e54b736f7dda",
+          "quote": "Matt 24:31; 25:2",
+          "before": "inn til din herres glede!’» (1 Pet 5:4; ",
+          "after": ").",
+          "spans": [
+            [
+              5850,
+              5866
+            ]
+          ],
+          "osis": "Matt.24.31,Matt.25.2",
+          "queries": [
+            "40 24:31",
+            "40 25:2"
+          ]
+        }
+      ],
+      "record_hash": "78d4f43356b5f8e8ba980258c7178635aa869b9d751d537f5d6074a8c62f9067"
     },
     "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1:nl:b3fa4a321a741bc3a3e3bbdb9c55ea3403f4caa47d38e16bb9533d0b22cba0e0:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
