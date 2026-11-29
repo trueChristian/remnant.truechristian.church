@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "b3d4521f49fc83aa27602dc93674c6402cef6466ea28f24e3cf6d7623ffea618",
+  "integrity": "d9c5c465b30c25586fed45522984e0f0fe6f0f8adc5fe89388b400c746155eab",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -191304,6 +191304,288 @@
       "markers": [],
       "record_hash": "d68acb1ea93ad02081aad07f1ff5deb9248672d1a16e1cf62f2d3d34d60510aa"
     },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:bn:24b1f8941349cd398824e7d8c3a5c1f2d36e248c15e45b9b3e8998af238dad22:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "bn",
+      "content_hash": "24b1f8941349cd398824e7d8c3a5c1f2d36e248c15e45b9b3e8998af238dad22",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "e86c258d0fe4f01048ee0754",
+          "quote": "রোমীয় ৭:২৪",
+          "before": "েড়ি নিয়ে বিলাপ করতে করতে, প্রেরিত পৌল ",
+          "after": " পদে চিৎকার করে বলেন, “হায়, আমি কী দুর্",
+          "spans": [
+            [
+              184,
+              195
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "8349c794b5ea35058971366e",
+          "quote": "রোমীয় ৭:১৫",
+          "before": "য়ে বেশি ভুলভাবে উদ্ধৃত শাস্ত্রপদটি হলো ",
+          "after": ": “কারণ আমি যা করি, তা অনুমোদন করি না; ক",
+          "spans": [
+            [
+              1512,
+              1523
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "221e8d5cb31c0d62ea976652",
+          "quote": "২ পিতর ২:১৯",
+          "before": "পরাস্ত হয়, সে তারই দাসত্বে আবদ্ধ হয়” (",
+          "after": ")।",
+          "spans": [
+            [
+              4239,
+              4250
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "ae8e012ea355809485b6b7a6",
+          "quote": "রোমীয় ৩:২০, ২৮",
+          "before": "়াই বিশ্বাসের দ্বারা ধার্মিক গণ্য হয়” (",
+          "after": ")।",
+          "spans": [
+            [
+              4811,
+              4826
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "5671744a26dac4c7e52f8a07",
+          "quote": "রোমীয় ৩:৩১",
+          "before": "য়; বরং আমরা ব্যবস্থাকে প্রতিষ্ঠা করি” (",
+          "after": ")।",
+          "spans": [
+            [
+              5289,
+              5300
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "4a102af3aee4619ddf1cb0de",
+          "quote": "রোমীয় ৬:১-২",
+          "before": "মৃত, তারা কীভাবে আর তাতে জীবনযাপন করব” (",
+          "after": ")?",
+          "spans": [
+            [
+              5824,
+              5836
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "a88473268145f51ce6c4999e",
+          "quote": "রোমীয় ৭:২২",
+          "before": " পাপের ব্যবস্থার কাছে আমাকে বন্দি করে” (",
+          "after": ")। এতে সন্দেহ নেই যে আমরা যুদ্ধে সৈনিক, ",
+          "spans": [
+            [
+              6209,
+              6220
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "d649b5b04b29e6d524a6f071",
+          "quote": "রোমীয় ৮:৩",
+          "before": "া মাংস অনুসারে নয়, আত্মা অনুসারে চলে” (",
+          "after": ")।",
+          "spans": [
+            [
+              7289,
+              7299
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "6cb4ba2a81690051b71e605f",
+          "quote": "রোমীয় ৮:১১",
+          "before": "ারা তোমাদের মরণশীল দেহকেও জীবিত করবেন” (",
+          "after": ")। কিন্তু নিজের শক্তিতে এই কাজগুলো সম্পন",
+          "spans": [
+            [
+              7634,
+              7645
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "b2ad773dbbda900b2854058e",
+          "quote": "যিহিষ্কেল ৩৬:২৬",
+          "before": "মাদের বিশ্বাস ব্যবস্থাকে প্রতিষ্ঠা করে। ",
+          "after": " পদে ভবিষ্যদ্বাণী করা হয়েছিল, “আমি তোমা",
+          "spans": [
+            [
+              9890,
+              9905
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "55cea08d846d56a08704d514",
+          "quote": "ইফিষীয় ২:৮",
+          "before": "লো নির্ধারণ করেছেন, যেন আমরা তাতে চলি” (",
+          "after": ")।",
+          "spans": [
+            [
+              10622,
+              10633
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "3a5a879a72e2439794531e2c",
+          "quote": "লূক ৪:১৮",
+          "before": "া প্রচার করতে, নিপীড়িতদের মুক্ত করতে” (",
+          "after": ")। শয়তানের সূচনা করা পাপের কলঙ্ক ও শক্ত",
+          "spans": [
+            [
+              12146,
+              12154
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "487c23e2ee6a8f57467eb0ba",
+          "quote": "রোমীয় ৫:১৫",
+          "before": "ন আরও অনেকের প্রতি কতই না উপচে পড়েছে” (",
+          "after": ")।",
+          "spans": [
+            [
+              12517,
+              12528
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "e7b710a2f6e47ded590dc3ec",
+          "quote": "ইফিষীয় ৪:২৪",
+          "before": " ঈশ্বরের অনুরূপ করে সৃষ্টি করা হয়েছে” (",
+          "after": "; কলসীয় ৩:১০-ও দেখুন)।",
+          "spans": [
+            [
+              12917,
+              12929
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "073ec67528c14c4e87c45bbe",
+          "quote": "কলসীয় ৩:১০",
+          "before": "প করে সৃষ্টি করা হয়েছে” (ইফিষীয় ৪:২৪; ",
+          "after": "-ও দেখুন)।",
+          "spans": [
+            [
+              12931,
+              12942
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "06cd620e49299a7ce3f5ced3",
+          "quote": "যোহন ১৭:১৫-১৯",
+          "before": "ি, যেন তারাও সত্যের দ্বারা পবিত্র হয়” (",
+          "after": ")।",
+          "spans": [
+            [
+              14089,
+              14102
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "d66e4cbe3ee2d579528e664c",
+          "quote": "রোমীয় ১০:১৭",
+          "before": ", আর শোনা আসে ঈশ্বরের বাক্যের মাধ্যমে” (",
+          "after": ")।",
+          "spans": [
+            [
+              14510,
+              14522
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "0973d583242ce83e35979266e30ef290072ff74dc0170e62885c606b1d8d15a4"
+    },
     "598a388a-7ddf-451e-95a5-626e530d27e5:en:46bd8229c25db5b047d9aac15533017f5d9d81ce96899c5cfc7de95ed4399b3f:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "locale": "en",
@@ -191585,6 +191867,522 @@
         }
       ],
       "record_hash": "05e6ef0a877e30fd943da6854cff7029f65e0085b2121abc7442be3e5f6b99a7"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:es:34fc180c4baee0f9cf4a321318bfb29bc54476ba4c2045c49a94bbb1dbf9c928:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "es",
+      "content_hash": "34fc180c4baee0f9cf4a321318bfb29bc54476ba4c2045c49a94bbb1dbf9c928",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "39d0f917a3b46b79b0231d8f",
+          "quote": "Romanos 7:24",
+          "before": " esfuerzos, el apóstol Pablo exclama en ",
+          "after": ": «¡Miserable de mí! ¿Quién me librará d",
+          "spans": [
+            [
+              221,
+              233
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "b9a8bd0c519f3b7306030dd7",
+          "quote": "Romanos 7:15",
+          "before": "ayor frecuencia de manera incorrecta es ",
+          "after": ": «Porque lo que hago, no lo entiendo; p",
+          "spans": [
+            [
+              1816,
+              1828
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "3c171256703a8a6666a84e36",
+          "quote": "2 Pe. 2:19",
+          "before": "no es hecho esclavo del que lo venció» (",
+          "after": ").",
+          "spans": [
+            [
+              4871,
+              4881
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "b739f303d408557874e48b35",
+          "quote": "Rom. 3:20, 28",
+          "before": "ficado por fe sin las obras de la ley» (",
+          "after": ").",
+          "spans": [
+            [
+              5449,
+              5462
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "840c86d4d43ed890801bce82",
+          "quote": "Rom. 3:31",
+          "before": "a manera, sino que confirmamos la ley» (",
+          "after": ").",
+          "spans": [
+            [
+              5952,
+              5961
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "c56f1f14055126923e248668",
+          "quote": "Rom. 6:1-2",
+          "before": "al pecado, ¿cómo viviremos aún en él?» (",
+          "after": ").",
+          "spans": [
+            [
+              6601,
+              6611
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "fb938727e8f628aaa224f66e",
+          "quote": "Rom. 7:22",
+          "before": "y del pecado que está en mis miembros» (",
+          "after": "). No cabe duda de que somos soldados en",
+          "spans": [
+            [
+              7000,
+              7009
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "4c02fd015f731143fa0400da",
+          "quote": "Rom. 8:3",
+          "before": "a la carne, sino conforme al Espíritu» (",
+          "after": ").",
+          "spans": [
+            [
+              8242,
+              8250
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "d10f49359776101d256be0e3",
+          "quote": "Rom. 8:11",
+          "before": " por su Espíritu que mora en vosotros» (",
+          "after": "). Pero debemos cuidarnos de caer en un ",
+          "spans": [
+            [
+              8614,
+              8623
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "579e32f0fc6489eba8e12104",
+          "quote": "Ezequiel 36:26",
+          "before": "ablo que nuestra fe confirma la ley. En ",
+          "after": " se profetizó: «Os daré corazón nuevo, y",
+          "spans": [
+            [
+              11098,
+              11112
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "ec656bbecc5a2aaa63e166e7",
+          "quote": "Ef. 2:8",
+          "before": "temano para que anduviésemos en ellas» (",
+          "after": ").",
+          "spans": [
+            [
+              11844,
+              11851
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "7c9a48e37cb21bad1afb4324",
+          "quote": "Luc. 4:18",
+          "before": "; a poner en libertad a los oprimidos» (",
+          "after": "). Cristo venció la mancha y el poder de",
+          "spans": [
+            [
+              13481,
+              13490
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "07a174c16dcb8db2305ef005",
+          "quote": "Rom. 5:15",
+          "before": "or la gracia de un hombre, Jesucristo» (",
+          "after": ").",
+          "spans": [
+            [
+              13883,
+              13892
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "c897526c7b6a5d33d1adca73",
+          "quote": "Ef. 4:24",
+          "before": "n la justicia y santidad de la verdad» (",
+          "after": "; véase también Col. 3:10).",
+          "spans": [
+            [
+              14302,
+              14310
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "44b2379aa912da71b013ddcd",
+          "quote": "Col. 3:10",
+          "before": " de la verdad» (Ef. 4:24; véase también ",
+          "after": ").",
+          "spans": [
+            [
+              14326,
+              14335
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "d32cdf35996607863824228c",
+          "quote": "Juan 17:15-19",
+          "before": " ellos sean santificados en la verdad» (",
+          "after": ").",
+          "spans": [
+            [
+              15519,
+              15532
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "f7c661e87f3510284e18a30c",
+          "quote": "Rom. 10:17",
+          "before": "oír, y el oír, por la palabra de Dios» (",
+          "after": ").",
+          "spans": [
+            [
+              15964,
+              15974
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "2113117771944b12792aea72e55289fbf95c642dfcc7486a4d7b05ae7d2e1b81"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:zh-Hans:41ae46860d63625a010c8db63662db8e60fafb878844cfc8395268058dffcf68:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "zh-Hans",
+      "content_hash": "41ae46860d63625a010c8db63662db8e60fafb878844cfc8395268058dffcf68",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "0c31a37c08620990f4726461",
+          "quote": "彼得后书2:19",
+          "before": "时说：“他们应许人得自由，自己却作败坏的奴仆；因为人被谁制伏，就是谁的奴仆。”（",
+          "after": "）",
+          "spans": [
+            [
+              1552,
+              1560
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "fa63160af55177ec7ac8fea4",
+          "quote": "罗马书3:20, 28",
+          "before": "因行律法能在上帝面前称义……所以我们看定了：人称义是因着信，不在乎遵行律法。”（",
+          "after": "）",
+          "spans": [
+            [
+              1755,
+              1766
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "af99d4f143bd058ea96b0926",
+          "quote": "罗马书3:31",
+          "before": "任何可能仍然存在的疑问：“这样，我们因信废了律法吗？断乎不是！更是坚固律法。”（",
+          "after": "）",
+          "spans": [
+            [
+              1919,
+              1926
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "470d75b939cec1e21ceeb4b9",
+          "quote": "罗马书6:1-2",
+          "before": "可以仍在罪中，叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？”（",
+          "after": "）",
+          "spans": [
+            [
+              2115,
+              2123
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "59d70d110360c6ad3ad1afac",
+          "quote": "罗马书7:22",
+          "before": "但我觉得肢体中另有个律和我心中的律交战，把我掳去，叫我附从那肢体中犯罪的律。”（",
+          "after": "）毫无疑问，我们是战争中的士兵，肉体的本性总会与我们里面的圣灵为敌。尽管如此，令",
+          "spans": [
+            [
+              2255,
+              2262
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "2c97d9650a822589e553adf5",
+          "quote": "罗马书8:3",
+          "before": "祭，在肉体中定了罪案，使律法的义成就在我们这不随从肉体、只随从圣灵的人身上。”（",
+          "after": "）",
+          "spans": [
+            [
+              2626,
+              2632
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "9ad3a748330571dfe4c82a93",
+          "quote": "罗马书8:11",
+          "before": "那叫基督从死里复活的，也必借着住在你们心里的圣灵，使你们必死的身体又活过来。”（",
+          "after": "）但我们必须谨慎，不要因试图凭自己的力量成就这些事而落入不信的心态。这条路是狭窄",
+          "spans": [
+            [
+              2748,
+              2755
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "41f4fc5193d0e03b6b56cd8d",
+          "quote": "《以西结书》36:",
+          "before": "要我们去的任何地方。正是从这个意义上，我们可以像保罗那样说，我们的信心坚固律法。",
+          "after": "26曾预言：“我也要赐给你们一个新心，将新灵放在你们里面；又从你们的肉体中除掉石",
+          "spans": [
+            [
+              3514,
+              3523
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "33599004df07bca5ebb92ecd",
+          "quote": "以弗所书2:8",
+          "before": "原是他的工作，在基督耶稣里造成的，为要叫我们行善，就是上帝所预备叫我们行的。”（",
+          "after": "）",
+          "spans": [
+            [
+              3756,
+              3763
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "5cf248db16b2aa61002f9341",
+          "quote": "路加福音4:18",
+          "before": "基督来是要“向被掳的宣告释放，向瞎眼的宣告重见光明，叫那受压制的得自由”（",
+          "after": "）。基督胜过了撒但所引发的罪的污秽和权势。十字架的大能胜过了禁果带来的败坏。我们",
+          "spans": [
+            [
+              4299,
+              4307
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "47901830cb7904868c79977a",
+          "quote": "罗马书5:15",
+          "before": "的恩典，以及借着耶稣基督这一人的恩典所赐的礼物，就更加丰丰富富地临到许多人。”（",
+          "after": "）",
+          "spans": [
+            [
+              4434,
+              4441
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "c078c8e26984ac09fb773043",
+          "quote": "以弗所书4:24",
+          "before": "这种氛围中，说：“穿上新人；这新人是照着上帝的形像造的，有真正的公义和圣洁。”（",
+          "after": "，另见歌罗西书3:10）",
+          "spans": [
+            [
+              4590,
+              4598
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "c28e2c9da800e3b9003fd5cc",
+          "quote": "约翰福音17:15-19",
+          "before": "上，我也照样差他们到世上。我为他们的缘故，自己分别为圣，叫他们也因真理成圣。”（",
+          "after": "）",
+          "spans": [
+            [
+              5010,
+              5022
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "41348db06733c3fdec0180e3",
+          "quote": "罗马书10:17",
+          "before": "己，让基督在我们里面成就这工。“可见信道是从听道来的，听道是从上帝的话来的。”（",
+          "after": "）",
+          "spans": [
+            [
+              5172,
+              5180
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "b7728cf17d3e7fcd580afe70f4b1739eb5f9cc137cd8064b991a73ad9f1b6f8d"
     },
     "59d2bf61-43b3-4ea7-b7de-517c32ffa956:en:8c4ce31cdb4bcb69d565ae1d1d9e661a719be41bfb674c1afe45e46156672dc4:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "59d2bf61-43b3-4ea7-b7de-517c32ffa956",
@@ -394931,6 +395729,31 @@
       ],
       "record_hash": "ac8450eefdc2bafba9fc0b07b91e868a4762305ab2d437076f4a5f6d013c5cae"
     },
+    "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1:ru:3c70e19738a7c1d5eef036b54ee0456da17160fcaaf49dab9c672041e28d3d03:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
+      "locale": "ru",
+      "content_hash": "3c70e19738a7c1d5eef036b54ee0456da17160fcaaf49dab9c672041e28d3d03",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "3090d51330ac0fd18cd2636f",
+          "quote": "1 Пет. 5:4",
+          "before": "лю; войди в радость господина твоего“» (",
+          "after": "; Матф. 24:31; 25:2).",
+          "spans": [
+            [
+              5584,
+              5594
+            ]
+          ],
+          "osis": "1Pet.5.4",
+          "queries": [
+            "60 5:4"
+          ]
+        }
+      ],
+      "record_hash": "22575488fb8ef0d188e69eed309214dc4cad32e3f6fe27d5d1bce6e8a2b03057"
+    },
     "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1:sv:d780d73c663ae3e18bd42695c48dc454f60ab3df4c987cf3096996ad660c0336:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
       "locale": "sv",
@@ -427115,6 +427938,223 @@
         }
       ],
       "record_hash": "397a1a5d719b0fc9b039a524c095487f60e33add46a91f3eb5d0618f69a4f254"
+    },
+    "e66a02d4-667c-4f50-b5e1-158ff98b82d5:ar:9bd90da2c0745086945ae8639dbac908c2be54812318a25726103440d073b18e:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "e66a02d4-667c-4f50-b5e1-158ff98b82d5",
+      "locale": "ar",
+      "content_hash": "9bd90da2c0745086945ae8639dbac908c2be54812318a25726103440d073b18e",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "54329f882708dc551ecdf112",
+          "quote": "رو. 11:6",
+          "before": "لأعمال، وإلا فالنعمة لا تكون بعد نعمة». ",
+          "after": ". وبالنعمة نتجدد ونُولد من جديد، ونُقبل ",
+          "spans": [
+            [
+              4862,
+              4870
+            ]
+          ],
+          "osis": "Rom.11.6",
+          "queries": [
+            "45 11:6"
+          ]
+        },
+        {
+          "id": "926a76db7ec9ef44efdd272f",
+          "quote": "صف. 2:3",
+          "before": "لتواضع، لعلكم تُسترون في يوم سخط الرب». ",
+          "after": " «قد أخبرك أيها الإنسان ما هو صالح، وماذ",
+          "spans": [
+            [
+              7048,
+              7055
+            ]
+          ],
+          "osis": "Zeph.2.3",
+          "queries": [
+            "36 2:3"
+          ]
+        },
+        {
+          "id": "2158f32b6f8aadd90e35403b",
+          "quote": "مي. 6:8",
+          "before": "، وتحب الرحمة، وتسلك متواضعًا مع إلهك؟» ",
+          "after": " «تواضعوا تحت يد الله القوية». 1 بط. 5:6",
+          "spans": [
+            [
+              7168,
+              7175
+            ]
+          ],
+          "osis": "Mic.6.8",
+          "queries": [
+            "33 6:8"
+          ]
+        },
+        {
+          "id": "6feac975c50a313fc5879458",
+          "quote": "1 بط. 5:6",
+          "before": "» مي. 6:8 «تواضعوا تحت يد الله القوية». ",
+          "after": " «ليحسب كل واحد بتواضع الآخرين أفضل من ن",
+          "spans": [
+            [
+              7206,
+              7215
+            ]
+          ],
+          "osis": "1Pet.5.6",
+          "queries": [
+            "60 5:6"
+          ]
+        },
+        {
+          "id": "f78497219595524a397bce97",
+          "quote": "أف. 4:1-2",
+          "before": "ل أناة، محتملين بعضكم بعضًا في المحبة». ",
+          "after": " «تسربلوا بالتواضع». 1 بط. 5:5",
+          "spans": [
+            [
+              7373,
+              7382
+            ]
+          ],
+          "osis": "Eph.4.1-Eph.4.2",
+          "queries": [
+            "49 4:1-2"
+          ]
+        },
+        {
+          "id": "5565dde1581f06f12fe70538",
+          "quote": "1 بط. 5:5",
+          "before": " المحبة». أف. 4:1-2 «تسربلوا بالتواضع». ",
+          "after": "",
+          "spans": [
+            [
+              7403,
+              7412
+            ]
+          ],
+          "osis": "1Pet.5.5",
+          "queries": [
+            "60 5:5"
+          ]
+        },
+        {
+          "id": "341ad24a84eeae63168b403d",
+          "quote": "أي. 22:29",
+          "before": "المنسحقين». إش. 57:15 «يخلّص المتواضع». ",
+          "after": " «مع المتواضعين حكمة». أم. 11:2 «الكرامة",
+          "spans": [
+            [
+              7694,
+              7703
+            ]
+          ],
+          "osis": "Job.22.29",
+          "queries": [
+            "18 22:29"
+          ]
+        },
+        {
+          "id": "65b47482b1e073a6808435f0",
+          "quote": "لو. 18:14",
+          "before": " الروح». أم. 29:23 «من يضع نفسه يرتفع». ",
+          "after": "",
+          "spans": [
+            [
+              7797,
+              7806
+            ]
+          ],
+          "osis": "Luke.18.14",
+          "queries": [
+            "42 18:14"
+          ]
+        },
+        {
+          "id": "937bb8cf0f99234c70f905fc",
+          "quote": "لو. 1:51",
+          "before": "برين». «شتت المستكبرين بتصورات قلوبهم». ",
+          "after": " «كل متكبر القلب رجس عند الرب؛ لن يفلت م",
+          "spans": [
+            [
+              7896,
+              7904
+            ]
+          ],
+          "osis": "Luke.1.51",
+          "queries": [
+            "42 1:51"
+          ]
+        },
+        {
+          "id": "e4658df9bdf32e75509e52db",
+          "quote": "لو. 18:14",
+          "before": "ضعه». أم. 29:23 «كل من يرفع نفسه يتضع». ",
+          "after": " «لا تستكبر بل خف: لأنه إن كان الله لم ي",
+          "spans": [
+            [
+              8021,
+              8030
+            ]
+          ],
+          "osis": "Luke.18.14",
+          "queries": [
+            "42 18:14"
+          ]
+        },
+        {
+          "id": "29657fe65a3baec530a1edca",
+          "quote": "رو. 11:20-21",
+          "before": "طبيعية، فاحذر لئلا لا يشفق عليك أيضًا». ",
+          "after": "",
+          "spans": [
+            [
+              8128,
+              8140
+            ]
+          ],
+          "osis": "Rom.11.20-Rom.11.21",
+          "queries": [
+            "45 11:20-21"
+          ]
+        },
+        {
+          "id": "5c7a64d4d60547f4d6a59272",
+          "quote": "1 صم. 16:7",
+          "before": "هر الخارجي، وأما الرب فينظر إلى القلب». ",
+          "after": ". نعم، إنه فاحص القلوب، وكل أفكارنا مكشو",
+          "spans": [
+            [
+              10452,
+              10462
+            ]
+          ],
+          "osis": "1Sam.16.7",
+          "queries": [
+            "9 16:7"
+          ]
+        },
+        {
+          "id": "51c181fc5df92fa6f2a01fe2",
+          "quote": "عب. 12:15",
+          "before": "وا باجتهاد لئلا يخيب أحد من نعمة الله›. ",
+          "after": ". ‹والروح والعروس يقولان: تعال! ومن يسمع",
+          "spans": [
+            [
+              12780,
+              12789
+            ]
+          ],
+          "osis": "Heb.12.15",
+          "queries": [
+            "58 12:15"
+          ]
+        }
+      ],
+      "record_hash": "f91cbb55644c804d09a657378da882d3e5a7ff5b7701e8e50be7a7369eb770bd"
     },
     "e66a02d4-667c-4f50-b5e1-158ff98b82d5:bn:fe1cbd59842f48262862189dbcdce850d709ef9ba496c0f8164ffa3d66b800ec:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "e66a02d4-667c-4f50-b5e1-158ff98b82d5",

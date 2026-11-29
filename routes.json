@@ -27378,11 +27378,12 @@
       },
       "e66a02d4-667c-4f50-b5e1-158ff98b82d5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-humble-man-feels-small",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الحياة-المسيحية",
+        "alias": "يشعر-الإنسان-المتواضع-بأنه-صغير",
+        "history": [
+          "/ar/articles/the-humble-man-feels-small/"
+        ],
+        "fallback": false
       },
       "e67903bd-2195-4f74-98ac-c52b8f6af698": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -33287,11 +33288,12 @@
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-dungeon-of-the-soul",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "আত্মার-কারাগার",
+        "history": [
+          "/bn/articles/the-dungeon-of-the-soul/"
+        ],
+        "fallback": false
       },
       "59d2bf61-43b3-4ea7-b7de-517c32ffa956": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -78407,11 +78409,12 @@
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-dungeon-of-the-soul",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "la-mazmorra-del-alma",
+        "history": [
+          "/es/articles/the-dungeon-of-the-soul/"
+        ],
+        "fallback": false
       },
       "59d2bf61-43b3-4ea7-b7de-517c32ffa956": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -181116,11 +181119,12 @@
       },
       "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "thoughts-on-the-martyrs-mirror",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "семейные-истории",
+        "alias": "размышления-о-зеркале-мучеников",
+        "history": [
+          "/ru/articles/thoughts-on-the-martyrs-mirror/"
+        ],
+        "fallback": false
       },
       "cbfbc379-cb4c-49a9-8119-2119ce52b24f": {
         "category_id": "2929e2be-19ce-58e2-97aa-0ab40108e60a",
@@ -217054,11 +217058,12 @@
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-dungeon-of-the-soul",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "基督徒生活",
+        "alias": "灵魂的地牢",
+        "history": [
+          "/zh-Hans/articles/the-dungeon-of-the-soul/"
+        ],
+        "fallback": false
       },
       "59d2bf61-43b3-4ea7-b7de-517c32ffa956": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
