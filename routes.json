@@ -177767,11 +177767,12 @@
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-dungeon-of-the-soul",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "темница-души",
+        "history": [
+          "/ru/articles/the-dungeon-of-the-soul/"
+        ],
+        "fallback": false
       },
       "59d2bf61-43b3-4ea7-b7de-517c32ffa956": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
