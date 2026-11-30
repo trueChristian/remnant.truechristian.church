@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "0f05051ef22f171507191eba71aebc0b4df902a2c83d57851331a418519fa1ae",
+  "integrity": "33405f32ae1192eea189d5afc869a5d2ad4443a6cb874888ca484295dd2a88dc",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -192149,6 +192149,256 @@
       ],
       "record_hash": "eea43f0bce65e506c9a1329c8c876485fa6d5069e11d8a66729dd750cdc58e3f"
     },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:el:f206b416bf15d6f7b172d133e7dd9ee69932595b89339ac2d61c87545f164645:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "el",
+      "content_hash": "f206b416bf15d6f7b172d133e7dd9ee69932595b89339ac2d61c87545f164645",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "cc48433ee776a8e69e79a4b1",
+          "quote": "προς Ρωμαίους 7:24",
+          "before": " μας, ο απόστολος Παύλος κραυγάζει στην ",
+          "after": ": «Ταλαίπωρος άνθρωπος εγώ! Ποιος θα με ",
+          "spans": [
+            [
+              214,
+              232
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "2497d8c0b7407426d1de8f93",
+          "quote": "προς Ρωμαίους 7:15",
+          "before": "μένα αμέτρητες ηττημένες ψυχές είναι το ",
+          "after": ": «Διότι αυτό που κάνω δεν το επιδοκιμάζ",
+          "spans": [
+            [
+              1852,
+              1870
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "5fdaa4da483b307ad01f3a31",
+          "quote": "Β΄ Πέτρου 2:19",
+          "before": "θεί κανείς, σ’ αυτόν έχει υποδουλωθεί» (",
+          "after": ").",
+          "spans": [
+            [
+              4986,
+              5000
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "a6ad86047ff11f7d5a2b50f9",
+          "quote": "Ρωμ. 3:20, 28",
+          "before": "ικαιώνεται με πίστη, χωρίς έργα νόμου» (",
+          "after": ").",
+          "spans": [
+            [
+              5577,
+              5590
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "2c5f16a6cc487b8f950849cb",
+          "quote": "Ρωμ. 3:31",
+          "before": "ση· απεναντίας, επικυρώνουμε τον νόμο» (",
+          "after": ").",
+          "spans": [
+            [
+              6120,
+              6129
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "6280a1c50b9a5010ddc6bb7f",
+          "quote": "Ρωμ. 6:1-2",
+          "before": "μαρτία να ζήσουμε ακόμη μέσα σ’ αυτήν» (",
+          "after": ");",
+          "spans": [
+            [
+              6816,
+              6826
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "5196004076ab5f6fa222bcd0",
+          "quote": "Ρωμ. 7:22",
+          "before": "τίας, ο οποίος βρίσκεται στα μέλη μου» (",
+          "after": "). Δεν υπάρχει αμφιβολία ότι είμαστε στρ",
+          "spans": [
+            [
+              7227,
+              7236
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "a4215ea1b339b5063881238d",
+          "quote": "Ρωμ. 8:3",
+          "before": "ύμε κατά τη σάρκα αλλά κατά το Πνεύμα» (",
+          "after": ").",
+          "spans": [
+            [
+              8560,
+              8568
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "e9e22bf3c7b7b81238a9f952",
+          "quote": "Ρωμ. 8:11",
+          "before": "υ Πνεύματός του που κατοικεί μέσα σας» (",
+          "after": "). Πρέπει όμως να φυλαγόμαστε από το να ",
+          "spans": [
+            [
+              8931,
+              8940
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "6a30f43396fd5e1336830a0d",
+          "quote": "Ιεζεκιήλ 36:26",
+          "before": "ι η πίστη μας επικυρώνει τον νόμο. Στον ",
+          "after": " προφητεύτηκε: «Θα σας δώσω επίσης νέα κ",
+          "spans": [
+            [
+              11684,
+              11698
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "8e2a3e22c915c1fc1dc3bbb1",
+          "quote": "Λουκ. 4:18",
+          "before": "ια να ελευθερώσει τους καταπιεσμένους» (",
+          "after": "). Ο Χριστός υπερνίκησε το στίγμα και τη",
+          "spans": [
+            [
+              14243,
+              14253
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "e07268622f19058aa3cadb1d",
+          "quote": "Ρωμ. 5:15",
+          "before": "Ιησού Χριστού, αφθόνησε στους πολλούς» (",
+          "after": ").",
+          "spans": [
+            [
+              14694,
+              14703
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "5e8189679b5a1b55605192dd",
+          "quote": "Κολ. 3:10",
+          "before": "η και αγιότητα» (Εφεσ. 4:24, βλ. επίσης ",
+          "after": ").",
+          "spans": [
+            [
+              15181,
+              15190
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "d4cf7a19898b459322eafcb8",
+          "quote": "Ιωάν. 17:15-19",
+          "before": " κι αυτοί να αγιαστούν με την αλήθεια» (",
+          "after": ").",
+          "spans": [
+            [
+              16486,
+              16500
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "2252b465e04a83e28b24e2b2",
+          "quote": "Ρωμ. 10:17",
+          "before": "ή, και η ακοή μέσω του λόγου του Θεού» (",
+          "after": ").",
+          "spans": [
+            [
+              16978,
+              16988
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "c8ebcd25f783f24000fe3489bf6f787d53e2e2c78e33a9133316d2675a7230f6"
+    },
     "598a388a-7ddf-451e-95a5-626e530d27e5:en:46bd8229c25db5b047d9aac15533017f5d9d81ce96899c5cfc7de95ed4399b3f:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "locale": "en",
@@ -193276,6 +193526,256 @@
         }
       ],
       "record_hash": "2035afa6660a3e5a83c7e5bb83695b9c10db410bb04a51fca4230af8b821851b"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:nb:dcf2c2d97778051d9c27e61be5f458ea213a2c3157b12c0e39695605590a2be8:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "nb",
+      "content_hash": "dcf2c2d97778051d9c27e61be5f458ea213a2c3157b12c0e39695605590a2be8",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "f76d77ca6268787f1cb0a51f",
+          "quote": "Romerne 7:24",
+          "before": "trengelser, roper apostelen Paulus ut i ",
+          "after": ": «Å, jeg elendige menneske! Hvem skal f",
+          "spans": [
+            [
+              214,
+              226
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "64301728a61f010c3ccae49f",
+          "quote": "Romerne 7:15",
+          "before": "eseirede sjeler oftest siterer feil, er ",
+          "after": ": «For det jeg gjør, tillater jeg ikke; ",
+          "spans": [
+            [
+              1701,
+              1713
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "3ef6cf6ec74c84c01e6c5c6e",
+          "quote": "2. Pet 2:19",
+          "before": "t av, det blir det gjort til slave av» (",
+          "after": ").",
+          "spans": [
+            [
+              4504,
+              4515
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "992c609b13143cc28aa08266",
+          "quote": "Rom 3:20, 28",
+          "before": "rdiggjort ved tro, uten lovgjerninger» (",
+          "after": ").",
+          "spans": [
+            [
+              5053,
+              5065
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "f2f890f25c8554fb939a6d62",
+          "quote": "Rom 3:31",
+          "before": "n? Langt derifra! Vi stadfester loven» (",
+          "after": ").",
+          "spans": [
+            [
+              5515,
+              5523
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "1a3b2d3405039e95a58db000",
+          "quote": "Rom 6:1–2",
+          "before": " hvorledes skulle vi ennå leve i den?» (",
+          "after": ").",
+          "spans": [
+            [
+              6136,
+              6145
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "67fd3889e930089a36b04487",
+          "quote": "Rom 7:22",
+          "before": "der syndens lov, som er i mine lemmer» (",
+          "after": "). Det er ingen tvil om at vi er soldate",
+          "spans": [
+            [
+              6534,
+              6542
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "561b956fc3b803e97e22d276",
+          "quote": "Rom 8:3",
+          "before": "vandrer etter kjødet, men etter Ånden» (",
+          "after": ").",
+          "spans": [
+            [
+              7691,
+              7698
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "0b23d21206a9749e30c0c419",
+          "quote": "Rom 8:11",
+          "before": "r levende ved sin Ånd, som bor i dere» (",
+          "after": "). Men vi må passe oss for å gli inn i e",
+          "spans": [
+            [
+              8023,
+              8031
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "3fa4c7e40428b1556eedf0f5",
+          "quote": "Esekiel 36:26",
+          "before": ", kan si at vår tro stadfester loven. I ",
+          "after": " ble det profetert: «Jeg vil gi dere et ",
+          "spans": [
+            [
+              10326,
+              10339
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "5c46bd4ae7b357e333c16f97",
+          "quote": "Lukas 4:18",
+          "before": "å syn, for å sette de undertrykte fri» (",
+          "after": "). Kristus overvant syndens besmittelse ",
+          "spans": [
+            [
+              12544,
+              12554
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "ee0a856aa93e2806f884e72b",
+          "quote": "Rom 5:15",
+          "before": "Jesus Kristus, blitt rik for de mange» (",
+          "after": ").",
+          "spans": [
+            [
+              12932,
+              12940
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "3186dd54b17704416e8336e5",
+          "quote": "Kol 3:10",
+          "before": "rdighet og hellighet» (Ef 4:24; se også ",
+          "after": ").",
+          "spans": [
+            [
+              13328,
+              13336
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "ca0398eeaf600de2b2af3d3b",
+          "quote": "Johannes 17:15–19",
+          "before": " også de skal være helliget i sannhet» (",
+          "after": ").",
+          "spans": [
+            [
+              14531,
+              14548
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "1dd11a1de7057ed96387b8e7",
+          "quote": "Rom 10:17",
+          "before": ", og det en hører kommer ved Guds ord» (",
+          "after": ").",
+          "spans": [
+            [
+              14961,
+              14970
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "22e90692fa351ea1555511bb7490c9aa7594c53682a137b3fd262b62f8c409bd"
     },
     "598a388a-7ddf-451e-95a5-626e530d27e5:nl:2795c06789923c1528ad0b44dbf3c89f626c4d08678917e63d2a6da384a64370:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
