@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "a0346d0b15598f8783db236af06cb49109d9498a30fa4f5971f67fc0685afa63",
+  "integrity": "3da62c635e3baeeae584a69fdaa6e74850a0bc7c6f9e1245413fc659a9e6f745",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -191304,6 +191304,288 @@
       "markers": [],
       "record_hash": "d68acb1ea93ad02081aad07f1ff5deb9248672d1a16e1cf62f2d3d34d60510aa"
     },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:af:877f47b7f76da4fa5508e7a022428a070aeb4134646a063a0dbf9ffcc1ed7c58:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "af",
+      "content_hash": "877f47b7f76da4fa5508e7a022428a070aeb4134646a063a0dbf9ffcc1ed7c58",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "faf436095e559d0d8b4ac925",
+          "quote": "Romeine 7:24",
+          "before": "wak pogings, roep die apostel Paulus in ",
+          "after": " uit: “Ellendige mens wat ek is! Wie sal",
+          "spans": [
+            [
+              207,
+              219
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "7954176a54a5cc18e8a5dec9",
+          "quote": "Romeine 7:15",
+          "before": " die meeste verkeerd aangehaal word, is ",
+          "after": ": “Want wat ek doen, keur ek nie goed ni",
+          "spans": [
+            [
+              1784,
+              1796
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "2fbff91d4247208844b186fe",
+          "quote": "2 Pet. 2:19",
+          "before": "in is, van hom het hy ’n slaaf geword” (",
+          "after": ").",
+          "spans": [
+            [
+              4755,
+              4766
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "3186333b74f90cdeda71f889",
+          "quote": "Rom. 3:20, 28",
+          "before": "e geloof sonder die werke van die wet” (",
+          "after": ").",
+          "spans": [
+            [
+              5330,
+              5343
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "679eebfd05a6815e1c8cc5c8",
+          "quote": "Rom. 3:31",
+          "before": "nie! Inteendeel, ons bevestig die wet” (",
+          "after": ").",
+          "spans": [
+            [
+              5852,
+              5861
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "8d3ee95374b121db8f2a30fb",
+          "quote": "Rom. 6:1-2",
+          "before": "erf het, hoe kan ons nog daarin lewe?” (",
+          "after": ")?",
+          "spans": [
+            [
+              6542,
+              6552
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "c75484027cdd7a904a0dd69d",
+          "quote": "Rom. 7:22",
+          "before": "e wet van die sonde wat in my lede is” (",
+          "after": "). Daar bestaan geen twyfel dat ons sold",
+          "spans": [
+            [
+              6952,
+              6961
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "ea8b2281cb5ceaf8b545ec10",
+          "quote": "Rom. 8:3",
+          "before": "ie vlees wandel nie, maar na die Gees” (",
+          "after": ").",
+          "spans": [
+            [
+              8187,
+              8195
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "a734c53305bd5596d0256cb8",
+          "quote": "Rom. 8:11",
+          "before": "d maak deur sy Gees wat in julle woon” (",
+          "after": "). Maar ons moet oppas dat ons nie in ’n",
+          "spans": [
+            [
+              8540,
+              8549
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "69276f70b9fbdc27932f154d",
+          "quote": "Esegiël 36:26",
+          "before": " sê dat ons geloof die wet bevestig. In ",
+          "after": " is geprofeteer: “En Ek sal julle ’n nuw",
+          "spans": [
+            [
+              11076,
+              11089
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "bf2ed4496b6b730ec0a7314e",
+          "quote": "Ef. 2:8",
+          "before": "erei het, sodat ons daarin kan wandel” (",
+          "after": ").",
+          "spans": [
+            [
+              11825,
+              11832
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "122014f10fe5b412332120a3",
+          "quote": "Luk. 4:18",
+          "before": "verbrysel is, in vryheid weg te stuur” (",
+          "after": "). Christus het die besmetting en mag va",
+          "spans": [
+            [
+              13464,
+              13473
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "eb83090711d606b8b6971bfa",
+          "quote": "Rom. 5:15",
+          "before": " Christus, oorvloedig geword vir baie” (",
+          "after": ").",
+          "spans": [
+            [
+              13924,
+              13933
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "0e2120526906b371d9ae808c",
+          "quote": "Ef. 4:24",
+          "before": "is in ware geregtigheid en heiligheid” (",
+          "after": ", sien ook Kol. 3:10).",
+          "spans": [
+            [
+              14360,
+              14368
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "ed8b3b85e095ef0888c0452d",
+          "quote": "Kol. 3:10",
+          "before": "heid en heiligheid” (Ef. 4:24, sien ook ",
+          "after": ").",
+          "spans": [
+            [
+              14379,
+              14388
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "ef4be1420a6693cf68578770",
+          "quote": "Joh. 17:15-19",
+          "before": "lle ook in waarheid geheilig kan wees” (",
+          "after": ").",
+          "spans": [
+            [
+              15661,
+              15674
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "f7ddc99771f2dfc926bd6228",
+          "quote": "Rom. 10:17",
+          "before": " die gehoor is deur die woord van God” (",
+          "after": ").",
+          "spans": [
+            [
+              16135,
+              16145
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "27ef61932c59eeaac365f7689509a45e553d56046f1454f2cec7dfd8d17ab45d"
+    },
     "598a388a-7ddf-451e-95a5-626e530d27e5:bn:24b1f8941349cd398824e7d8c3a5c1f2d36e248c15e45b9b3e8998af238dad22:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "locale": "bn",
@@ -192149,6 +192431,1134 @@
         }
       ],
       "record_hash": "2113117771944b12792aea72e55289fbf95c642dfcc7486a4d7b05ae7d2e1b81"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:fr:b585e83830511b78e1d698bbcfe56a740ac105642c380bf104c15bca7cf0ba90:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "fr",
+      "content_hash": "b585e83830511b78e1d698bbcfe56a740ac105642c380bf104c15bca7cf0ba90",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "d61fdc645250e46e06c197b4",
+          "quote": "Romains 7:24",
+          "before": "ibles efforts, l’apôtre Paul s’écrie en ",
+          "after": " : « Misérable que je suis ! Qui me déli",
+          "spans": [
+            [
+              200,
+              212
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "d511bf6b12a398b8c87ed35b",
+          "quote": "Romains 7:15",
+          "before": "rs par d’innombrables âmes vaincues est ",
+          "after": " : « Car je n’approuve pas ce que je fai",
+          "spans": [
+            [
+              1804,
+              1816
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "37ee9b12aca44e0089575694",
+          "quote": "2 Pierre 2:19",
+          "before": " esclave de ce qui a triomphé de lui » (",
+          "after": ").",
+          "spans": [
+            [
+              4970,
+              4983
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "bd1ce627c08afaae0e5059dc",
+          "quote": "Rom. 3:20, 28",
+          "before": "ar la foi, sans les œuvres de la loi » (",
+          "after": ").",
+          "spans": [
+            [
+              5557,
+              5570
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "2f1e3db05cddafb9a5e5a009",
+          "quote": "Rom. 3:31",
+          "before": "Au contraire, nous confirmons la loi » (",
+          "after": ").",
+          "spans": [
+            [
+              6141,
+              6150
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "42b06820dd8c55a3c952d105",
+          "quote": "Rom. 6:1-2",
+          "before": "t vivrions-nous encore dans le péché » (",
+          "after": ") ?",
+          "spans": [
+            [
+              6787,
+              6797
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "14cdcfaf41d12ad97f39ac29",
+          "quote": "Rom. 7:22",
+          "before": "i du péché, qui est dans mes membres » (",
+          "after": "). Il ne fait aucun doute que nous somme",
+          "spans": [
+            [
+              7203,
+              7212
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "a63c06bb4dcc843f86788692",
+          "quote": "Rom. 8:3",
+          "before": " selon la chair, mais selon l’Esprit » (",
+          "after": ").",
+          "spans": [
+            [
+              8519,
+              8527
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "6ba15faaeb6e0c0c7c57de46",
+          "quote": "Rom. 8:11",
+          "before": "ls par son Esprit qui habite en vous » (",
+          "after": "). Mais nous devons prendre garde à ne p",
+          "spans": [
+            [
+              8883,
+              8892
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "d810f4547004c78df4c4f5b8",
+          "quote": "Ézéchiel 36:26",
+          "before": "c Paul que notre foi établit la loi. En ",
+          "after": ", il a été prophétisé : « Je vous donner",
+          "spans": [
+            [
+              11517,
+              11531
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "7d09fff241493d5e85144787",
+          "quote": "Éph. 2:8",
+          "before": "vance, afin que nous les pratiquions » (",
+          "after": ").",
+          "spans": [
+            [
+              12359,
+              12367
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "fac77449308d177fa114c754",
+          "quote": "Luc 4:18",
+          "before": "s, pour renvoyer libres les opprimés » (",
+          "after": "). Le Christ a vaincu la souillure et le",
+          "spans": [
+            [
+              14066,
+              14074
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "3c2dc727ae7850f8baf7bd1e",
+          "quote": "Rom. 5:15",
+          "before": "té abondamment répandus sur beaucoup » (",
+          "after": ").",
+          "spans": [
+            [
+              14519,
+              14528
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "96ee5c2a79e3afc06f6cba29",
+          "quote": "Éph. 4:24",
+          "before": "e justice et une sainteté véritables » (",
+          "after": ", voir aussi Col. 3:10).",
+          "spans": [
+            [
+              14952,
+              14961
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "3495ab7cedddfaf0ade9b137",
+          "quote": "Col. 3:10",
+          "before": "eté véritables » (Éph. 4:24, voir aussi ",
+          "after": ").",
+          "spans": [
+            [
+              14974,
+              14983
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "0221ac13eba0979e5bc0b746",
+          "quote": "Jean 17:15-19",
+          "before": "ussi soient sanctifiés par la vérité » (",
+          "after": ").",
+          "spans": [
+            [
+              16306,
+              16319
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "7f52ff585289423cd02c37d7",
+          "quote": "Rom. 10:17",
+          "before": "on entend vient de la parole de Dieu » (",
+          "after": ").",
+          "spans": [
+            [
+              16819,
+              16829
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "02f136950aae8ef85cd875f1a0140f730427831c0f7894389c3939d78263acce"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:id:406d2766080b11c8ac6a7720519f99a96fa7d9f0aaadd29e795c61a3f88ed64e:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "id",
+      "content_hash": "406d2766080b11c8ac6a7720519f99a96fa7d9f0aaadd29e795c61a3f88ed64e",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "b26f70755d1f80e2bf3b567c",
+          "quote": "Roma 7:24",
+          "before": " yang lemah, rasul Paulus berseru dalam ",
+          "after": ", “Celakalah aku! Siapakah yang akan mel",
+          "spans": [
+            [
+              188,
+              197
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "d12cd5fc893aa50c4887346d",
+          "quote": "Roma 7:15",
+          "before": "hitung banyaknya jiwa yang kalah adalah ",
+          "after": ", “Sebab apa yang kuperbuat, aku tidak m",
+          "spans": [
+            [
+              1835,
+              1844
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "41e6725e60f8de6f19f9a4dd",
+          "quote": "2 Ptr. 2:19",
+          "before": "ang, dialah yang diperhamba orang itu” (",
+          "after": ").",
+          "spans": [
+            [
+              5178,
+              5189
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "d2022d2068cecd2a10becd84",
+          "quote": "Rm. 3:20, 28",
+          "before": ", bukan karena melakukan hukum Taurat” (",
+          "after": ").",
+          "spans": [
+            [
+              5831,
+              5843
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "e6729116316c493c743a1422",
+          "quote": "Rm. 3:31",
+          "before": "tidak! Sebaliknya, kami meneguhkannya” (",
+          "after": ").",
+          "spans": [
+            [
+              6376,
+              6384
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "2334c66e33a75a56f1056d96",
+          "quote": "Rm. 6:1-2",
+          "before": "h kita masih dapat hidup di dalamnya?” (",
+          "after": ")?",
+          "spans": [
+            [
+              7126,
+              7135
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "bb612a9df55948db78802af2",
+          "quote": "Rm. 7:22",
+          "before": " ada di dalam anggota-anggota tubuhku” (",
+          "after": "). Tidak diragukan bahwa kita adalah pra",
+          "spans": [
+            [
+              7566,
+              7574
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "4cfe89d3aa07bb98ed55420d",
+          "quote": "Rm. 8:3",
+          "before": "up menurut daging, tetapi menurut Roh” (",
+          "after": ").",
+          "spans": [
+            [
+              8977,
+              8984
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "ff73e68a2eba2a1295a6df0f",
+          "quote": "Rm. 8:11",
+          "before": "oleh Roh-Nya, yang diam di dalam kamu” (",
+          "after": "). Namun, kita harus waspada agar tidak ",
+          "spans": [
+            [
+              9376,
+              9384
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "d7c97874b770c6dc10b1e08b",
+          "quote": "Yehezkiel 36:26",
+          "before": "man kita meneguhkan hukum Taurat. Dalam ",
+          "after": ", dinubuatkan, “Kamu akan Kuberikan hati",
+          "spans": [
+            [
+              12011,
+              12026
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "545dbb48072bd723f8ce5137",
+          "quote": "Ef. 2:8",
+          "before": "Ia mau, supaya kita hidup di dalamnya” (",
+          "after": ").",
+          "spans": [
+            [
+              12915,
+              12922
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "917191915f32073d4bd72a0e",
+          "quote": "Lukas 4:18",
+          "before": "embebaskan orang-orang yang tertindas” (",
+          "after": "). Kristus mengalahkan noda dan kuasa do",
+          "spans": [
+            [
+              14741,
+              14751
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "72b1637aa440881417103f85",
+          "quote": "Rm. 5:15",
+          "before": "arena satu orang, yaitu Yesus Kristus” (",
+          "after": ").",
+          "spans": [
+            [
+              15190,
+              15198
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "e5759b9d27778f0c43728c9b",
+          "quote": "Ef. 4:24",
+          "before": "naran dan kekudusan yang sesungguhnya” (",
+          "after": ", lihat juga Kol. 3:10).",
+          "spans": [
+            [
+              15650,
+              15658
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "92142d265e3f3da675fcd532",
+          "quote": "Kol. 3:10",
+          "before": "ang sesungguhnya” (Ef. 4:24, lihat juga ",
+          "after": ").",
+          "spans": [
+            [
+              15671,
+              15680
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "9f17290c62b544a4634e8240",
+          "quote": "Yohanes 17:15-19",
+          "before": "mereka pun dikuduskan dalam kebenaran” (",
+          "after": ").",
+          "spans": [
+            [
+              17068,
+              17084
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "cdd9dd84213ae1dbefeee642",
+          "quote": "Rm. 10:17",
+          "before": "an, dan pendengaran oleh firman Allah” (",
+          "after": ").",
+          "spans": [
+            [
+              17585,
+              17594
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "2035afa6660a3e5a83c7e5bb83695b9c10db410bb04a51fca4230af8b821851b"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:nl:2795c06789923c1528ad0b44dbf3c89f626c4d08678917e63d2a6da384a64370:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "nl",
+      "content_hash": "2795c06789923c1528ad0b44dbf3c89f626c4d08678917e63d2a6da384a64370",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "d0b2844b2eb7208d68e849af",
+          "quote": "Romeinen 7:24",
+          "before": "anningen roept de apostel Paulus uit in ",
+          "after": ": ‘Ik ellendig mens! Wie zal mij verloss",
+          "spans": [
+            [
+              211,
+              224
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "f785f7810bf3b51b1befe910",
+          "quote": "Romeinen 7:15",
+          "before": " zielen het vaakst verkeerd citeren, is ",
+          "after": ": ‘Want wat ik doe, begrijp ik niet; wan",
+          "spans": [
+            [
+              1777,
+              1790
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "6812a51b0c439396cb32f4a9",
+          "quote": "2 Petr. 2:19",
+          "before": "van die is hij ook een slaaf geworden’ (",
+          "after": ").",
+          "spans": [
+            [
+              4809,
+              4821
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "23129f4a3f1a396021546405",
+          "quote": "Rom. 3:20, 28",
+          "before": "gd wordt, zonder de werken van de wet’ (",
+          "after": ").",
+          "spans": [
+            [
+              5394,
+              5407
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "1b28bb8e500ba37fcda8c68c",
+          "quote": "Rom. 3:31",
+          "before": "t! Integendeel, wij bevestigen de wet’ (",
+          "after": ").",
+          "spans": [
+            [
+              5918,
+              5927
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "7ae67775112fc8890b55c02c",
+          "quote": "Rom. 6:1-2",
+          "before": "nde gestorven zijn, nog daarin leven?’ (",
+          "after": ").",
+          "spans": [
+            [
+              6625,
+              6635
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "036b8fb38cf934270ca01bb8",
+          "quote": "Rom. 7:22",
+          "before": "et van de zonde, die in mijn leden is’ (",
+          "after": "). Het lijdt geen twijfel dat we soldate",
+          "spans": [
+            [
+              7045,
+              7054
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "209cc2b406e1929341f397e2",
+          "quote": "Rom. 8:3",
+          "before": "et vlees wandelen, maar naar de Geest’ (",
+          "after": ").",
+          "spans": [
+            [
+              8354,
+              8362
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "9b1af0e3fb7d4078a2e8ccea",
+          "quote": "Rom. 8:11",
+          "before": "maken door Zijn Geest, Die in u woont’ (",
+          "after": "). Maar we moeten ervoor oppassen dat we",
+          "spans": [
+            [
+              8706,
+              8715
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "b52077cd56d84c19486b9c26",
+          "quote": "Ezechiël 36:26",
+          "before": "gen dat ons geloof de wet bevestigt. In ",
+          "after": " werd voorzegd: ‘Ik zal u een nieuw hart",
+          "spans": [
+            [
+              11247,
+              11261
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "5c460bf0b6b822e0deef9f01",
+          "quote": "Ef. 2:8",
+          "before": "eft, opdat wij daarin zouden wandelen’ (",
+          "after": ").",
+          "spans": [
+            [
+              12000,
+              12007
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "eccdef4beeba55a54fcdb547",
+          "quote": "Luk. 4:18",
+          "before": "erslagenen heen te zenden in vrijheid’ (",
+          "after": "). Christus overwon de smet en de macht ",
+          "spans": [
+            [
+              13745,
+              13754
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "30512768a939443bcccc24c8",
+          "quote": "Rom. 5:15",
+          "before": "istus, overvloedig geweest voor velen’ (",
+          "after": ").",
+          "spans": [
+            [
+              14211,
+              14220
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "4b19db044f664b27a01348dd",
+          "quote": "Ef. 4:24",
+          "before": "n ware rechtvaardigheid en heiligheid’ (",
+          "after": ", zie ook Kol. 3:10).",
+          "spans": [
+            [
+              14644,
+              14652
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "a009d1d65301f0334763cda7",
+          "quote": "Kol. 3:10",
+          "before": "gheid en heiligheid’ (Ef. 4:24, zie ook ",
+          "after": ").",
+          "spans": [
+            [
+              14662,
+              14671
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "fcbea628e27baceafcd6cce7",
+          "quote": "Joh. 17:15-19",
+          "before": "geheiligd mogen zijn door de waarheid’ (",
+          "after": ").",
+          "spans": [
+            [
+              15938,
+              15951
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "59bca2f7b1a8b10b52a86d7f",
+          "quote": "Rom. 10:17",
+          "before": " en het gehoor door het Woord van God’ (",
+          "after": ").",
+          "spans": [
+            [
+              16432,
+              16442
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "5230bd88bbbc769ec948a11b0f961883b606d0ac74894727aab3e6cbb3d3bd00"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:pt:06c53001a59620902254cb7142353bb034c762cd333839cd83368f5f0b0084e2:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "pt",
+      "content_hash": "06c53001a59620902254cb7142353bb034c762cd333839cd83368f5f0b0084e2",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "88b029f70f3ef43d7ef07c89",
+          "quote": "Romanos 7:24",
+          "before": "ços débeis, o apóstolo Paulo exclama em ",
+          "after": ": “Miserável homem que eu sou! Quem me l",
+          "spans": [
+            [
+              206,
+              218
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "f9ea2c901107de1b3887434a",
+          "quote": "Romanos 7:15",
+          "before": "ivocada por inúmeras almas derrotadas é ",
+          "after": ": “Porque o que faço não aprovo; pois o ",
+          "spans": [
+            [
+              1708,
+              1720
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "c3ce0219f8e51ca957260053",
+          "quote": "2 Pe. 2:19",
+          "before": "é vencido, do tal faz-se também servo” (",
+          "after": ").",
+          "spans": [
+            [
+              4629,
+              4639
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "8fb14ef4bd1659283cbefe00",
+          "quote": "Rm. 3:20, 28",
+          "before": "tificado pela fé, sem as obras da lei” (",
+          "after": ").",
+          "spans": [
+            [
+              5216,
+              5228
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "f347ccb5875adc5a0ea590fd",
+          "quote": "Rm. 3:31",
+          "before": "a nenhuma! Antes, estabelecemos a lei” (",
+          "after": ").",
+          "spans": [
+            [
+              5733,
+              5741
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "c5ab74820023dc26ed1c89fd",
+          "quote": "Rm. 6:1-2",
+          "before": " o pecado, como viveremos ainda nele?” (",
+          "after": ").",
+          "spans": [
+            [
+              6381,
+              6390
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "6ed076581defcafaae8c38b3",
+          "quote": "Rm. 7:22",
+          "before": "i do pecado que está nos meus membros” (",
+          "after": "). Não há dúvida de que somos soldados n",
+          "spans": [
+            [
+              6772,
+              6780
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "6529fde48e3035d321fcadee",
+          "quote": "Rm. 8:3",
+          "before": "gundo a carne, mas segundo o Espírito” (",
+          "after": ").",
+          "spans": [
+            [
+              8009,
+              8016
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "bc7c17904dfab54737e1a8c5",
+          "quote": "Rm. 8:11",
+          "before": ", pelo seu Espírito que em vós habita” (",
+          "after": "). Mas devemos ter cuidado para não entr",
+          "spans": [
+            [
+              8359,
+              8367
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "3a6ff5d8fba2726ae4f89b95",
+          "quote": "Ezequiel 36:26",
+          "before": "aulo, que nossa fé estabelece a lei. Em ",
+          "after": ", foi profetizado: “E vos darei um coraç",
+          "spans": [
+            [
+              10736,
+              10750
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "dbf2867400fdbeb7064510a4",
+          "quote": "Ef. 2:8",
+          "before": "ão preparou para que andássemos nelas” (",
+          "after": ").",
+          "spans": [
+            [
+              11459,
+              11466
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "0c083cd80798237311a757d7",
+          "quote": "Lc. 4:18",
+          "before": "s, para pôr em liberdade os oprimidos” (",
+          "after": "). Cristo venceu a mancha e o poder do p",
+          "spans": [
+            [
+              13124,
+              13132
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "72135c2394fdef99defd1545",
+          "quote": "Rm. 5:15",
+          "before": " Jesus Cristo, abundaram sobre muitos” (",
+          "after": ").",
+          "spans": [
+            [
+              13504,
+              13512
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "44cd6f5c1b8e5f609560ab58",
+          "quote": "Ef. 4:24",
+          "before": "ado em verdadeira justiça e santidade” (",
+          "after": "; ver também Cl. 3:10).",
+          "spans": [
+            [
+              13922,
+              13930
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "8872aa5f6f4801ef114d0d51",
+          "quote": "Cl. 3:10",
+          "before": "tiça e santidade” (Ef. 4:24; ver também ",
+          "after": ").",
+          "spans": [
+            [
+              13943,
+              13951
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "d475b394c9a91bee86701b66",
+          "quote": "Jo. 17:15-19",
+          "before": "ém eles sejam santificados na verdade” (",
+          "after": ").",
+          "spans": [
+            [
+              15088,
+              15100
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "5793f2787b700572f8714035",
+          "quote": "Rm. 10:17",
+          "before": "ouvir, e o ouvir pela palavra de Deus” (",
+          "after": ").",
+          "spans": [
+            [
+              15536,
+              15545
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "9ff4a64f5fa3b4e7f883bce16f529d8df42f9f7dce4c0ddc1aa65d510d4fdf52"
     },
     "598a388a-7ddf-451e-95a5-626e530d27e5:ru:871a5ab7ac3280a5b8120aab5bf74531a93756e8c5e4925c1cc315f9a5feaeeb:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
