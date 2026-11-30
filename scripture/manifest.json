@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "3da62c635e3baeeae584a69fdaa6e74850a0bc7c6f9e1245413fc659a9e6f745",
+  "integrity": "0f05051ef22f171507191eba71aebc0b4df902a2c83d57851331a418519fa1ae",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -191868,6 +191868,287 @@
       ],
       "record_hash": "0973d583242ce83e35979266e30ef290072ff74dc0170e62885c606b1d8d15a4"
     },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:de:5fb6dfe56e9e4ebb71582422ef21ad7ea9b1bf8fca2bcbc2c5e1e13eb1511225:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "de",
+      "content_hash": "5fb6dfe56e9e4ebb71582422ef21ad7ea9b1bf8fca2bcbc2c5e1e13eb1511225",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "e984eec4dd85fa69c7ed4cdf",
+          "quote": "Römer 7",
+          "before": "nserer schwachen Bemühungen und ruft in ",
+          "after": ",24 aus: „Ich elender Mensch! Wer wird m",
+          "spans": [
+            [
+              210,
+              217
+            ]
+          ],
+          "osis": "Rom.7.1-Rom.7.25",
+          "queries": [
+            "45 7:1-25"
+          ]
+        },
+        {
+          "id": "ffb2cbfd9e655762327dfe17",
+          "quote": "Römer 7,15",
+          "before": "elen am häufigsten falsch zitieren, ist ",
+          "after": ": „Denn was ich tue, das erkenne ich nic",
+          "spans": [
+            [
+              1796,
+              1806
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "3f9ea87aa4a218e58f138ad8",
+          "quote": "2. Petrus 2",
+          "before": "d, dessen Knecht ist er auch geworden“ (",
+          "after": ",19).",
+          "spans": [
+            [
+              4938,
+              4949
+            ]
+          ],
+          "osis": "2Pet.2.1-2Pet.2.22",
+          "queries": [
+            "61 2:1-22"
+          ]
+        },
+        {
+          "id": "0459119f8cb9430ce28dbde6",
+          "quote": "Römer 3",
+          "before": "fertigt wird, ohne Werke des Gesetzes“ (",
+          "after": ",20.28).",
+          "spans": [
+            [
+              5531,
+              5538
+            ]
+          ],
+          "osis": "Rom.3.1-Rom.3.31",
+          "queries": [
+            "45 3:1-31"
+          ]
+        },
+        {
+          "id": "f8368f970dde10411771d773",
+          "quote": "Römer 3",
+          "before": "ne! Sondern wir bestätigen das Gesetz“ (",
+          "after": ",31).",
+          "spans": [
+            [
+              6039,
+              6046
+            ]
+          ],
+          "osis": "Rom.3.1-Rom.3.31",
+          "queries": [
+            "45 3:1-31"
+          ]
+        },
+        {
+          "id": "e090ef8e35ae2d432b69280f",
+          "quote": "Römer 6,1–2",
+          "before": "d, wie sollten wir noch in ihr leben?“ (",
+          "after": ")?",
+          "spans": [
+            [
+              6742,
+              6753
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "03ba12dc8a3cbd4f9a58339a",
+          "quote": "Römer 7",
+          "before": "der Sünde, das in meinen Gliedern ist“ (",
+          "after": ",22). Es besteht kein Zweifel, dass wir ",
+          "spans": [
+            [
+              7194,
+              7201
+            ]
+          ],
+          "osis": "Rom.7.1-Rom.7.25",
+          "queries": [
+            "45 7:1-25"
+          ]
+        },
+        {
+          "id": "03bc0e09e05398786d091c76",
+          "quote": "Römer 8,3",
+          "before": "eisch, sondern nach dem Geist wandeln“ (",
+          "after": ").",
+          "spans": [
+            [
+              8539,
+              8548
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "97aec13a95725c8415e4ecd7",
+          "quote": "Römer 8,11",
+          "before": "durch seinen Geist, der in euch wohnt“ (",
+          "after": "). Doch wir müssen uns davor hüten, in e",
+          "spans": [
+            [
+              8926,
+              8936
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "fa43b990e064c98e6da0cdbb",
+          "quote": "Hesekiel 36,26",
+          "before": "s unser Glaube das Gesetz bestätigt. In ",
+          "after": " wurde prophezeit: „Ich will euch ein ne",
+          "spans": [
+            [
+              11700,
+              11714
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "cce671338a708b2f4f213f03",
+          "quote": "Epheser 2",
+          "before": "eitet hat, damit wir in ihnen wandeln“ (",
+          "after": ",8).",
+          "spans": [
+            [
+              12478,
+              12487
+            ]
+          ],
+          "osis": "Eph.2.1-Eph.2.22",
+          "queries": [
+            "49 2:1-22"
+          ]
+        },
+        {
+          "id": "2475235b7de262017bf0ccbf",
+          "quote": "Lukas 4,18",
+          "before": "e Zerschlagenen in Freiheit zu setzen“ (",
+          "after": "). Christus überwand den Makel und die M",
+          "spans": [
+            [
+              14311,
+              14321
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "48c6c0977f9ed314c1102f8b",
+          "quote": "Römer 5,15",
+          "before": "s den vielen reichlich zuteilgeworden“ (",
+          "after": ").",
+          "spans": [
+            [
+              14795,
+              14805
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "fd084033d6d1d36f92521f6d",
+          "quote": "Epheser 4",
+          "before": "n wahrer Gerechtigkeit und Heiligkeit“ (",
+          "after": ",24, siehe auch Kolosser 3,10).",
+          "spans": [
+            [
+              15248,
+              15257
+            ]
+          ],
+          "osis": "Eph.4.1-Eph.4.32",
+          "queries": [
+            "49 4:1-32"
+          ]
+        },
+        {
+          "id": "7c3289d8152261e193c15ee3",
+          "quote": "Kolosser 3",
+          "before": "d Heiligkeit“ (Epheser 4,24, siehe auch ",
+          "after": ",10).",
+          "spans": [
+            [
+              15273,
+              15283
+            ]
+          ],
+          "osis": "Col.3.1-Col.3.25",
+          "queries": [
+            "51 3:1-25"
+          ]
+        },
+        {
+          "id": "f6e9334dc94d4c691db6ff53",
+          "quote": "Johannes 17,15–19",
+          "before": " auch sie in Wahrheit geheiligt seien“ (",
+          "after": ").",
+          "spans": [
+            [
+              16632,
+              16649
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "63ebde8ac21c727d66772980",
+          "quote": "Römer 10",
+          "before": "rkündigung aber durch das Wort Gottes“ (",
+          "after": ",17).",
+          "spans": [
+            [
+              17131,
+              17139
+            ]
+          ],
+          "osis": "Rom.10.1-Rom.10.21",
+          "queries": [
+            "45 10:1-21"
+          ]
+        }
+      ],
+      "record_hash": "eea43f0bce65e506c9a1329c8c876485fa6d5069e11d8a66729dd750cdc58e3f"
+    },
     "598a388a-7ddf-451e-95a5-626e530d27e5:en:46bd8229c25db5b047d9aac15533017f5d9d81ce96899c5cfc7de95ed4399b3f:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
       "locale": "en",
@@ -193809,6 +194090,288 @@
         }
       ],
       "record_hash": "377775573f8d073e24508ee1bbd7d7111231574c5c979697aa4a845221483d45"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:sw:4d7084614e7653646324979f83bdd6cf2ea673ac585146f9da1dda2e2640a9e2:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "sw",
+      "content_hash": "4d7084614e7653646324979f83bdd6cf2ea673ac585146f9da1dda2e2640a9e2",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "2ff409634cc5464aad4e905b",
+          "quote": "Warumi 7:24",
+          "before": "haifu, mtume Paulo anapaza sauti katika ",
+          "after": ", “Mimi maskini! Ni nani atakayeniokoa n",
+          "spans": [
+            [
+              213,
+              224
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "3dae371397baef9158361def",
+          "quote": "Warumi 7:15",
+          "before": "i zaidi na roho nyingi zilizoshindwa ni ",
+          "after": ", “Kwa maana lile nitendalo silikubali; ",
+          "spans": [
+            [
+              1673,
+              1684
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "b8ba54d8c010f2d2811c5a3e",
+          "quote": "2 Pet. 2:19",
+          "before": "tu huwa mtumwa wa kile kinachomshinda” (",
+          "after": ").",
+          "spans": [
+            [
+              4598,
+              4609
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "a3038593449f960e334b49b0",
+          "quote": "Rum. 3:20, 28",
+          "before": "ki kwa imani pasipo matendo ya sheria” (",
+          "after": ").",
+          "spans": [
+            [
+              5190,
+              5203
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "a7c6392a8fc26254b09e13e7",
+          "quote": "Rum. 3:31",
+          "before": "nyume cha hayo, twaithibitisha sheria” (",
+          "after": ").",
+          "spans": [
+            [
+              5679,
+              5688
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "3d1fb4000cc3371fe6c46daa",
+          "quote": "Rum. 6:1-2",
+          "before": " dhambi tutaishije tena katika dhambi” (",
+          "after": ")?",
+          "spans": [
+            [
+              6368,
+              6378
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "a5a9097a4c9a5a0b12cacca8",
+          "quote": "Rum. 7:22",
+          "before": " ya dhambi iliyo katika viungo vyangu” (",
+          "after": "). Hakuna shaka kwamba sisi ni askari ka",
+          "spans": [
+            [
+              6769,
+              6778
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "3853afe5ca869e7a59d058d6",
+          "quote": "Rum. 8:3",
+          "before": "ta mambo ya mwili, bali mambo ya Roho” (",
+          "after": ").",
+          "spans": [
+            [
+              8046,
+              8054
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "2163659c2bda65f085472524",
+          "quote": "Rum. 8:11",
+          "before": "ufa kwa Roho wake anayekaa ndani yenu” (",
+          "after": "). Lakini lazima tujilinde dhidi ya kuin",
+          "spans": [
+            [
+              8393,
+              8402
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "9ef455418a4a4316be88f96e",
+          "quote": "Ezekieli 36:26",
+          "before": " imani yetu huthibitisha sheria. Katika ",
+          "after": ", ilitabiriwa, “Nami nitawapa moyo mpya,",
+          "spans": [
+            [
+              10841,
+              10855
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "84d48f9d4e0223ff9475246d",
+          "quote": "Efe. 2:8",
+          "before": "ungu aliyatengeneza ili tuenende nayo” (",
+          "after": ").",
+          "spans": [
+            [
+              11580,
+              11588
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "13a428618b8cb20ee4cd93a6",
+          "quote": "Luka 4:18",
+          "before": " kuona tena, kuwaacha huru waliosetwa” (",
+          "after": "). Kristo alishinda doa na nguvu ya dham",
+          "spans": [
+            [
+              13133,
+              13142
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "8d23737858a9082a30bd1e9f",
+          "quote": "Rum. 5:15",
+          "before": "sto, kimezidi kwa ajili ya wale wengi” (",
+          "after": ").",
+          "spans": [
+            [
+              13533,
+              13542
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "3a846b57bb0dc5aeed92056f",
+          "quote": "Efe. 4:24",
+          "before": "ngu katika haki na utakatifu wa kweli” (",
+          "after": ", tazama pia Kol. 3:10).",
+          "spans": [
+            [
+              13918,
+              13927
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "2b403f07529bdb2d6547fe11",
+          "quote": "Kol. 3:10",
+          "before": "katifu wa kweli” (Efe. 4:24, tazama pia ",
+          "after": ").",
+          "spans": [
+            [
+              13940,
+              13949
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "896a1cf583908339707a91e7",
+          "quote": "Yoh. 17:15-19",
+          "before": "we, ili na hao watakaswe katika kweli” (",
+          "after": ").",
+          "spans": [
+            [
+              15125,
+              15138
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "71749390ec55033a8de2c7da",
+          "quote": "Rum. 10:17",
+          "before": "ia, na kusikia huja kwa neno la Mungu” (",
+          "after": ").",
+          "spans": [
+            [
+              15541,
+              15551
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "97931b90535070f6a51e63f8d3cab79adf0ba53e6dda3e9b083295385116e9ca"
     },
     "598a388a-7ddf-451e-95a5-626e530d27e5:zh-Hans:41ae46860d63625a010c8db63662db8e60fafb878844cfc8395268058dffcf68:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
