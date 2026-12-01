@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "33405f32ae1192eea189d5afc869a5d2ad4443a6cb874888ca484295dd2a88dc",
+  "integrity": "ba7a758828d84d4c75e92b16ae215b4f2bc4b4f3d9702abe6af09b0e74121a50",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -5352,6 +5352,31 @@
         }
       ],
       "record_hash": "8cbf18b809338b550263cbdf16b8773be2dc0ddc33e9e5085f136ac068c3d996"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:es:b22c088e40befdf63c7ac44a0dbad9ee007992ed0cdf27094a3a3f890c6aabc7:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "es",
+      "content_hash": "b22c088e40befdf63c7ac44a0dbad9ee007992ed0cdf27094a3a3f890c6aabc7",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "2b9e15b59aa271594f65b50e",
+          "quote": "Mal 4:6",
+          "before": "enga y hiera la tierra con maldición». (",
+          "after": ")",
+          "spans": [
+            [
+              783,
+              790
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "24729d5aa9b556999bcf6ffd47765f2f6cc2f8f97a491a783b1500ca96b6101c"
     },
     "03aeecbd-d94b-4302-ab98-91188987c81e:en:b121a20d316724582943b95abfbcc318d611d8b1111b00552109dfa4b70954dd:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "03aeecbd-d94b-4302-ab98-91188987c81e",
@@ -193244,6 +193269,47 @@
         }
       ],
       "record_hash": "02f136950aae8ef85cd875f1a0140f730427831c0f7894389c3939d78263acce"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:he:93bdf4053eb0849aa33879f1c9b56bfb315d5d2275145c6775f36d0726a5b503:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "he",
+      "content_hash": "93bdf4053eb0849aa33879f1c9b56bfb315d5d2275145c6775f36d0726a5b503",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "527fb9324b3be5a983b41925",
+          "quote": "לוקס 4:18",
+          "before": "יים לעיוורים, ולשלח לחופשי את העשוקים״ (",
+          "after": "). המשיח גבר על כתם החטא ועל כוחו, שהחל ",
+          "spans": [
+            [
+              9480,
+              9489
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "5b27f35699105def40fd3127",
+          "quote": "יוחנן 17:15-19",
+          "before": "את עצמי, כדי שגם הם יהיו מקודשים באמת״ (",
+          "after": ").",
+          "spans": [
+            [
+              10952,
+              10966
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        }
+      ],
+      "record_hash": "93c5ed905de8400c396093d5eca2793535d1fc3548691544c673392e4eb27ada"
     },
     "598a388a-7ddf-451e-95a5-626e530d27e5:id:406d2766080b11c8ac6a7720519f99a96fa7d9f0aaadd29e795c61a3f88ed64e:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
@@ -497119,6 +497185,31 @@
         }
       ],
       "record_hash": "c57a596e0dceeb8cafa71e531011213a480000960acf05e3710b3683ace8b3f7"
+    },
+    "fe94355d-8741-49a7-8f66-16003daa3f89:ru:8c4eebbe8a8b0d7c3b3308b39850c73185ea1d13d31633a353a797fe4e5dd252:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "fe94355d-8741-49a7-8f66-16003daa3f89",
+      "locale": "ru",
+      "content_hash": "8c4eebbe8a8b0d7c3b3308b39850c73185ea1d13d31633a353a797fe4e5dd252",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "ff3ec837db35bb9491f5f233",
+          "quote": "Луки 24:28-29",
+          "before": "е». И Он вошёл, чтобы остаться с ними — ",
+          "after": ".",
+          "spans": [
+            [
+              6331,
+              6344
+            ]
+          ],
+          "osis": "Luke.24.28-Luke.24.29",
+          "queries": [
+            "42 24:28-29"
+          ]
+        }
+      ],
+      "record_hash": "059d28211d34817c825718fa6e1feb59d2837c2cb5af678ccb96b542c88aaab6"
     },
     "fe94355d-8741-49a7-8f66-16003daa3f89:sv:938a940d0f2812cb4d6f059eefd2ed113e0c6fe87cbfd54aebd339b5cefcc604:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "fe94355d-8741-49a7-8f66-16003daa3f89",
