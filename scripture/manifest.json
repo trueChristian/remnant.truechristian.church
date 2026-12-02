@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "ba7a758828d84d4c75e92b16ae215b4f2bc4b4f3d9702abe6af09b0e74121a50",
+  "integrity": "20416be8a6a621048ba2e249e98e9ca7cfab63c1a08f77442a3ef96546f628b8",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -5377,6 +5377,31 @@
         }
       ],
       "record_hash": "24729d5aa9b556999bcf6ffd47765f2f6cc2f8f97a491a783b1500ca96b6101c"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:fr:d2693b77b2dbe3e9a96434bec735c53ce644a84f5d4355a0e90a51e6f02b9305:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "fr",
+      "content_hash": "d2693b77b2dbe3e9a96434bec735c53ce644a84f5d4355a0e90a51e6f02b9305",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "2321d5ea36ea2c25371446e9",
+          "quote": "Mal 4:6",
+          "before": "e vienne frapper le pays d’interdit. » (",
+          "after": ")",
+          "spans": [
+            [
+              805,
+              812
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "92ab5ff109b0305d717490afc801c680bfc62889e514ad78ccfee289e9040f3e"
     },
     "03aeecbd-d94b-4302-ab98-91188987c81e:en:b121a20d316724582943b95abfbcc318d611d8b1111b00552109dfa4b70954dd:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "03aeecbd-d94b-4302-ab98-91188987c81e",
@@ -193592,6 +193617,288 @@
         }
       ],
       "record_hash": "2035afa6660a3e5a83c7e5bb83695b9c10db410bb04a51fca4230af8b821851b"
+    },
+    "598a388a-7ddf-451e-95a5-626e530d27e5:it:fff0b839e28b13e45d0004a978cf8495b0348a5621395fba6b2b119f2d19c1a4:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
+      "locale": "it",
+      "content_hash": "fff0b839e28b13e45d0004a978cf8495b0348a5621395fba6b2b119f2d19c1a4",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "358b1a694e736b8022a010f1",
+          "quote": "Romani 7:24",
+          "before": "eboli sforzi, l’apostolo Paolo grida in ",
+          "after": ": «Me infelice! Chi mi libererà da quest",
+          "spans": [
+            [
+              209,
+              220
+            ]
+          ],
+          "osis": "Rom.7.24",
+          "queries": [
+            "45 7:24"
+          ]
+        },
+        {
+          "id": "d266781ad53234eb0d597850",
+          "quote": "Romani 7:15",
+          "before": "rrato da innumerevoli anime sconfitte è ",
+          "after": ": «Infatti non approvo ciò che faccio: p",
+          "spans": [
+            [
+              1772,
+              1783
+            ]
+          ],
+          "osis": "Rom.7.15",
+          "queries": [
+            "45 7:15"
+          ]
+        },
+        {
+          "id": "d56452fa76519a48fcbbbfd1",
+          "quote": "2 Pietro 2:19",
+          "before": "i uno è schiavo di ciò che l’ha vinto» (",
+          "after": ").",
+          "spans": [
+            [
+              4869,
+              4882
+            ]
+          ],
+          "osis": "2Pet.2.19",
+          "queries": [
+            "61 2:19"
+          ]
+        },
+        {
+          "id": "8869250ea63377a7cfda12b3",
+          "quote": "Romani 3:20, 28",
+          "before": "e la fede, senza le opere della legge» (",
+          "after": ").",
+          "spans": [
+            [
+              5466,
+              5481
+            ]
+          ],
+          "osis": "Rom.3.20,Rom.3.28",
+          "queries": [
+            "45 3:20",
+            "45 3:28"
+          ]
+        },
+        {
+          "id": "d161f5ebb07ce62c832ce513",
+          "quote": "Romani 3:31",
+          "before": " di certo! Anzi, confermiamo la legge» (",
+          "after": ").",
+          "spans": [
+            [
+              5971,
+              5982
+            ]
+          ],
+          "osis": "Rom.3.31",
+          "queries": [
+            "45 3:31"
+          ]
+        },
+        {
+          "id": "4472fe118e57634823250d66",
+          "quote": "Romani 6:1-2",
+          "before": " peccato, come vivremo ancora in esso» (",
+          "after": ")?",
+          "spans": [
+            [
+              6612,
+              6624
+            ]
+          ],
+          "osis": "Rom.6.1-Rom.6.2",
+          "queries": [
+            "45 6:1-2"
+          ]
+        },
+        {
+          "id": "727d3a3759fb30e0fea6684e",
+          "quote": "Romani 7:22",
+          "before": "ge del peccato che è nelle mie membra» (",
+          "after": "). Non c’è dubbio che siamo soldati in g",
+          "spans": [
+            [
+              7035,
+              7046
+            ]
+          ],
+          "osis": "Rom.7.22",
+          "queries": [
+            "45 7:22"
+          ]
+        },
+        {
+          "id": "4ca035ac6df946db1a1d19d4",
+          "quote": "Romani 8:3",
+          "before": "econdo la carne ma secondo lo Spirito» (",
+          "after": ").",
+          "spans": [
+            [
+              8374,
+              8384
+            ]
+          ],
+          "osis": "Rom.8.3",
+          "queries": [
+            "45 8:3"
+          ]
+        },
+        {
+          "id": "e3149a276a6d1f6c69dff479",
+          "quote": "Romani 8:11",
+          "before": "ezzo del suo Spirito che abita in voi» (",
+          "after": "). Dobbiamo però guardarci dal cadere in",
+          "spans": [
+            [
+              8736,
+              8747
+            ]
+          ],
+          "osis": "Rom.8.11",
+          "queries": [
+            "45 8:11"
+          ]
+        },
+        {
+          "id": "e6286b5f4b032bb6982b3613",
+          "quote": "Ezechiele 36:26",
+          "before": "he la nostra fede conferma la legge. In ",
+          "after": " era stato profetizzato: «Vi darò un cuo",
+          "spans": [
+            [
+              11289,
+              11304
+            ]
+          ],
+          "osis": "Ezek.36.26",
+          "queries": [
+            "26 36:26"
+          ]
+        },
+        {
+          "id": "9cb230e45dde88aaa950f493",
+          "quote": "Efesini 2:8",
+          "before": "nte preparate affinché le pratichiamo» (",
+          "after": ").",
+          "spans": [
+            [
+              12069,
+              12080
+            ]
+          ],
+          "osis": "Eph.2.8",
+          "queries": [
+            "49 2:8"
+          ]
+        },
+        {
+          "id": "4ef5987e5dfffc0ec2d4851f",
+          "quote": "Luca 4:18",
+          "before": "per rimettere in libertà gli oppressi» (",
+          "after": "). Cristo ha sopraffatto la macchia e il",
+          "spans": [
+            [
+              13750,
+              13759
+            ]
+          ],
+          "osis": "Luke.4.18",
+          "queries": [
+            "42 4:18"
+          ]
+        },
+        {
+          "id": "fb31226e5def1935e1e609dd",
+          "quote": "Romani 5:15",
+          "before": " Gesù Cristo, sono abbon dati a molti» (",
+          "after": ").",
+          "spans": [
+            [
+              14182,
+              14193
+            ]
+          ],
+          "osis": "Rom.5.15",
+          "queries": [
+            "45 5:15"
+          ]
+        },
+        {
+          "id": "8c0a9811dfea04a127e2d173",
+          "quote": "Efesini 4:24",
+          "before": "do Dio nella vera giustizia e santità» (",
+          "after": ", si veda anche Colossesi 3:10).",
+          "spans": [
+            [
+              14593,
+              14605
+            ]
+          ],
+          "osis": "Eph.4.24",
+          "queries": [
+            "49 4:24"
+          ]
+        },
+        {
+          "id": "4f9b5ab912b6e22a6f3ab6f3",
+          "quote": "Colossesi 3:10",
+          "before": "e santità» (Efesini 4:24, si veda anche ",
+          "after": ").",
+          "spans": [
+            [
+              14621,
+              14635
+            ]
+          ],
+          "osis": "Col.3.10",
+          "queries": [
+            "51 3:10"
+          ]
+        },
+        {
+          "id": "374bd59a314f6b94a07d95de",
+          "quote": "Giovanni 17:15-19",
+          "before": " siano santificati mediante la verità» (",
+          "after": ").",
+          "spans": [
+            [
+              15853,
+              15870
+            ]
+          ],
+          "osis": "John.17.15-John.17.19",
+          "queries": [
+            "43 17:15-19"
+          ]
+        },
+        {
+          "id": "5378a31966cf1219d9621024",
+          "quote": "Romani 10:17",
+          "before": "e l’ascolto viene dalla parola di Dio» (",
+          "after": ").",
+          "spans": [
+            [
+              16338,
+              16350
+            ]
+          ],
+          "osis": "Rom.10.17",
+          "queries": [
+            "45 10:17"
+          ]
+        }
+      ],
+      "record_hash": "1129932fb21ea21b69b0a2705bdbbe84a044b1f7f02afa7050af9db2c3e33479"
     },
     "598a388a-7ddf-451e-95a5-626e530d27e5:nb:dcf2c2d97778051d9c27e61be5f458ea213a2c3157b12c0e39695605590a2be8:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "598a388a-7ddf-451e-95a5-626e530d27e5",
