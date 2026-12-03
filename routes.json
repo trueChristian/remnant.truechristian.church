@@ -106130,11 +106130,12 @@
       },
       "1c698fb4-f4e6-419b-bdcc-1b25cbe2b035": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "understanding-submission",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "महिलाएँ",
+        "alias": "अधीनता-को-समझना",
+        "history": [
+          "/hi/articles/understanding-submission/"
+        ],
+        "fallback": false
       },
       "1c6bc9f7-00f7-490f-8b4e-97310b31eb9e": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -115573,11 +115574,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
+        "category_slug": "ulasan-buku",
         "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "history": [
+          "/id/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -121323,11 +121325,12 @@
       },
       "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "thoughts-on-the-martyrs-mirror",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kisah-rumah-tangga",
+        "alias": "renungan-tentang-the-martyrs-mirror",
+        "history": [
+          "/id/articles/thoughts-on-the-martyrs-mirror/"
+        ],
+        "fallback": false
       },
       "cbfbc379-cb4c-49a9-8119-2119ce52b24f": {
         "category_id": "2929e2be-19ce-58e2-97aa-0ab40108e60a",
@@ -214641,11 +214644,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "书评",
+        "alias": "追求敬虔的后裔",
+        "history": [
+          "/zh-Hans/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",

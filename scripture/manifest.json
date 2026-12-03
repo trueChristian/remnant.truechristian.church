@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "20416be8a6a621048ba2e249e98e9ca7cfab63c1a08f77442a3ef96546f628b8",
+  "integrity": "ac3552038a8d2e0388bb69f58c131d4965a32f59c7d6421b19a5756be8fe3e8c",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -5402,6 +5402,56 @@
         }
       ],
       "record_hash": "92ab5ff109b0305d717490afc801c680bfc62889e514ad78ccfee289e9040f3e"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:id:3c9b05042c9ca41bb2e4329040458e6e1eed56818a3eb25e705b97ffd16f0d47:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "id",
+      "content_hash": "3c9b05042c9ca41bb2e4329040458e6e1eed56818a3eb25e705b97ffd16f0d47",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "979cf185f6fcced06848138e",
+          "quote": "Mal 4:6",
+          "before": " datang menghantam bumi dengan kutuk.” (",
+          "after": ")",
+          "spans": [
+            [
+              794,
+              801
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "41531b7a4f5a3d2a53c84c9067d3edc7e7382970872b00667e6f3b09261afa4e"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:zh-Hans:2df0005a79df698000c6273531f0c9a1efb49a07b2cc947a272b65fde58b5a28:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "zh-Hans",
+      "content_hash": "2df0005a79df698000c6273531f0c9a1efb49a07b2cc947a272b65fde58b5a28",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "485a77dd0a5526df9c606d3b",
+          "quote": "玛拉基书 4:6",
+          "before": "的应许：“他必使父亲的心转向儿女，儿女的心转向父亲，免得我来以咒诅击打这地。”（",
+          "after": "）",
+          "spans": [
+            [
+              275,
+              283
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "35f989a2c4a6b2a10a2698a51147378b68e05ee0aaddace7a27b42875ef09f72"
     },
     "03aeecbd-d94b-4302-ab98-91188987c81e:en:b121a20d316724582943b95abfbcc318d611d8b1111b00552109dfa4b70954dd:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "03aeecbd-d94b-4302-ab98-91188987c81e",
@@ -62094,6 +62144,208 @@
       ],
       "record_hash": "d99187452a9efb1398580319962feed8648a8064d6ce45ab0f31d01fa18b66a1"
     },
+    "1c698fb4-f4e6-419b-bdcc-1b25cbe2b035:hi:42de9610fd9d8b42f50e9371b7f57374b72df4e78fb42b7f859de2c0bc173311:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "1c698fb4-f4e6-419b-bdcc-1b25cbe2b035",
+      "locale": "hi",
+      "content_hash": "42de9610fd9d8b42f50e9371b7f57374b72df4e78fb42b7f859de2c0bc173311",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "8ff7fa91151a9206d9daf15e",
+          "quote": "इफिसियों 5:33",
+          "before": "नी ध्यान रखे कि वह अपने पति का आदर करे –",
+          "after": ".",
+          "spans": [
+            [
+              1601,
+              1614
+            ]
+          ],
+          "osis": "Eph.5.33",
+          "queries": [
+            "49 5:33"
+          ]
+        },
+        {
+          "id": "6d89a4147bc06c817cbded29",
+          "quote": "1 पतरस 3:1",
+          "before": "हे पत्नियो, अपने-अपने पति के अधीन रहो… –",
+          "after": ".",
+          "spans": [
+            [
+              1707,
+              1717
+            ]
+          ],
+          "osis": "1Pet.3.1",
+          "queries": [
+            "60 3:1"
+          ]
+        },
+        {
+          "id": "582eab33882a1be14b66531f",
+          "quote": "1 पतरस 3:6",
+          "before": "उसे स्वामी कहा: तुम उसी की बेटियाँ हो… –",
+          "after": ".",
+          "spans": [
+            [
+              1854,
+              1864
+            ]
+          ],
+          "osis": "1Pet.3.6",
+          "queries": [
+            "60 3:6"
+          ]
+        },
+        {
+          "id": "7e29b562b029ff08df6f2b93",
+          "quote": "इफिसियों 5:22",
+          "before": "ने-अपने पति के अधीन रहो, जैसे प्रभु के –",
+          "after": ".",
+          "spans": [
+            [
+              1959,
+              1972
+            ]
+          ],
+          "osis": "Eph.5.22",
+          "queries": [
+            "49 5:22"
+          ]
+        },
+        {
+          "id": "09870e751c8004060c87cc3d",
+          "quote": "1 कुरिन्थियों 11:3",
+          "before": "र पुरुष है; और मसीह का सिर परमेश्वर है –",
+          "after": ".",
+          "spans": [
+            [
+              2127,
+              2145
+            ]
+          ],
+          "osis": "1Cor.11.3",
+          "queries": [
+            "46 11:3"
+          ]
+        },
+        {
+          "id": "8c680ba33aee160ad9c6d13a",
+          "quote": "1 तीमुथियुस 2:11-14",
+          "before": "स्त्री धोखे में पड़कर अपराध में पड़ गई –",
+          "after": ".",
+          "spans": [
+            [
+              2424,
+              2443
+            ]
+          ],
+          "osis": "1Tim.2.11-1Tim.2.14",
+          "queries": [
+            "54 2:11-14"
+          ]
+        },
+        {
+          "id": "8a0cc844f9b129795f51538f",
+          "quote": "इफिसियों 5:24",
+          "before": "र बात में अपने-अपने पति के [अधीन] रहें –",
+          "after": ".",
+          "spans": [
+            [
+              2581,
+              2594
+            ]
+          ],
+          "osis": "Eph.5.24",
+          "queries": [
+            "49 5:24"
+          ]
+        },
+        {
+          "id": "4876eeda892f4075c3511b4e",
+          "quote": "1 कुरिन्थियों 14:34",
+          "before": " की आज्ञा है, जैसा व्यवस्था भी कहती है –",
+          "after": ".",
+          "spans": [
+            [
+              2780,
+              2799
+            ]
+          ],
+          "osis": "1Cor.14.34",
+          "queries": [
+            "46 14:34"
+          ]
+        },
+        {
+          "id": "178df1471682b1eb4e46a3fd",
+          "quote": "तीतुस 2:3-5",
+          "before": "ँ, जिससे परमेश्वर के वचन की निंदा न हो –",
+          "after": ".",
+          "spans": [
+            [
+              6241,
+              6252
+            ]
+          ],
+          "osis": "Titus.2.3-Titus.2.5",
+          "queries": [
+            "56 2:3-5"
+          ]
+        },
+        {
+          "id": "421736e4bc8dc65419b7e5b8",
+          "quote": "उत्पत्ति 2:18",
+          "before": "जो उसके योग्य [उपयुक्त, उचित, पूरक] हो –",
+          "after": ".",
+          "spans": [
+            [
+              6981,
+              6994
+            ]
+          ],
+          "osis": "Gen.2.18",
+          "queries": [
+            "1 2:18"
+          ]
+        },
+        {
+          "id": "331ed87082bba0159506a80a",
+          "quote": "तीतुस 2:4",
+          "before": "ना और अपने बच्चों से प्रेम करना सिखाएँ –",
+          "after": ". अपने पतियों से प्रेम करना में “प्रेम” ",
+          "spans": [
+            [
+              7110,
+              7119
+            ]
+          ],
+          "osis": "Titus.2.4",
+          "queries": [
+            "56 2:4"
+          ]
+        },
+        {
+          "id": "5b2e6ebfe138d66288b0ba28",
+          "quote": "1 पतरस 3:1-2 & 3:6-7",
+          "before": "ि तुम्हारी प्रार्थनाओं में बाधा न पड़े –",
+          "after": ".",
+          "spans": [
+            [
+              9281,
+              9305
+            ]
+          ],
+          "osis": "1Pet.3.1-1Pet.3.2,1Pet.3.6-1Pet.3.7",
+          "queries": [
+            "60 3:1-2",
+            "60 3:6-7"
+          ]
+        }
+      ],
+      "record_hash": "4b89c68090e37d3f7ce89a1ddf70dd44d491e14a3b1f102ce590c667ee823c7a"
+    },
     "1c698fb4-f4e6-419b-bdcc-1b25cbe2b035:id:15b157d083285bcd09f2b4ca4f8f3e1cf0517c1ea29e2666a06f08502540f6d3:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "1c698fb4-f4e6-419b-bdcc-1b25cbe2b035",
       "locale": "id",
@@ -88918,13 +89170,13 @@
       ],
       "record_hash": "d4366ccbd607fa5c600d431ede969d74ad13ce8197e0068c90510d1bb1c47632"
     },
-    "2e021f55-6588-4d9d-bd0a-068af80732ff:af:7c2ea61de9840b0738674d740ebc298948a356fa8e40e94c526eac6a276b9d98:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+    "2e021f55-6588-4d9d-bd0a-068af80732ff:af:fdb723678a4e2cc166e9df1724628a927de1912bdc93065ab720df9d95473cb9:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "2e021f55-6588-4d9d-bd0a-068af80732ff",
       "locale": "af",
-      "content_hash": "7c2ea61de9840b0738674d740ebc298948a356fa8e40e94c526eac6a276b9d98",
+      "content_hash": "fdb723678a4e2cc166e9df1724628a927de1912bdc93065ab720df9d95473cb9",
       "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
       "markers": [],
-      "record_hash": "efe89ccfbe7010a2ea8d3d0e915f3c6c9e9970bfc46a3615078a48f5506fcbbb"
+      "record_hash": "d2e318c2521e852632ee023acdf2e8a38a6e34eb506418b86747b13b50fd525f"
     },
     "2e021f55-6588-4d9d-bd0a-068af80732ff:ar:41764a74b3ab9f83db698a5e8c7b2cae165ee9465a776f92ac3be097c18ab605:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "2e021f55-6588-4d9d-bd0a-068af80732ff",
@@ -398688,6 +398940,48 @@
         }
       ],
       "record_hash": "61376ae36e57e5b8540b9777748daf6d061f26f4e36bd8c440c2c7d44bdcfe8d"
+    },
+    "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1:id:bf38ec49d05553ed6656b8d2637a19a9417ed4527364000c4ac7defaa3f538f1:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
+      "locale": "id",
+      "content_hash": "bf38ec49d05553ed6656b8d2637a19a9417ed4527364000c4ac7defaa3f538f1",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "abf8c71f24f1a7875d3be31a",
+          "quote": "1Ptr. 5:4",
+          "before": "an turutlah dalam kebahagiaan tuanmu’” (",
+          "after": "; Mat. 24:31; 25:2).",
+          "spans": [
+            [
+              6641,
+              6650
+            ]
+          ],
+          "osis": "1Pet.5.4",
+          "queries": [
+            "60 5:4"
+          ]
+        },
+        {
+          "id": "ffd93e4a7c9f640226fbc728",
+          "quote": "Mat. 24:31; 25:2",
+          "before": " dalam kebahagiaan tuanmu’” (1Ptr. 5:4; ",
+          "after": ").",
+          "spans": [
+            [
+              6652,
+              6668
+            ]
+          ],
+          "osis": "Matt.24.31,Matt.25.2",
+          "queries": [
+            "40 24:31",
+            "40 25:2"
+          ]
+        }
+      ],
+      "record_hash": "3fc623ef8f750a3565e1d65810b0bdd4ef0fd6336c3a9472b1cd1322b6c5d624"
     },
     "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1:it:8b0d165c9d0ef4cee3ab30d4e58a07b394ce3a1abf672b8e8b08f0c0d5fdb84f:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "cbbe9a81-d8fd-46c2-bfcd-0d31bdd59fb1",
