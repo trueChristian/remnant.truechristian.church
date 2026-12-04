@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "ac3552038a8d2e0388bb69f58c131d4965a32f59c7d6421b19a5756be8fe3e8c",
+  "integrity": "af62cb507ae465bcf895cb99903363beb1ef14dc56e249f775ca971340f4c75f",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -5328,6 +5328,31 @@
       ],
       "record_hash": "d44362d2d31fae41e7a0f96e0097118cc1331bb7ce458ac55bc65ff85ff616d4"
     },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:ar:bbcac9c65ce59622dc3a8ff0c978fbe63084be1afbc80ad6b940d2cccfad9945:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "ar",
+      "content_hash": "bbcac9c65ce59622dc3a8ff0c978fbe63084be1afbc80ad6b940d2cccfad9945",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "5a7df382a0e583f064be3d46",
+          "quote": "ملاخي 4:6",
+          "before": "آبائهم، لئلا آتي وأضرب الأرض باللعنة». (",
+          "after": ")",
+          "spans": [
+            [
+              579,
+              588
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "d1e3676dbcbda48404001b7a633ce2c8fa557f8a79ef0b10e859dae97dd1feff"
+    },
     "037c5573-3fce-413e-9361-a6d75e878fe7:en:6df4c64325abe927210d99d31b85ef2c490be3e277f8e34cdb297356e4d0ae10:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
       "locale": "en",
@@ -5427,6 +5452,56 @@
         }
       ],
       "record_hash": "41531b7a4f5a3d2a53c84c9067d3edc7e7382970872b00667e6f3b09261afa4e"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:ru:1b46e0166e3093f1f973ffc63c4a8419e7dbef6026355830224e7e86d3649e78:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "ru",
+      "content_hash": "1b46e0166e3093f1f973ffc63c4a8419e7dbef6026355830224e7e86d3649e78",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "5bc3a07617277c285b9437e1",
+          "quote": "Мал. 4:6",
+          "before": ", придя, не поразил земли проклятием». (",
+          "after": ")",
+          "spans": [
+            [
+              732,
+              740
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "30990d54940a47aaa577896fcfc35c9bfbfbe09bfdd1b351d6d58e83ff92440c"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:ur:1429828ea1a540137c452ff3816f9594bc9177ab3b82b42b8efc37e111f8791a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "ur",
+      "content_hash": "1429828ea1a540137c452ff3816f9594bc9177ab3b82b42b8efc37e111f8791a",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "f6bfb45062f4df70877104a3",
+          "quote": "ملاکی 4:6",
+          "before": "مبادا میں آ کر زمین کو لعنت سے ماروں۔» (",
+          "after": ")",
+          "spans": [
+            [
+              687,
+              696
+            ]
+          ],
+          "osis": "Mal.4.6",
+          "queries": [
+            "39 4:6"
+          ]
+        }
+      ],
+      "record_hash": "e3a2a3771961d4098ab918d2569f1ee49435bd071c06b9f9d96235cdb53076cf"
     },
     "037c5573-3fce-413e-9361-a6d75e878fe7:zh-Hans:2df0005a79df698000c6273531f0c9a1efb49a07b2cc947a272b65fde58b5a28:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",

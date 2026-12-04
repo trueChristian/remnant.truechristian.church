@@ -20965,11 +20965,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مراجعات-الكتب",
+        "alias": "السعي-إلى-نسل-تقي",
+        "history": [
+          "/ar/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -175369,11 +175370,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "книжные-рецензии",
+        "alias": "в-погоне-за-благочестивым-потомством",
+        "history": [
+          "/ru/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -204879,11 +204881,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "کتب-پر-تبصرے",
+        "alias": "دی-پرسوٹ-آف-گاڈلی-سیڈ",
+        "history": [
+          "/ur/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
