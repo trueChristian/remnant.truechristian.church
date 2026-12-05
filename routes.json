@@ -40925,11 +40925,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
+        "category_slug": "buchbesprechungen",
         "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "history": [
+          "/de/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -126378,11 +126379,12 @@
       },
       "19270b64-7f17-4623-b361-5486354b7303": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "how-men-grow",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vita-cristiana",
+        "alias": "come-crescono-gli-uomini",
+        "history": [
+          "/it/articles/how-men-grow/"
+        ],
+        "fallback": false
       },
       "1944e033-c8f0-4f00-beda-b42bfc3e8bd5": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -165916,11 +165918,12 @@
       },
       "037c5573-3fce-413e-9361-a6d75e878fe7": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-pursuit-of-godly-seed",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "resenhas-de-livros",
+        "alias": "a-busca-por-uma-descendência-piedosa",
+        "history": [
+          "/pt/articles/the-pursuit-of-godly-seed/"
+        ],
+        "fallback": false
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -211341,11 +211344,12 @@
       },
       "d0898011-fe8b-4c35-9aac-12c20ec0d950": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "pentagonal-christianity",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "کلیسیائی-امور",
+        "alias": "پنج-پہلوئی-مسیحیت",
+        "history": [
+          "/ur/articles/pentagonal-christianity/"
+        ],
+        "fallback": false
       },
       "d098b1ec-c6db-4295-83e8-4d07b0c4097f": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",

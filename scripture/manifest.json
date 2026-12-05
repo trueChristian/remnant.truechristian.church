@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "integrity": "f49d074bc01f7c6182904abcb82d8e8a04432247afae000cc4fcbbd086eedcfa",
+  "integrity": "c21aaccff48c2342c34cadc666f5271f706ef180536d443fb0a213ed2331a6be",
   "records": {
     "00005b81-257e-4cbb-b57c-c2a805483312:en:8431e27c40bd5bd5c0451d43184cec162297c2374dbd1cb78eac84c3d826ac2a:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "00005b81-257e-4cbb-b57c-c2a805483312",
@@ -5791,6 +5791,31 @@
       ],
       "record_hash": "9ca76aa489a92c4ce2a5c3e0e0cd1df8edffd62287cd6b5158536d1a414861d5"
     },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:de:5811c55bcc90e6253d3e513769400ed9e229ed0d395abe79b127d16e3bad7fdd:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "de",
+      "content_hash": "5811c55bcc90e6253d3e513769400ed9e229ed0d395abe79b127d16e3bad7fdd",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "8239b480f9d9fd1d9a24abd8",
+          "quote": "Mal 4",
+          "before": "me und das Land mit dem Bann schlage.“ (",
+          "after": ",6)",
+          "spans": [
+            [
+              759,
+              764
+            ]
+          ],
+          "osis": "Mal.4.1-Mal.4.6",
+          "queries": [
+            "39 4:1-6"
+          ]
+        }
+      ],
+      "record_hash": "5b943f69b1b5ae2c88113eda53dac82fa6919818010e7f472bf65477b5aa4b88"
+    },
     "037c5573-3fce-413e-9361-a6d75e878fe7:en:6df4c64325abe927210d99d31b85ef2c490be3e277f8e34cdb297356e4d0ae10:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
       "locale": "en",
@@ -5972,6 +5997,14 @@
         }
       ],
       "record_hash": "330b861cc28c010ae0c6b9fdf6a743ac42df77899be73e988e16993b5fefdc67"
+    },
+    "037c5573-3fce-413e-9361-a6d75e878fe7:pt:9cb2f27401ef3b81cb011b054b54c8b308d486a4ad785fb6d13d6701189b49fd:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
+      "locale": "pt",
+      "content_hash": "9cb2f27401ef3b81cb011b054b54c8b308d486a4ad785fb6d13d6701189b49fd",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [],
+      "record_hash": "8c60d12ebe51ed3207f4ef60dcd0dc5737865746d02393c06d6c0cfe25754894"
     },
     "037c5573-3fce-413e-9361-a6d75e878fe7:ru:1b46e0166e3093f1f973ffc63c4a8419e7dbef6026355830224e7e86d3649e78:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "037c5573-3fce-413e-9361-a6d75e878fe7",
@@ -56854,6 +56887,14 @@
       "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
       "markers": [],
       "record_hash": "0c8a93882640170818cd13fefe62a1711919ba2ef85aec0394438bd2e3154f8a"
+    },
+    "19270b64-7f17-4623-b361-5486354b7303:it:466c082b92a9abe4603ca7aaca2710fc1a2daa20a98b210ffc2ccd4efd95dcc7:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "19270b64-7f17-4623-b361-5486354b7303",
+      "locale": "it",
+      "content_hash": "466c082b92a9abe4603ca7aaca2710fc1a2daa20a98b210ffc2ccd4efd95dcc7",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [],
+      "record_hash": "5dcc7aacadfbb510416d588ed49a3bf23706c0e1358fef9c0224dab733bbc451"
     },
     "19270b64-7f17-4623-b361-5486354b7303:ko:c2da5f5597f3b22f8f59dec7536b2570c7b69ee6223c95728f8cceb3f5c7e6de:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "19270b64-7f17-4623-b361-5486354b7303",
@@ -464308,6 +464349,239 @@
         }
       ],
       "record_hash": "a3235af65cd6ac038961d5edb854690db878671d25391a921953eaac8a912834"
+    },
+    "d0898011-fe8b-4c35-9aac-12c20ec0d950:ur:c0a990370b5efd64289ef05d0645e70f1b362eaf4158c1d675631768e594d3a0:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
+      "article_id": "d0898011-fe8b-4c35-9aac-12c20ec0d950",
+      "locale": "ur",
+      "content_hash": "c0a990370b5efd64289ef05d0645e70f1b362eaf4158c1d675631768e594d3a0",
+      "detector": "openbible-4.0.0/remnant-1/96758d64d96a49c7",
+      "markers": [
+        {
+          "id": "880c8d23950123cb46cd02ee",
+          "quote": "یرمیاہ 1:9",
+          "before": " نے اپنا کلام تیرے منہ میں ڈال دیا ہے۔“ ",
+          "after": "",
+          "spans": [
+            [
+              3723,
+              3733
+            ]
+          ],
+          "osis": "Jer.1.9",
+          "queries": [
+            "24 1:9"
+          ]
+        },
+        {
+          "id": "3b56fcb6edfc749eb4dd5d6f",
+          "quote": "لوقا 24:44",
+          "before": "فوں اور زبور میں میرے حق میں لکھی ہیں۔“ ",
+          "after": "",
+          "spans": [
+            [
+              4158,
+              4168
+            ]
+          ],
+          "osis": "Luke.24.44",
+          "queries": [
+            "42 24:44"
+          ]
+        },
+        {
+          "id": "86a5b43a9126a7abb2bc1a1c",
+          "quote": "2 پطرس 3:15-16",
+          "before": "روڑ کر اپنی ہی ہلاکت کا باعث بناتے ہیں۔ ",
+          "after": "",
+          "spans": [
+            [
+              4518,
+              4532
+            ]
+          ],
+          "osis": "2Pet.3.15-2Pet.3.16",
+          "queries": [
+            "61 3:15-16"
+          ]
+        },
+        {
+          "id": "3ace542726620dd52f75c54e",
+          "quote": "مکاشفہ 1:3",
+          "before": "ڑھنے اور سمجھنے کی ہدایت بھی دی گئی ہے۔ ",
+          "after": "",
+          "spans": [
+            [
+              4910,
+              4920
+            ]
+          ],
+          "osis": "Rev.1.3",
+          "queries": [
+            "66 1:3"
+          ]
+        },
+        {
+          "id": "d012dab9d2f6392cec308723",
+          "quote": "استثنا 4:29",
+          "before": " سارے دل اور اپنی ساری جان سے تلاش کرے۔ ",
+          "after": "۔",
+          "spans": [
+            [
+              8178,
+              8189
+            ]
+          ],
+          "osis": "Deut.4.29",
+          "queries": [
+            "5 4:29"
+          ]
+        },
+        {
+          "id": "3d1878186241d4862c17f234",
+          "quote": "2 تواریخ 7:14",
+          "before": "کروں گا اور اُس کے ملک کو شفا بخشوں گا۔ ",
+          "after": "",
+          "spans": [
+            [
+              8426,
+              8439
+            ]
+          ],
+          "osis": "2Chr.7.14",
+          "queries": [
+            "14 7:14"
+          ]
+        },
+        {
+          "id": "749a74c9f0ef0ae31b9ce11f",
+          "quote": "زبور 85:6",
+          "before": "رے گا، تاکہ تیری قوم تجھ میں شادمان ہو؟ ",
+          "after": "",
+          "spans": [
+            [
+              8530,
+              8539
+            ]
+          ],
+          "osis": "Ps.85.6",
+          "queries": [
+            "19 85:6"
+          ]
+        },
+        {
+          "id": "42284e65b6d4494a151fadeb",
+          "quote": "حبقوق 3:2",
+          "before": "ان اسے ظاہر کر؛ غضب میں رحم کو یاد رکھ۔ ",
+          "after": "",
+          "spans": [
+            [
+              8712,
+              8721
+            ]
+          ],
+          "osis": "Hab.3.2",
+          "queries": [
+            "35 3:2"
+          ]
+        },
+        {
+          "id": "3566314f1671d08cd3059397",
+          "quote": "مکاشفہ 2:4",
+          "before": "ہے۔ ممکن ہے ہم اپنی پہلی محبت چھوڑ دیں۔ ",
+          "after": " ہم سمجھتے ہیں کہ اگر یہ محبت چھوٹ گئی ہ",
+          "spans": [
+            [
+              8912,
+              8922
+            ]
+          ],
+          "osis": "Rev.2.4",
+          "queries": [
+            "66 2:4"
+          ]
+        },
+        {
+          "id": "e01f095eaa006a33bf8c6844",
+          "quote": "یرمیاہ 6:16",
+          "before": "پر چلو تو تمہاری جانوں کو آرام ملے گا۔“ ",
+          "after": "",
+          "spans": [
+            [
+              13443,
+              13454
+            ]
+          ],
+          "osis": "Jer.6.16",
+          "queries": [
+            "24 6:16"
+          ]
+        },
+        {
+          "id": "a7d78af0e876706eb8a10ece",
+          "quote": "عبرانیوں 1:1-8",
+          "before": "؛ تیری بادشاہی کا عصا راستی کا عصا ہے۔“ ",
+          "after": "",
+          "spans": [
+            [
+              18801,
+              18815
+            ]
+          ],
+          "osis": "Heb.1.1-Heb.1.8",
+          "queries": [
+            "58 1:1-8"
+          ]
+        },
+        {
+          "id": "e0bda42921a5f3e65a52a126",
+          "quote": "افسیوں 1:15-23",
+          "before": "ری ہے جو سب کو ہر طرح سے معمور کرتا ہے۔ ",
+          "after": "",
+          "spans": [
+            [
+              19718,
+              19732
+            ]
+          ],
+          "osis": "Eph.1.15-Eph.1.23",
+          "queries": [
+            "49 1:15-23"
+          ]
+        },
+        {
+          "id": "fd1786b30c45f52998079fd9",
+          "quote": "مکاشفہ 2:5",
+          "before": "یرا چراغ دان اُس کی جگہ سے ہٹا دوں گا۔“ ",
+          "after": " یہ تنبیہ افسس کو دی گئی تھی اور ظاہر کر",
+          "spans": [
+            [
+              24100,
+              24110
+            ]
+          ],
+          "osis": "Rev.2.5",
+          "queries": [
+            "66 2:5"
+          ]
+        },
+        {
+          "id": "3a0530757bc12dae0951a59c",
+          "quote": "میکاہ 6:8",
+          "before": "ھے اور اپنے خدا کے ساتھ فروتنی سے چلے؟“ ",
+          "after": "",
+          "spans": [
+            [
+              31041,
+              31050
+            ]
+          ],
+          "osis": "Mic.6.8",
+          "queries": [
+            "33 6:8"
+          ]
+        }
+      ],
+      "record_hash": "243cfbe54ac46786fde7f18d63b6d1fcabefc7aab80dae90d08a6c829cb074b8"
     },
     "d0898011-fe8b-4c35-9aac-12c20ec0d950:zh-Hans:c6ac781edc16e8ccc79e1242b499e2305eeb4b7168822d1be199bfc24db4c4e3:openbible-4.0.0/remnant-1/96758d64d96a49c7": {
       "article_id": "d0898011-fe8b-4c35-9aac-12c20ec0d950",
