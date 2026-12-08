@@ -30,6 +30,14 @@ Bible selection, UI style or editorial override does not invalidate detection.
 Cached records are checked for schema/integrity, source quotation and eligible
 source spans before use.
 
+Missing records are scanned in batches of at most 10,000 eligible text runs,
+below the detector's 200,000-run input limit. A large article can cross batch
+boundaries without splitting its prose runs or changing source offsets. The
+site keeps span maps for the current batch and article instead of the entire
+archive. All batches must succeed before new records and scan totals become
+reusable; a failed batch cannot leave a partially scanned article in the cache.
+Batching does not change the detector version or invalidate existing records.
+
 ## Durable tracking files
 
 - `data/scripture-ledger/`: Git-tracked reviewed initial full backfill, split into 16 readable UUID-prefix JSON files

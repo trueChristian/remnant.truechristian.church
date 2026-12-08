@@ -184,6 +184,12 @@ Use Python 3.11+, Git, and Node 20+. The generator uses Python's standard librar
 Node tooling and Playwright provide parsing and browser QA. No paid API or
 translation campaign is started by a website build.
 
+The website owns its Actions summary. Source-export subprocesses do not inherit
+`GITHUB_STEP_SUMMARY`, so a growing export manifest cannot overflow GitHub's
+per-step summary limit. Their complete JSON output and exported manifests remain
+available; `.build/source-report.json` records the selected revisions and export
+health, and the workflow renders the website's compact build evidence separately.
+
 ```sh
 npm ci
 python3 -m unittest discover -s tests -v
