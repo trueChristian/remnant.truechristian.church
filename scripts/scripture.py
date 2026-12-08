@@ -19,6 +19,9 @@ SCHEMA = 1
 DETECTOR = 'openbible-4.0.0/remnant-1'
 BIBLE_READER_BASE = 'https://trueChristian.church/scriptures/'
 MAX_MANIFEST = 32 * 1024 * 1024
+# Keep each detector invocation well below its 200,000-run input limit. The
+# complete archive may grow without growing one subprocess or its span maps.
+SCAN_BATCH_SIZE = 10_000
 QUERY = re.compile(r'(?:[1-9]|[1-5][0-9]|6[0-6]) [1-9][0-9]{0,2}:[1-9][0-9]{0,2}(?:-[1-9][0-9]{0,2})?\Z')
 BLOCKS = set('p h1 h2 h3 h4 h5 h6 li td th figcaption blockquote div section article ul ol table tr br hr'.split())
 ELIGIBLE = set('p h1 h2 h3 h4 h5 h6 li td th figcaption blockquote'.split())
@@ -205,40 +208,56 @@ class Scripture:
     def key(self, locale, article):
         return ':'.join((article['id'],locale,digest(article['html']),self.version))
 
+    def _scan_batch(self, batch):
+        """Attach one bounded batch's detections to its staged article records."""
+        if not batch:
+            return
+        payload = [{'locale':record['locale'], 'text':run['text']} for record,run in batch]
+        process = subprocess.run(['node', str(ROOT/'scripts/scan_scripture.mjs')], input=json.dumps(payload, ensure_ascii=False), text=True, capture_output=True, timeout=600)
+        if process.returncode:
+            raise RuntimeError(f'Scripture detector failed (exit {process.returncode}). '+process.stderr[-3000:])
+        results = json.loads(process.stdout)
+        if not isinstance(results, list) or len(results) != len(batch) or any(not isinstance(found, list) for found in results):
+            raise ValueError('Incomplete or invalid Scripture detector result')
+        for (record,run), detected in zip(batch,results):
+            for found in detected:
+                start,end = found['start'],found['end']
+                value = anchor(run,start,end)
+                spans = source_spans(run,start,end)
+                marker_id = digest(canonical([record['article_id'],record['locale'],value,spans]))[:24]
+                record['markers'].append({'id':marker_id, **value, 'spans':spans, 'osis':found['osis'], 'queries':found['queries']})
+
     def prepare(self, articles):
-        pending, batch = [], []
+        # Stage records until every batch succeeds. A failed later invocation
+        # must not leave an article partially scanned or reusable as complete.
+        records, current, batch = {}, {}, []
+        scanned = reused = 0
         for locale, items in articles.items():
             for article in items:
                 key = self.key(locale, article)
                 if key in self.records:
-                    self.current[(locale, article['id'])] = self.records[key]
-                    self.report['reused'] += 1
+                    current[(locale, article['id'])] = self.records[key]
+                    reused += 1
                     continue
-                runs = TextRuns(article['html']).runs
-                pending.append((key,locale,article,runs,len(batch)))
-                batch.extend({'locale':locale,'text':run['text']} for run in runs)
-        results = []
-        if batch:
-            process = subprocess.run(['node', str(ROOT/'scripts/scan_scripture.mjs')], input=json.dumps(batch, ensure_ascii=False), text=True, capture_output=True, timeout=600)
-            if process.returncode:
-                raise RuntimeError('Scripture detector failed; run npm ci first. '+process.stderr[-3000:])
-            results = json.loads(process.stdout)
-            if len(results) != len(batch):
-                raise ValueError('Incomplete Scripture detector result')
-        for key,locale,article,runs,offset in pending:
-            markers = []
-            for run, detected in zip(runs,results[offset:offset+len(runs)]):
-                for found in detected:
-                    start,end = found['start'],found['end']
-                    value = anchor(run,start,end)
-                    spans = source_spans(run,start,end)
-                    marker_id = digest(canonical([article['id'],locale,value,spans]))[:24]
-                    markers.append({'id':marker_id, **value, 'spans':spans, 'osis':found['osis'], 'queries':found['queries']})
-            record = {'article_id':article['id'],'locale':locale,'content_hash':digest(article['html']),'detector':self.version,'markers':markers}
+                record = {'article_id':article['id'],'locale':locale,'content_hash':digest(article['html']),'detector':self.version,'markers':[]}
+                records[key] = record
+                current[(locale,article['id'])] = record
+                scanned += 1
+                # Preserve complete text runs and their source offsets even when
+                # an article crosses a subprocess boundary. Span maps from prior
+                # articles can be released after each batch, not after the corpus.
+                for run in TextRuns(article['html']).runs:
+                    batch.append((record,run))
+                    if len(batch) == SCAN_BATCH_SIZE:
+                        self._scan_batch(batch)
+                        batch.clear()
+        self._scan_batch(batch)
+        for record in records.values():
             record['record_hash'] = digest(canonical(record))
-            self.records[key] = record
-            self.current[(locale,article['id'])] = record
-            self.report['scanned'] += 1
+        self.records.update(records)
+        self.current.update(current)
+        self.report['scanned'] += scanned
+        self.report['reused'] += reused
         self.report['detected'] = sum(len(record['markers']) for record in self.current.values())
 
     def render(self, locale, article):

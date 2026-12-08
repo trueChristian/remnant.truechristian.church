@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -20,7 +21,13 @@ def _empty_output(path: Path) -> None:
 
 
 def _run(command: list[str], cwd: Path) -> dict:
-    result = subprocess.run(command, cwd=cwd, text=True, capture_output=True)
+    # The website owns the Actions summary. Upstream CLIs otherwise append
+    # their entire export manifests to it, exceeding GitHub's per-step limit
+    # as the archive grows. Keep their complete JSON output and manifest files.
+    environment = os.environ.copy()
+    environment.pop('GITHUB_STEP_SUMMARY', None)
+    result = subprocess.run(command, cwd=cwd, text=True, capture_output=True,
+                            env=environment)
     if result.returncode:
         # Exporters are offline validators; no credentials or runtime state copied.
         raise ExportError((result.stderr or result.stdout).strip()[-4000:])

@@ -3,6 +3,7 @@ import copy
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -108,6 +109,120 @@ class ScriptureTests(unittest.TestCase):
         reused=self.scanner(); reused.prepare({'en':[item,second]})
         self.assertEqual(reused.report['reused'],1)
         self.assertEqual(reused.report['scanned'],1)
+
+    def test_batch_boundaries_preserve_records_unicode_offsets_and_cache_reuse(self):
+        english = article('<p>😀 &amp; <em>John</em> 3:16.</p><p>Genesis 1:1.</p><p>Romans 8:1.</p>')
+        another = {'id':'00000000-0000-4000-8000-000000000011', 'html':'<p>Psalm 23.</p>'}
+        french = article('<p>Jean 3,16.</p><p>Romains 8:1.</p><p>Sans référence.</p>')
+        arabic = article('<p>يوحنا ٣:١٦</p><p>😀 يوحنا ٣:١٧</p>')
+        items = {'en':[english,another], 'fr':[french], 'ar':[arabic]}
+        expected = self.scanner()
+        expected.prepare(items)
+
+        actual = self.scanner()
+        run_detector = subprocess.run
+        batches = []
+        def capture_batch(*args, **kwargs):
+            batches.append(json.loads(kwargs['input']))
+            return run_detector(*args, **kwargs)
+        with patch('scripture.SCAN_BATCH_SIZE',2), patch('scripture.subprocess.run',side_effect=capture_batch):
+            actual.prepare(items)
+        self.assertEqual([len(batch) for batch in batches],[2,2,2,2,1])
+        self.assertEqual(actual.records,expected.records)
+        self.assertEqual(actual.current,expected.current)
+        self.assertEqual(actual.report,expected.report)
+        for locale, articles in items.items():
+            for item in articles:
+                rendered = actual.render(locale,item)
+                self.assertEqual(rendered,expected.render(locale,item))
+                self.assertEqual(strip_markers(rendered),item['html'])
+
+        save_manifest(self.root/'cache.json',actual.records)
+        reused = self.scanner()
+        with patch('scripture.subprocess.run',side_effect=AssertionError('batched records were rescanned')):
+            reused.prepare(items)
+        self.assertEqual(reused.report['scanned'],0)
+        self.assertEqual(reused.report['reused'],4)
+
+    def test_corpus_larger_than_detector_limit_is_fully_processed(self):
+        # Reproduce the production limit with real extracted text runs while
+        # replacing only the expensive passage parser. No batch may exceed the
+        # existing Node contract, and the last article must not be omitted.
+        items = [{'id':f'00000000-0000-4000-8000-{index:012x}', 'html':'<p>Plain prose.</p>'*200}
+                 for index in range(1001)]
+        batch_sizes = []
+        def bounded_detector(args, **kwargs):
+            payload = json.loads(kwargs['input'])
+            batch_sizes.append(len(payload))
+            if len(payload) > 200000:
+                return subprocess.CompletedProcess(args,1,stdout='',stderr='Expected bounded scan batch')
+            return subprocess.CompletedProcess(args,0,stdout=json.dumps([[] for _ in payload]),stderr='')
+        scanner = self.scanner()
+        with patch('scripture.subprocess.run',side_effect=bounded_detector):
+            scanner.prepare({'en':items})
+        self.assertEqual(sum(batch_sizes),200200)
+        self.assertGreater(len(batch_sizes),1)
+        self.assertLessEqual(max(batch_sizes),200000)
+        self.assertEqual(scanner.report['scanned'],len(items))
+        self.assertEqual(len(scanner.current),len(items))
+        self.assertEqual(scanner.current[('en',items[-1]['id'])]['markers'],[])
+        save_manifest(self.root/'cache.json',scanner.records)
+        self.assertEqual(load_manifest(self.root/'cache.json'),scanner.records)
+
+    def test_failed_later_batch_leaves_no_partial_scan_records_or_counters(self):
+        scanner,cached,_ = self.scan('<p>Psalm 23.</p>')
+        before = copy.deepcopy((scanner.records,scanner.current,scanner.report))
+        changed = article('<p>John 3:16.</p><p>Genesis 1:1.</p><p>Romans 8:1.</p>')
+        run_detector = subprocess.run
+        calls = 0
+        def fail_second_batch(args, **kwargs):
+            nonlocal calls
+            calls += 1
+            if calls == 2:
+                return subprocess.CompletedProcess(args,7,stdout='',stderr='detector process interrupted')
+            return run_detector(args, **kwargs)
+        with patch('scripture.SCAN_BATCH_SIZE',2), patch('scripture.subprocess.run',side_effect=fail_second_batch):
+            with self.assertRaisesRegex(RuntimeError,r'Scripture detector failed \(exit 7\).*detector process interrupted'):
+                scanner.prepare({'en':[cached,changed]})
+        self.assertEqual(calls,2)
+        self.assertEqual((scanner.records,scanner.current,scanner.report),before)
+
+        # A clean retry must scan the whole changed article, not reuse the
+        # markers from the first, successful batch of the failed attempt.
+        with patch('scripture.SCAN_BATCH_SIZE',2):
+            scanner.prepare({'en':[cached,changed]})
+        self.assertEqual(len(scanner.current[('en',AID)]['markers']),3)
+        self.assertEqual(strip_markers(scanner.render('en',changed)),changed['html'])
+
+    def test_incomplete_later_batch_leaves_no_partial_scan_records(self):
+        item = article('<p>John 3:16.</p><p>Genesis 1:1.</p><p>Romans 8:1.</p>')
+        for response in ('[]','{}','[{}]'):
+            with self.subTest(response=response):
+                scanner = self.scanner()
+                before = copy.deepcopy((scanner.records,scanner.current,scanner.report))
+                outputs = [subprocess.CompletedProcess([],0,stdout='[[],[]]',stderr=''),
+                           subprocess.CompletedProcess([],0,stdout=response,stderr='')]
+                with patch('scripture.SCAN_BATCH_SIZE',2), patch('scripture.subprocess.run',side_effect=outputs):
+                    with self.assertRaisesRegex(ValueError,'Incomplete or invalid Scripture detector result'):
+                        scanner.prepare({'en':[item]})
+                self.assertEqual((scanner.records,scanner.current,scanner.report),before)
+
+    def test_articles_without_eligible_runs_are_cached_without_detection(self):
+        items = {'en':[article('<p><a href="/">John 3:16</a></p><pre>Romans 8:1</pre>')],
+                 'fr':[article('')]}
+        scanner = self.scanner()
+        with patch('scripture.subprocess.run',side_effect=AssertionError('empty detector batch')):
+            scanner.prepare({})
+            scanner.prepare(items)
+        self.assertEqual(scanner.report['scanned'],2)
+        self.assertEqual(scanner.report['detected'],0)
+        self.assertEqual(len(scanner.current),2)
+        save_manifest(self.root/'cache.json',scanner.records)
+        reused = self.scanner()
+        with patch('scripture.subprocess.run',side_effect=AssertionError('empty article rescanned')):
+            reused.prepare(items)
+        self.assertEqual(reused.report['reused'],2)
+        self.assertEqual(reused.report['scanned'],0)
 
     def test_override_edit_rerenders_without_rescan(self):
         scanner,item,result=self.scan('<p>See John 3:16 today.</p>')
