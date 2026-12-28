@@ -22,7 +22,13 @@ rebuild, open **Actions → Build and publish Remnant → Run workflow**, choose
 `main`, and run it. A manual run **always builds and deploys after validation passes**, even when all pins
 and display bytes match. Pull requests retain the fast offline unit and contract
 validation job, alongside the complete browser review described below. Publication
-remains exclusive to trusted main; owner merge is separate.
+remains exclusive to trusted main.
+
+Merging a pull request into `main` starts the normal production check automatically.
+Scheduled runs and pushes skip the extra full-site review archive. To keep a
+downloadable copy for seven days, select **Also upload a full copy of the site
+for review** on a manual run. This option defaults to off. It has no effect on
+link checks, browser tests, build evidence, recovery metadata or the Pages package.
 
 ## Complete browser review before merge
 
@@ -208,9 +214,10 @@ python3 scripts/deployment.py --published-deployment .build/published/deployment
 
 Snapshot acquisition accepts `GH_TOKEN` or `GITHUB_TOKEN` with repository contents,
 Actions, and deployments read access. Actions supplies its ordinary job token;
-no new stored secret is required. The production build allows 45 minutes, including
-full validation and large artifact uploads. A prior healthy build reached the
-old 30-minute limit during preview upload.
+no new stored secret is required. The production build allows 90 minutes for
+validation, site generation and artifact uploads. The full-corpus regression
+reads the verified Scripture ledger from the last successful deployment, scans
+missing or changed articles and verifies that a second pass reuses every record.
 
 Preparation requires fresh destinations. For a repeat build, use a new
 `--build-root` or explicitly remove only disposable generated output. It never

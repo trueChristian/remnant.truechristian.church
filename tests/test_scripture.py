@@ -316,20 +316,43 @@ class ScriptureTests(unittest.TestCase):
         self.assertEqual(result,item['html'])
         self.assertEqual(len(scanner.report['review_required']),1)
 
+    def assert_corpus_cache_reuse(self, articles, published):
+        # The verified publication is a read-only seed. Missing or changed
+        # records still run through the detector, including on a cold checkout.
+        first = Scripture(ledger=ROOT/'data/scripture-ledger', cache=published, overrides=self.overrides)
+        first.prepare(articles)
+        save_manifest(self.root/'cache.json', first.records)
+        second = self.scanner()
+        with patch('scripture.subprocess.run', side_effect=AssertionError('unchanged corpus rescanned')):
+            second.prepare(articles)
+        self.assertEqual(second.report['scanned'], 0)
+        self.assertEqual(second.report['reused'], sum(len(items) for items in articles.values()))
+        self.assertEqual(second.current, first.current)
+        return first.report
+
+    def test_published_and_fresh_records_survive_corpus_round_trip(self):
+        published = self.root/'published.json'
+        unchanged = article('<p>John 3:16.</p>')
+        original = {'id':'00000000-0000-4000-8000-000000000011', 'html':'<p>Psalm 23.</p>'}
+        cold = self.assert_corpus_cache_reuse({'en':[unchanged, original]}, published)
+        self.assertEqual((cold['scanned'], cold['reused']), (2, 0))
+        # Seed the second run with the indented format used by older deployments.
+        compact = (self.root/'cache.json').read_bytes()
+        published.write_text(json.dumps(json.loads(compact), ensure_ascii=False, indent=2))
+        before = published.read_bytes()
+        self.assertLess(len(compact), len(before))
+        changed = {**original, 'html':'<p>Romans 8:1.</p>'}
+        warm = self.assert_corpus_cache_reuse({'en':[unchanged, changed]}, published)
+        self.assertEqual((warm['scanned'], warm['reused']), (1, 1))
+        self.assertEqual(published.read_bytes(), before)
+
     @unittest.skipUnless((ROOT/'.build/english/catalogue.json').is_file(), 'source exports unavailable')
     def test_full_published_corpus_reuses_cache_without_detection(self):
         from content import load_content
         from retention import load_retention_context
         model=load_content(ROOT/'.build/english',ROOT/'.build/translations',language_registry=ROOT/'.build/languages.json',
                            strict_translations=True,retention=load_retention_context(ROOT/'.build/english'))
-        first=Scripture(ledger=ROOT/'data/scripture-ledger',cache=self.root/'absent.json',overrides=self.overrides)
-        first.prepare(model['articles'])
-        save_manifest(self.root/'cache.json',first.records)
-        second=self.scanner()
-        with patch('scripture.subprocess.run',side_effect=AssertionError('unchanged corpus rescanned')):
-            second.prepare(model['articles'])
-        self.assertEqual(second.report['scanned'],0)
-        self.assertEqual(second.report['reused'],sum(len(items) for items in model['articles'].values()))
+        self.assert_corpus_cache_reuse(model['articles'], ROOT/'.build/published/scripture/manifest.json')
 
     def test_static_map_all_locales_no_unapproved_fallback(self):
         mapping=json.loads((ROOT/'data/scripture-translations.json').read_text())

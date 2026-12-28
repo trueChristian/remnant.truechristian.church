@@ -11,8 +11,9 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from email.utils import parsedate_to_datetime
+from functools import lru_cache
 import gzip
 import hashlib
 from html.parser import HTMLParser
@@ -288,6 +289,14 @@ def private_json_keys(value):
             yield from private_json_keys(item)
 
 
+@lru_cache(maxsize=8192)
+def resolve_reference(origin, source, reference):
+    """Cache URL parsing only. Diagnostics still belong to the referring page."""
+    target = urlsplit(urljoin(origin + source, reference))
+    if target.scheme in {'http', 'https'} and target.netloc == urlsplit(origin).netloc:
+        return unquote(target.path) or '/', unquote(target.fragment)
+
+
 class SiteChecker:
     def __init__(self, output, *, origin=ORIGIN):
         self.output = Path(output)
@@ -304,14 +313,16 @@ class SiteChecker:
         self.errors.append(message)
 
     def local_reference(self, reference, source='/'):
-        target = urlsplit(urljoin(self.origin + source, reference))
-        if target.scheme not in {'http', 'https'} or target.netloc != urlsplit(self.origin).netloc:
+        # Shared navigation and canonical URLs resolve independently of the page.
+        rooted = reference and reference.startswith(('/', self.origin + '/')) and not reference.startswith('//')
+        resolved = resolve_reference(self.origin, '/' if rooted else source, reference)
+        if not resolved:
             return None
-        path = unquote(target.path)
-        if '\\' in path or any(part == '..' for part in path.split('/')):
+        path, _ = resolved
+        if '\\' in path or '..' in path.split('/'):
             self.error(f'{source}: unsafe local URL {reference}')
             return None
-        return path or '/', unquote(target.fragment)
+        return resolved
 
     def target_file(self, path):
         name = path.lstrip('/')
@@ -332,16 +343,17 @@ class SiteChecker:
         if not self.output.is_dir():
             self.error(f'Output directory does not exist: {self.output}')
             return self
-        paths = sorted(self.output.rglob('*'))
-        for file in paths:
-            relative = file.relative_to(self.output).as_posix()
+        redirects = {}
+        for file in sorted(self.output.rglob('*')):
             if file.is_symlink():
-                self.error('Public output contains a symlink: ' + relative)
+                self.error('Public output contains a symlink: ' + file.relative_to(self.output).as_posix())
                 continue
             if not file.is_file():
                 continue
+            path = file.relative_to(self.output)
+            relative = path.as_posix()
             self.files.add(relative)
-            if (file.name in PRIVATE_NAMES and relative != 'scripture/manifest.json') or file.name.startswith('.env.') or any(part in {'.git', '.github', '__pycache__', '.build', 'runtime', 'campaigns'} for part in file.relative_to(self.output).parts):
+            if (file.name in PRIVATE_NAMES and relative != 'scripture/manifest.json') or file.name.startswith('.env.') or any(part in {'.git', '.github', '__pycache__', '.build', 'runtime', 'campaigns'} for part in path.parts):
                 self.error('Private build/source file published: ' + relative)
             if file.suffix in {'.py', '.pyc', '.log', '.yml', '.yaml', '.sqlite', '.sqlite3', '.db', '.pem', '.key'}:
                 self.error('Unexpected implementation/runtime file published: ' + relative)
@@ -359,7 +371,16 @@ class SiteChecker:
                 self.error('Credential-like value in public output: ' + relative)
             if file.suffix == '.html':
                 route = public_route(relative)
-                page = PageParser(route, source).page
+                # Locale aliases repeat the same short redirect document. Only
+                # share the read-only parse, never a route's resolved links.
+                if source in redirects:
+                    page = replace(redirects[source], route=route)
+                else:
+                    page = PageParser(route, source).page
+                    if page.redirect and len(source) <= 4096:
+                        if len(redirects) >= 4096:
+                            redirects.clear()
+                        redirects[source] = page
                 self.pages[route] = page
                 for item in page.references:
                     self.reference(item, route)

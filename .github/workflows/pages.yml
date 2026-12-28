@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      upload_preview:
+        description: Also upload a full copy of the site for review
+        type: boolean
+        default: false
   schedule:
     # Best effort: GitHub may delay scheduled runs. Unchanged pins skip the build.
     - cron: '17 * * * *'
@@ -84,7 +89,7 @@ jobs:
     needs: check
     if: needs.check.outputs.build == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 90
     permissions:
       contents: read
       actions: read
@@ -191,7 +196,7 @@ jobs:
                   summary.write('Build failed; the last good site remains. Review the failed step, then rerun on main.\n')
           PY
       - name: Retain display output for review
-        if: success()
+        if: success() && github.event_name == 'workflow_dispatch' && inputs.upload_preview
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: remnant-preview-${{ github.run_id }}

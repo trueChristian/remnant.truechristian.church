@@ -543,6 +543,25 @@ class GeneratedSiteTests(unittest.TestCase):
 
 
 class BuildModeTests(unittest.TestCase):
+    def test_identical_redirects_still_validate_each_source_and_relative_link(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            output = Path(temporary)
+            redirect = ('<meta http-equiv="refresh" content="0;url=/">'
+                        '<a href="target.txt">Relative</a><a href="/%2E%2E/private">Unsafe</a>')
+            write(output / 'index.html', '<title>Home</title>')
+            write(output / 'en/target.txt', 'exists')
+            write(output / 'en/index.html', redirect)
+            write(output / 'fr/index.html', redirect)
+            write(output / 'it/index.html', redirect.replace('target.txt', 'different.txt'))
+            checker = SiteChecker(output).scan()
+            checker.check_links()
+            for route in ('/en/', '/fr/', '/it/'):
+                self.assertEqual(checker.pages[route].route, route)
+                self.assertIn(f'{route}: unsafe local URL /%2E%2E/private', checker.errors)
+            self.assertIn('/fr/: broken local link /fr/target.txt', checker.errors)
+            self.assertIn('/it/: broken local link /it/different.txt', checker.errors)
+            self.assertEqual(len(checker.errors), 5)
+
     def test_english_only_generates_complete_empty_interfaces_without_stale_translation(self):
         with tempfile.TemporaryDirectory() as temporary:
             model, locales, routes, theme, output = fixture(Path(temporary), translated=False)

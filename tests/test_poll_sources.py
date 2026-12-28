@@ -179,6 +179,24 @@ class PollingTests(unittest.TestCase):
 
 
 class PollWorkflowTests(unittest.TestCase):
+    def test_production_timeout_and_optional_manual_preview(self):
+        text = (ROOT / '.github/workflows/pages.yml').read_text()
+        header, jobs = text.split('\njobs:\n', 1)
+        self.assertIn('  push:\n    branches: [main]', header)
+        dispatch = header.split('  workflow_dispatch:\n', 1)[1].split('  schedule:', 1)[0]
+        self.assertIn('    inputs:\n      upload_preview:', dispatch)
+        self.assertIn('        type: boolean\n        default: false', dispatch)
+
+        build = jobs.split('\n  build:\n', 1)[1].split('\n  deploy:\n', 1)[0]
+        self.assertIn('    timeout-minutes: 90\n', build)
+        steps = build.split('      - name: ')
+        preview, = [step for step in steps if 'name: remnant-preview-' in step]
+        self.assertIn("if: success() && github.event_name == 'workflow_dispatch' && inputs.upload_preview\n",
+                      preview)
+        self.assertIn('path: dist/', preview)
+        self.assertEqual(text.count('inputs.upload_preview'), 1)
+        self.assertIn('actions/upload-pages-artifact@', build)
+
     def test_hourly_preflight_skips_expensive_jobs_and_manual_always_forces(self):
         text = (ROOT / '.github/workflows/pages.yml').read_text()
         header, jobs = text.split('\njobs:\n', 1)

@@ -186,8 +186,10 @@ def load_manifest(path):
 
 def save_manifest(path, records):
     path.parent.mkdir(parents=True, exist_ok=True)
-    value = {'schema_version':SCHEMA, 'integrity':digest(canonical(records)), 'records':dict(sorted(records.items()))}
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n')
+    # Keep both the published ledger and the regression snapshot within the
+    # existing size limit as the corpus grows. Integrity covers the same records.
+    value = {'schema_version': SCHEMA, 'integrity': digest(canonical(records)), 'records': records}
+    path.write_text(canonical(value) + '\n', encoding='utf-8')
 
 
 class Scripture:
