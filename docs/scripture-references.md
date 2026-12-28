@@ -52,11 +52,12 @@ Batching does not change the detector version or invalidate existing records.
 - `.build/scripture-report.json`: scan/reuse/suppression totals and anchors requiring
   editorial review; retained in CI evidence and shown in the workflow summary
 
-The workflow reads the previous published manifest before building. It has no new
-write permission and never automatically commits scan results. Actions cache is
-not the persistence mechanism. A PR's preview artifact also contains its current
-manifest. The snapshot omits removed articles and superseded revisions; immutable
-record identities do not imply republishing an endless history of article text.
+The workflow reads the verified manifest from the last successful publication
+before testing and building. Generated manifests use compact JSON to reduce
+transfer and validation costs. The schema, integrity checks and 32 MiB limit
+are unchanged. Each snapshot omits removed articles and superseded revisions.
+Only a successful Pages deployment can advance the published snapshot. A manual
+run can also include the manifest in the optional full-site review archive.
 
 If the live manifest is unavailable, the checked-in initial ledger and any local
 snapshot still work. A later article absent from both must be rescanned to recover
