@@ -23709,11 +23709,12 @@
       },
       "4df82115-048c-44a6-a7ea-3ff9aea94d09": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
-        "category_slug": "articles",
-        "alias": "a-message-to-the-world-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "النهضة-الروحية",
+        "alias": "رسالة-إلى-العالم-2",
+        "history": [
+          "/ar/articles/a-message-to-the-world-2/"
+        ],
+        "fallback": false
       },
       "4e180a0e-db17-4e62-9eb8-da82bbe72d17": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -24197,11 +24198,12 @@
       },
       "5fac4f6c-2a8d-4485-a761-b669e57ebd9b": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "the-progressing-faith-of-john-bunyan",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الشهادة",
+        "alias": "الإيمان-المتنامي-لدى-جون-بنيان",
+        "history": [
+          "/ar/articles/the-progressing-faith-of-john-bunyan/"
+        ],
+        "fallback": false
       },
       "5fc18c0d-013c-40d0-aabb-e8f7c7c404eb": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -39376,11 +39378,12 @@
       },
       "fe244fd0-890a-4e96-a428-1e1aa1b2b53f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-way-of-holiness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "পবিত্রতার-পথ",
+        "history": [
+          "/bn/articles/the-way-of-holiness/"
+        ],
+        "fallback": false
       },
       "fe2b9ab5-d770-4400-9bdc-6708d0cc1d01": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -43855,11 +43858,12 @@
       },
       "373da2b4-06f9-4195-9a00-050c1dc0b727": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "sitting-in-the-gates-of-sodom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gewaltlosigkeit",
+        "alias": "im-stadttor-sodoms-sitzen",
+        "history": [
+          "/de/articles/sitting-in-the-gates-of-sodom/"
+        ],
+        "fallback": false
       },
       "37729b47-9cf2-4956-a533-fde26bb6fd3c": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -57312,11 +57316,12 @@
       },
       "9e00796d-c208-41a6-afd0-4873b7ac1393": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "will-the-real-pagan-please-stand-up",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "εκκλησιαστικά-ζητήματα",
+        "alias": "θα-σηκωθεί-παρακαλώ-ο-πραγματικόσ-ειδωλολάτρησ",
+        "history": [
+          "/el/articles/will-the-real-pagan-please-stand-up/"
+        ],
+        "fallback": false
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -91653,11 +91658,12 @@
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-christ-centered-courtship-series",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vie-chrétienne",
+        "alias": "une-série-sur-les-fréquentations-centrées-sur-le-christ",
+        "history": [
+          "/fr/articles/a-christ-centered-courtship-series/"
+        ],
+        "fallback": false
       },
       "5aa2e91b-9e23-4ae9-9d6f-c4e6054197f2": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -103645,11 +103651,12 @@
       },
       "97efa86c-46a8-499e-850a-d626dce2fd7c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "when-all-thy-mercies-o-my-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "חיים-נוצריים",
+        "alias": "כאשר-את-כל-חסדיך-אלוהיי",
+        "history": [
+          "/he/articles/when-all-thy-mercies-o-my-god/"
+        ],
+        "fallback": false
       },
       "9839d90c-243d-4475-bda4-ef769be34134": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -112181,11 +112188,12 @@
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-christ-centered-courtship-series",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "मसीही-जीवन",
+        "alias": "मसीह-केंद्रित-प्रणय-प्रसंग-शृंखला",
+        "history": [
+          "/hi/articles/a-christ-centered-courtship-series/"
+        ],
+        "fallback": false
       },
       "5aa2e91b-9e23-4ae9-9d6f-c4e6054197f2": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -112335,11 +112343,12 @@
       },
       "61aa4c29-5dd3-4787-b358-03a85a7501cd": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-9",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "संपादकीय",
+        "alias": "संपादक-की-ओर-से-16",
+        "history": [
+          "/hi/articles/from-the-editor-9/"
+        ],
+        "fallback": false
       },
       "61b0bd32-7c21-4e51-909a-dcd3198c7bf6": {
         "category_id": "59e78031-c269-52d1-9b00-08dba0398cb4",
@@ -127349,11 +127358,12 @@
       },
       "f9795c71-c546-4d6e-8128-58312e400794": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "a-singing-heart",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "latihan-rohani",
+        "alias": "hati-yang-bernyanyi",
+        "history": [
+          "/id/articles/a-singing-heart/"
+        ],
+        "fallback": false
       },
       "f9e90d80-97dc-4297-b786-b6a3f7e4fed4": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -133346,11 +133356,12 @@
       },
       "630e8881-4270-4204-8694-ba2353ac6ada": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "authority",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "questioni-della-chiesa",
+        "alias": "autorità",
+        "history": [
+          "/it/articles/authority/"
+        ],
+        "fallback": false
       },
       "6355a30b-fbbb-411c-8e9b-b4f2dc5f8b8d": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -183984,11 +183995,12 @@
       },
       "30637e28-4fcf-487a-a24d-49906c2810b9": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "beware-of-the-scribes-and-the-pharisees",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "церковные-вопросы",
+        "alias": "остерегайтесь-книжников-и-фарисеев",
+        "history": [
+          "/ru/articles/beware-of-the-scribes-and-the-pharisees/"
+        ],
+        "fallback": false
       },
       "3077c488-50e7-4951-8263-624e529ece4a": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
