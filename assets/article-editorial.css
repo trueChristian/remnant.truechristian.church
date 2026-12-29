@@ -21,6 +21,13 @@
 .prose article .article-poem-heading > figure { margin: 0 0 1.5rem; float: none; }
 .prose article .article-poem-heading > figure img { margin-left: auto; margin-right: 0; max-height: none; }
 .prose article .article-poem-heading > .poem { clear: both; }
+.prose article .article-hymn { font-size: inherit; line-height: 1.65; }
+.prose article .article-hymn > h3 { margin-block: 1lh .5em; font-size: 1.15em; }
+.prose article .article-hymn > h3:first-child { margin-block-start: 0; }
+.prose article .article-hymn > ol { margin: 0; padding-inline-start: 1.8em; }
+.prose article .article-hymn li { break-inside: avoid; }
+.prose article .article-hymn li + li { margin-block-start: 1lh; }
+.prose article .article-hymn > p { margin: 0; }
 .prose article .article-quote-edge { display: none; }
 .prose article .article-quote-frame > figure:first-child img { margin-left: 0; margin-right: auto; }
 .prose article .article-quote-frame > figure:last-child img { margin-left: auto; margin-right: 0; }

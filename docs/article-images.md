@@ -2,12 +2,40 @@
 
 The reader arranges source images for the available reading width. Article text,
 image bytes, alt text, captions, credits, and Markdown remain authoritative
-upstream content; the website adds presentation wrappers and classes only.
-It does not crop visible artwork, retouch, or replace the archive's images.
+upstream content. The website adds layout markup and display styles.
 Prose wrapping retains the image's natural dimensions. Small illustrations beside
 explicitly marked poems may be displayed at up to twice their original dimensions.
 Reviewed transparent canvas padding can be hidden in the reader without editing
 the source file.
+
+## Signatures and printed illustrations
+
+The December 2026 review covered 1,865 images across 101 issues at English
+revision `d9c815975966c7850cf4b10ad7245f8526f2a5a1`. Four editorials include
+handwriting. The Summer, Autumn and Winter 2025 signatures and the Spring/Summer
+2026 signature use the existing `standalone` layout, centered at their natural
+width above the original printed name. No signature is added to unsigned notes.
+
+`data/article-ink.json` covers 454 images in 299 articles, including all 16
+editorial quills. The reader removes the paper behind 430 scanned illustrations,
+signatures and ornaments. The other 24 already have transparent backgrounds
+and only need contrast adjustments. The filters apply within the article in every
+language using the reviewed asset. Cards, original downloads and Markdown keep
+the source images. No JavaScript or additional image downloads are required.
+
+For each addition, inspect the image and its article, then record the exact
+basename and SHA-256 of the original file in the matching profile. A replacement
+under the same name stays unfiltered until reviewed. Retained translations can
+still use the reviewed bytes at their digest-specific path.
+
+- Set `paper` and `ink` to the fully transparent and fully opaque tone levels
+  respectively, from 0 to 255. Intermediate tones preserve antialiased strokes.
+  Reverse the levels for pale ink on dark paper.
+- Use `transparent` or `white-ink` for an existing alpha channel. Use `colour`
+  for coloured art on white. The `cyan` profile separates pale blue from beige
+  by the red channel.
+- Review the result on a tinted background, in both themes and in print. Leave
+  photographs, sheet music and illustrations with intentional backgrounds alone.
 
 ## Archive review
 
@@ -231,6 +259,10 @@ It records exact image basenames under permanent article UUIDs:
   normal responsive wrapping rules.
 - `standalone` lists images that need an independent reading-width block,
   including existing wide images whose presentation should be preserved.
+- `quote_lyrics` wraps a single matching hymn title, numbered stanzas and
+  chorus in a blockquote. **Come We That Love The Lord** leaves one line
+  between stanzas. Its bird photograph precedes paragraph 17 and the score
+  follows the final two paragraphs. Both use `standalone` at reading width.
 - `wrap` permits reviewed small landscape photographs to wrap beside prose even
   when wider than the automatic aspect-ratio limit. The 480px source-width limit
   and all normal viewport, text-measure, and no-upscaling checks still apply.

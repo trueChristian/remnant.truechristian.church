@@ -104,6 +104,20 @@ class EditorialLayoutTests(unittest.TestCase):
         self.assertEqual(re.findall(r'<li>.*?</li>',output),re.findall(r'<li>.*?</li>',source))
         self.assertNotIn('data-reader-list-flow',arrange_article_figures(source))
 
+    def test_lyrics_quote_keeps_the_stanzas_and_chorus_together_once(self):
+        song = ('<h3>Title</h3><ol class="lyrics"><li>One<br>Two</li><li>Three<br>Four</li></ol>'
+                '<h3>Chorus</h3><p class="lyrics">Five<br>Six</p>')
+        section = f'<section><h2>Hymn</h2>{song}</section>'
+        source = article(image('one') + section + PROSE)
+        rules = {ID: {'quote_lyrics': True}}
+        output = self.check_retained(source, rules, f'<blockquote class="article-hymn">{song}</blockquote>')
+        self.assertIn('<section><h2>Hymn</h2><blockquote', output)
+        self.assertNotIn('<blockquote', arrange_article_figures(source))
+        for changed in (section * 2, section.replace('class="lyrics"', '', 1),
+                        section.replace('<h3>Chorus', 'Prose<h3>Chorus')):
+            with self.subTest(changed=changed):
+                self.assertNotIn('<blockquote', arrange_article_figures(article(image('one') + changed), rules))
+
     def test_registry_rejects_invalid_and_conflicting_compositions(self):
         invalid=[{'editorial':{}},{'editorial':{'kind':'unknown','images':['one.png']}},
                  {'editorial':{'kind':'quote-frame','images':['one.png','one.png']}},
@@ -113,7 +127,7 @@ class EditorialLayoutTests(unittest.TestCase):
                  {'editorial':{'kind':'poem-heading','images':['one.png']},'standalone':['one.png']},
                  {'editorial':{'kind':'reduced-prose','images':['one.png'],'width':1200,'source_size':[100,100]}},
                  {'editorial':{'kind':'reduced-prose','images':['one.png'],'width':True,'source_size':[1000,1000]}},
-                 {'list_flow':'one.png'}]
+                 {'list_flow':'one.png'}, {'quote_lyrics': 'false'}]
         for value in invalid:
             with self.subTest(value=value):
                 with self.assertRaises(ValueError):validate_editorial_rules(ID,value)

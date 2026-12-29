@@ -10,6 +10,8 @@ KINDS = {'source-note': 1, 'verse-pictures': 2, 'quote-frame': 2,
 
 def validate_editorial_rules(identity, rule):
     """Reject ambiguous registry entries before generating reader markup."""
+    if not isinstance(rule.get('quote_lyrics', False), bool):
+        raise ValueError(f'Invalid lyrics quotation rule: {identity}')
     names = rule.get('list_flow', [])
     if not isinstance(names, list):
         raise ValueError(f'Invalid list flow rule: {identity}')
@@ -125,6 +127,18 @@ def arrange_editorial(source, rules, parser):
                     [node.tag for node in figure.children] not in (['img'], ['img', 'figcaption'])):
                 return None
             return figure
+
+        if rule.get('quote_lyrics'):
+            # Keep the section label outside the quote. Match the title, numbered
+            # stanzas and chorus by structure so translated words stay untouched.
+            hymns = [node.children[1:] for node in children if node.tag == 'section'
+                     and [child.tag for child in node.children] == ['h2', 'h3', 'ol', 'h3', 'p']
+                     and all('lyrics' in node.children[i].attrs.get('class', '').split() for i in (2, 4))
+                     and contiguous(node.children)]
+            if len(hymns) == 1:
+                title, _, _, chorus = hymns[0]
+                changes.append((title.start, title.start, '<blockquote class="article-hymn">'))
+                changes.append((chorus.end, chorus.end, '</blockquote>'))
 
         continuous = rule.get('continuous_verse')
         if continuous and 'data-reader-continuous-verse' not in article.attrs:
