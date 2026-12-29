@@ -18,6 +18,7 @@ from xml.etree import ElementTree as ET
 from content import load_content, ordered_issues
 from authors import build_author_index, DETAIL_FIELDS
 from article_figures import arrange_article_figures, load_figure_rules
+from article_ink import ink_markup, load_ink_profiles
 from publisher import issue_pdf_links, PUBLISHER_URL
 from routes import initialize_routes
 from markdown import generate_markdown
@@ -67,6 +68,7 @@ class Site:
         self.scripture = scripture
         self.scripture_ui = json.loads((ROOT/"data/scripture-ui.json").read_text()) if scripture else {}
         self.figure_rules = load_figure_rules(ROOT / 'data/article-image-layouts.json')
+        self.ink_profiles = load_ink_profiles(ROOT / 'data/article-ink.json', output)
         self.model, self.locales, self.routes = model, locales, routes
         self.theme, self.output, self.covers = theme, output, covers
         self.issues = ordered_issues(model)
@@ -172,6 +174,10 @@ class Site:
         client_keys = ('copied','copy_fallback','copy_error','play','pause','search_error','results_count','no_results','searching','search_hint','prev','next','search')
         config = {'locale': tag, 'ui': {key:locale['ui'][key] for key in client_keys}, 'searchIndex': f'/{tag}/search-index.json', **(extra_config or {})}
         article_assets = '<link rel="stylesheet" href="/assets/article-figures.css"><script type="module" src="/assets/article-figures.js"></script>' if article else ''
+        if article:
+            styles, definitions = ink_markup(article.get('images') or [], self.ink_profiles)
+            article_assets += styles
+            body += definitions
         scripture_assets = ''
         if article and self.scripture:
             config['scriptureUi'] = self.scripture_ui[tag]

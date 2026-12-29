@@ -40,6 +40,34 @@ const firstTextRect = locator => locator.evaluate(element => {
   }
 });
 
+test('Come We That Love The Lord separates the bird and score and spaces the quoted stanzas', async ({ page }) => {
+  const id = '5be8968d-0d5e-4b2f-a533-6f4d3d566c09';
+  await page.goto(articlePath(id));
+  const article = page.locator('.prose article');
+  const bird = `figure:has(> img[src$="${id}-3.jpg"])`;
+  const score = `figure:has(> img[src$="${id}-4.jpg"])`;
+  await expect(article.locator(`${bird} + p + p + ${score}`)).toHaveCount(1);
+  const hymn = article.locator('blockquote.article-hymn');
+  const stanzas = hymn.locator('ol.lyrics > li');
+  await expect(stanzas).toHaveCount(10);
+  await expect(stanzas.locator('br')).toHaveCount(30);
+  await expect(hymn.locator('p.lyrics > br')).toHaveCount(1);
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({ width, height: 960 });
+    const column = await rect(article);
+    for (const figure of [bird, score]) {
+      const picture = article.locator(figure).locator('img');
+      await picture.evaluate(img => img.decode());
+      expect((await rect(picture)).width).toBeCloseTo(column.width, 0);
+    }
+    expect(await stanzas.evaluateAll(items => items.slice(1).every((item, i) => {
+      const gap = item.getBoundingClientRect().top - items[i].getBoundingClientRect().bottom;
+      return Math.abs(gap - parseFloat(getComputedStyle(item).lineHeight)) < 1;
+    }))).toBe(true);
+    await noOverflow(page);
+  }
+});
+
 test('Courtship portraits alternate around text without changing source content', async ({ page }) => {
   await page.goto(courtship);
   const figures = page.locator('.prose article > figure');

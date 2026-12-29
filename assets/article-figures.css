@@ -5,6 +5,10 @@
 .prose .article-figures img { display: block; height: auto; }
 .prose .article-figure--standalone img { max-height: none; }
 
+@media screen {
+  :root[data-theme="dark"] .prose { --article-ink-theme: invert(1) hue-rotate(180deg); }
+}
+
 /* A reviewed opening keeps its source figure and paragraph in reading order.
    Without the measured enhancement, it is an ordinary stacked illustration. */
 .prose .article-contour-opening { display: flow-root; }
