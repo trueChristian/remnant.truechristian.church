@@ -12179,11 +12179,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "boekresensies",
+        "alias": "peter-riedemann-se-geloofsbelydenisse",
+        "history": [
+          "/af/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -13065,11 +13066,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medies",
+        "alias": "entstowwe-2",
+        "history": [
+          "/af/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -22535,11 +22537,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مراجعات-الكتب",
+        "alias": "اعترافات-بيتر-ريدمان",
+        "history": [
+          "/ar/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -23418,11 +23421,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الطب",
+        "alias": "اللقاحات-2",
+        "history": [
+          "/ar/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -32905,11 +32909,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "গ্রন্থ-সমালোচনা",
+        "alias": "পিটার-রিডেমানের-বিশ্বাসের-স্বীকারোক্তি",
+        "history": [
+          "/bn/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -33789,11 +33794,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "চিকিৎসা",
+        "alias": "টিকা",
+        "history": [
+          "/bn/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -39166,11 +39172,12 @@
       },
       "f896076d-76e2-4e42-8532-6cb2a3c029f0": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "the-personal-testimony",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "সাক্ষ্য",
+        "alias": "ব্যক্তিগত-সাক্ষ্য",
+        "history": [
+          "/bn/articles/the-personal-testimony/"
+        ],
+        "fallback": false
       },
       "f8bdf245-dcb2-4f35-8d31-9ad084ad4255": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -43317,11 +43324,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "buchbesprechungen",
+        "alias": "peter-riedemanns-glaubensbekenntnisse",
+        "history": [
+          "/de/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -44211,11 +44219,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medizin",
+        "alias": "impfstoffe-2",
+        "history": [
+          "/de/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -53700,11 +53709,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "βιβλιοκριτικέσ",
+        "alias": "οι-ομολογίεσ-του-πέτερ-ρίντεμαν",
+        "history": [
+          "/el/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -54586,11 +54596,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ιατρικά-θέματα",
+        "alias": "εμβόλια",
+        "history": [
+          "/el/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -79582,11 +79593,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "reseñas-de-libros",
+        "alias": "las-confesiones-de-peter-riedemann",
+        "history": [
+          "/es/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -80469,11 +80481,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medicina",
+        "alias": "vacunas-2",
+        "history": [
+          "/es/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -90074,11 +90087,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "critiques-de-livres",
+        "alias": "les-confessions-de-peter-riedemann",
+        "history": [
+          "/fr/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -90958,11 +90972,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "questions-médicales",
+        "alias": "vaccins-2",
+        "history": [
+          "/fr/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -101045,11 +101060,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "רפואה",
+        "alias": "חיסונים-2",
+        "history": [
+          "/he/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -110583,11 +110599,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "पुस्तक-समीक्षाएँ",
+        "alias": "पीटर-रीड़ेमान-के-विश्वास-अंगीकार",
+        "history": [
+          "/hi/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -111464,11 +111481,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "चिकित्सा",
+        "alias": "टीके-2",
+        "history": [
+          "/hi/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -121064,11 +121082,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ulasan-buku",
+        "alias": "pengakuan-pengakuan-peter-riedemann",
+        "history": [
+          "/id/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -121946,11 +121965,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medis",
+        "alias": "vaksin-2",
+        "history": [
+          "/id/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -131508,11 +131528,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "recensioni-di-libri",
+        "alias": "le-confessioni-di-peter-riedemann",
+        "history": [
+          "/it/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -132391,11 +132412,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medicina",
+        "alias": "vaccini-2",
+        "history": [
+          "/it/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -141912,11 +141934,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "서평",
+        "alias": "페터-리데만의-신앙고백서",
+        "history": [
+          "/ko/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -142801,11 +142824,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "의료",
+        "alias": "백신",
+        "history": [
+          "/ko/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -152413,11 +152437,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "bokanmeldelser",
+        "alias": "peter-riedemanns-trosbekjennelser",
+        "history": [
+          "/nb/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -153294,11 +153319,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medisin",
+        "alias": "vaksiner-2",
+        "history": [
+          "/nb/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -162897,11 +162923,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "boekbesprekingen",
+        "alias": "de-geloofsbelijdenissen-van-peter-riedemann",
+        "history": [
+          "/nl/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -163785,11 +163812,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medisch",
+        "alias": "vaccins",
+        "history": [
+          "/nl/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -169141,11 +169169,12 @@
       },
       "f896076d-76e2-4e42-8532-6cb2a3c029f0": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "the-personal-testimony",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "getuigenis",
+        "alias": "het-persoonlijke-getuigenis",
+        "history": [
+          "/nl/articles/the-personal-testimony/"
+        ],
+        "fallback": false
       },
       "f8bdf245-dcb2-4f35-8d31-9ad084ad4255": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -173341,11 +173370,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "resenhas-de-livros",
+        "alias": "as-confissões-de-peter-riedemann",
+        "history": [
+          "/pt/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28e8f221-9306-4378-8e69-677997cab98d": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -174226,11 +174256,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medicina",
+        "alias": "vacinas",
+        "history": [
+          "/pt/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -183687,11 +183718,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "книжные-рецензии",
+        "alias": "исповедания-петра-ридемана",
+        "history": [
+          "/ru/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -184578,11 +184610,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "медицина",
+        "alias": "вакцины",
+        "history": [
+          "/ru/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -193991,11 +194024,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "bokrecensioner",
+        "alias": "peter-riedemanns-trosbekännelser",
+        "history": [
+          "/sv/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -194883,11 +194917,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medicin",
+        "alias": "vacciner-2",
+        "history": [
+          "/sv/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -204223,11 +204258,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "mapitio-ya-vitabu",
+        "alias": "maungamo-ya-peter-riedemann",
+        "history": [
+          "/sw/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -205111,11 +205147,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "afya-na-tiba",
+        "alias": "chanjo",
+        "history": [
+          "/sw/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -214612,11 +214649,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "کتب-پر-تبصرے",
+        "alias": "پیٹر-ریڈمان-کے-اعترافات",
+        "history": [
+          "/ur/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -215502,11 +215540,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "طب",
+        "alias": "ویکسینیں-2",
+        "history": [
+          "/ur/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -217997,11 +218036,12 @@
       },
       "964d8688-6491-4ede-9271-c923db4c4079": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-call-to-discipleship",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "شاگردی-کی-پکار",
+        "history": [
+          "/ur/articles/the-call-to-discipleship/"
+        ],
+        "fallback": false
       },
       "968835a0-60ce-4fd2-8ec7-e9373d7a56c5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -224846,11 +224886,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "书评",
+        "alias": "彼得-里德曼的-信仰告白",
+        "history": [
+          "/zh-Hans/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -225734,11 +225775,12 @@
       },
       "42605c52-4ee9-4342-bf2b-9dc35b62c5ac": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "vaccines",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "医疗",
+        "alias": "疫苗-2",
+        "history": [
+          "/zh-Hans/articles/vaccines/"
+        ],
+        "fallback": false
       },
       "43153834-8298-4c82-b7f2-b003c96499da": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -225828,11 +225870,12 @@
       },
       "47c2bd87-06a9-4c31-854b-84c64975d399": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "god-s-saving-grace",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "诗歌",
+        "alias": "上帝拯救的恩典",
+        "history": [
+          "/zh-Hans/articles/god-s-saving-grace/"
+        ],
+        "fallback": false
       },
       "47d57f17-be5e-4fb0-913c-530c7fc05aa1": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
