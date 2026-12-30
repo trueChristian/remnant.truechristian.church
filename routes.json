@@ -25761,11 +25761,12 @@
       },
       "90ad55fb-56d0-42e9-b36d-409fd97f2156": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "hymns-of-the-church",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "شؤون-الكنيسة",
+        "alias": "ترانيم-الكنيسة",
+        "history": [
+          "/ar/articles/hymns-of-the-church/"
+        ],
+        "fallback": false
       },
       "90d8e22a-d7b1-453e-98bf-cab1571a7f56": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -28783,11 +28784,12 @@
       },
       "f7636acb-8866-40ab-a534-2984e0a0b890": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-32",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الافتتاحية",
+        "alias": "من-المحرر-19",
+        "history": [
+          "/ar/articles/from-the-editor-32/"
+        ],
+        "fallback": false
       },
       "f7ba4c67-7685-441e-ac39-867a12200eea": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -29199,11 +29201,12 @@
       },
       "194d7463-f32d-418e-a5df-b5669abd2a7d": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-revival-we-need-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مراجعات-الكتب",
+        "alias": "النهضة-التي-نحتاج-إليها",
+        "history": [
+          "/ar/articles/the-revival-we-need-2/"
+        ],
+        "fallback": false
       },
       "275410f3-88d3-42c6-a774-edd7f30e7861": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -29414,11 +29417,12 @@
       },
       "ba78ab40-e1d1-4b82-9b71-194439cd6f86": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "god-s-faithfulness-through-tragedy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ركن-البركة",
+        "alias": "أمانة-الله-وسط-المأساة",
+        "history": [
+          "/ar/articles/god-s-faithfulness-through-tragedy/"
+        ],
+        "fallback": false
       },
       "c9085861-93f5-4d48-9354-71c14df318cf": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -32952,11 +32956,12 @@
       },
       "27a4fa5c-96e7-487f-b3d6-22493020a429": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "300-million-year-old-coal-and-the-bible",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "বিচারবুদ্ধি",
+        "alias": "৩০-কোটি-বছর-বয়সী-কয়লা-ও-বাইবেল",
+        "history": [
+          "/bn/articles/300-million-year-old-coal-and-the-bible/"
+        ],
+        "fallback": false
       },
       "27c29b70-fa4d-46c9-b8b4-86eee564c108": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -35767,11 +35772,12 @@
       },
       "81a91478-5833-4e2a-939b-6149bf90af5d": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-mother-s-heart-cry-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "নারী",
+        "alias": "এক-মায়ের-হৃদয়ের-আকুল-আর্তি",
+        "history": [
+          "/bn/articles/a-mother-s-heart-cry-2/"
+        ],
+        "fallback": false
       },
       "8217b078-a164-411f-bcbd-056253d4bb3e": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -45821,11 +45827,12 @@
       },
       "7783f526-dda5-4e3d-8f54-9840aa68a419": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "blessed-assurance",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "selige-gewissheit",
+        "history": [
+          "/de/articles/blessed-assurance/"
+        ],
+        "fallback": false
       },
       "7793006e-9b0e-4ad7-a803-59c7b9e16969": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -50319,11 +50326,12 @@
       },
       "f3b6d2e3-f25b-42da-a140-5208ab236aa7": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gedichte",
+        "alias": "das-urchristentum",
+        "history": [
+          "/de/articles/primitive-christianity-2/"
+        ],
+        "fallback": false
       },
       "1139bfb4-a17a-403a-8b56-182574cbf8dc": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -51103,11 +51111,12 @@
       },
       "7ce3bf43-b279-45a5-9805-11db5429a89e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-16",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gemeindefragen",
+        "alias": "kostbare-briefe-unserer-leser-12",
+        "history": [
+          "/de/articles/precious-letters-from-our-readers-16/"
+        ],
+        "fallback": false
       },
       "7dd42356-1c1b-47e5-935c-5768fa14684a": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -59506,11 +59515,12 @@
       },
       "e5b8d801-2044-43e8-a608-a7896996f346": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "cross-bearing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "χριστιανική-ζωή",
+        "alias": "σηκώνοντασ-τον-σταυρό",
+        "history": [
+          "/el/articles/cross-bearing/"
+        ],
+        "fallback": false
       },
       "e66a02d4-667c-4f50-b5e1-158ff98b82d5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -82142,11 +82152,12 @@
       },
       "7783f526-dda5-4e3d-8f54-9840aa68a419": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "blessed-assurance",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "bendita-seguridad",
+        "history": [
+          "/es/articles/blessed-assurance/"
+        ],
+        "fallback": false
       },
       "7793006e-9b0e-4ad7-a803-59c7b9e16969": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -91350,11 +91361,12 @@
       },
       "4c4494ea-2d0b-4c42-b501-f7b51385e712": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
-        "category_slug": "articles",
-        "alias": "from-the-editor-3-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "paroles-incisives",
+        "alias": "de-la-rédaction-6",
+        "history": [
+          "/fr/articles/from-the-editor-3-2/"
+        ],
+        "fallback": false
       },
       "4c5bb125-517f-476b-a4eb-2ce8c8e101c9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -98043,11 +98055,12 @@
       },
       "a5232cdc-2e95-42b0-85f1-b2bfd9ad160c": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-sisters-holy-desires",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "femmes",
+        "alias": "les-saintes-aspirations-des-sœurs",
+        "history": [
+          "/fr/articles/the-sisters-holy-desires/"
+        ],
+        "fallback": false
       },
       "acaa3e5a-9b5a-428e-87b6-7d7fb5a830fa": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -100044,11 +100057,12 @@
       },
       "1fb11dd9-8813-4447-a91c-f33005907b91": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "letters-from-our-readers",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ענייני-הקהילה",
+        "alias": "מכתבים-מקוראינו-2",
+        "history": [
+          "/he/articles/letters-from-our-readers/"
+        ],
+        "fallback": false
       },
       "200fe7c6-0f3b-4e3a-82d0-47962413f574": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -100827,11 +100841,12 @@
       },
       "3564cda3-0cd9-4e36-a17b-4056aa520000": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "i-cannot-go-with-these",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ענייני-הקהילה",
+        "alias": "איני-יכול-ללכת-באלה",
+        "history": [
+          "/he/articles/i-cannot-go-with-these/"
+        ],
+        "fallback": false
       },
       "359ea7ff-10b8-4512-9ee5-3a4c515b3e27": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -102285,11 +102300,12 @@
       },
       "65ec4c0a-ea46-40fe-acbc-d50026df60f5": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "radiesthesia",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "הבחנה-רוחנית",
+        "alias": "רדיאסתזיה",
+        "history": [
+          "/he/articles/radiesthesia/"
+        ],
+        "fallback": false
       },
       "663da224-39d7-4c13-8154-e155dc2aaffc": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -120672,11 +120688,12 @@
       },
       "1140eb64-3891-46b1-9b3f-df09e2c02405": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "are-all-alternative-medicines-and-practices-equal",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medis",
+        "alias": "apakah-semua-pengobatan-dan-praktik-alternatif-setara",
+        "history": [
+          "/id/articles/are-all-alternative-medicines-and-practices-equal/"
+        ],
+        "fallback": false
       },
       "116e8bc9-5f99-4595-a021-d1445e165fbd": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -121297,11 +121314,12 @@
       },
       "27a4fa5c-96e7-487f-b3d6-22493020a429": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "300-million-year-old-coal-and-the-bible",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "pembedaan-rohani",
+        "alias": "batu-bara-berusia-300-juta-tahun-dan-alkitab",
+        "history": [
+          "/id/articles/300-million-year-old-coal-and-the-bible/"
+        ],
+        "fallback": false
       },
       "27c29b70-fa4d-46c9-b8b4-86eee564c108": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -123720,11 +123738,12 @@
       },
       "7783f526-dda5-4e3d-8f54-9840aa68a419": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "blessed-assurance",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kehidupan-kristen",
+        "alias": "keyakinan-yang-diberkati",
+        "history": [
+          "/id/articles/blessed-assurance/"
+        ],
+        "fallback": false
       },
       "7793006e-9b0e-4ad7-a803-59c7b9e16969": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -127516,11 +127535,12 @@
       },
       "f7636acb-8866-40ab-a534-2984e0a0b890": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-32",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "tajuk-redaksi",
+        "alias": "dari-editor-14",
+        "history": [
+          "/id/articles/from-the-editor-32/"
+        ],
+        "fallback": false
       },
       "f7ba4c67-7685-441e-ac39-867a12200eea": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -128027,11 +128047,12 @@
       },
       "6f2a677e-f161-4cf2-af5d-58fb97254702": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
-        "category_slug": "articles",
-        "alias": "the-vibrant-organic-church",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gereja",
+        "alias": "gereja-organik-yang-bersemangat",
+        "history": [
+          "/id/articles/the-vibrant-organic-church/"
+        ],
+        "fallback": false
       },
       "6f47869b-59cb-4c25-8754-44ac48de6098": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -133709,11 +133730,12 @@
       },
       "65ec4c0a-ea46-40fe-acbc-d50026df60f5": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "radiesthesia",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "discernimento",
+        "alias": "radiestesia",
+        "history": [
+          "/it/articles/radiesthesia/"
+        ],
+        "fallback": false
       },
       "663da224-39d7-4c13-8154-e155dc2aaffc": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -138705,11 +138727,12 @@
       },
       "f3b6d2e3-f25b-42da-a140-5208ab236aa7": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesia",
+        "alias": "il-cristianesimo-delle-origini",
+        "history": [
+          "/it/articles/primitive-christianity-2/"
+        ],
+        "fallback": false
       },
       "1139bfb4-a17a-403a-8b56-182574cbf8dc": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -144128,11 +144151,12 @@
       },
       "65ec4c0a-ea46-40fe-acbc-d50026df60f5": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "radiesthesia",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "분별",
+        "alias": "방사감지술",
+        "history": [
+          "/ko/articles/radiesthesia/"
+        ],
+        "fallback": false
       },
       "663da224-39d7-4c13-8154-e155dc2aaffc": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -147145,11 +147169,12 @@
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-the-true-cross-of-christ-is",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "그리스도인의-삶",
+        "alias": "그리스도의-참된-십자가란-무엇인가",
+        "history": [
+          "/ko/articles/what-the-true-cross-of-christ-is/"
+        ],
+        "fallback": false
       },
       "c88e3f3c-2294-4058-b853-a4d8e98944f2": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -151786,11 +151811,12 @@
       },
       "03aeecbd-d94b-4302-ab98-91188987c81e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "mary-jesus-mother-and-disciple",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "menighetsspørsmål",
+        "alias": "maria-jesu-mor-og-disippel",
+        "history": [
+          "/nb/articles/mary-jesus-mother-and-disciple/"
+        ],
+        "fallback": false
       },
       "03c6c31a-17f7-492a-b046-270df324c628": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -152559,11 +152585,12 @@
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "kings-to-god-grace-reigns-through-righteousness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristent-liv",
+        "alias": "konger-for-gud-nåden-hersker-ved-rettferdighet",
+        "history": [
+          "/nb/articles/kings-to-god-grace-reigns-through-righteousness/"
+        ],
+        "fallback": false
       },
       "22957e4c-ccce-4a76-b982-60e61ec6b998": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -166442,11 +166469,12 @@
       },
       "90ad55fb-56d0-42e9-b36d-409fd97f2156": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
+        "category_slug": "kerkelijke-zaken",
         "alias": "hymns-of-the-church",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "history": [
+          "/nl/articles/hymns-of-the-church/"
+        ],
+        "fallback": false
       },
       "90d8e22a-d7b1-453e-98bf-cab1571a7f56": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -175634,11 +175662,12 @@
       },
       "65ec4c0a-ea46-40fe-acbc-d50026df60f5": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "radiesthesia",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "discernimento",
+        "alias": "radiestesia",
+        "history": [
+          "/pt/articles/radiesthesia/"
+        ],
+        "fallback": false
       },
       "663da224-39d7-4c13-8154-e155dc2aaffc": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -176143,11 +176172,12 @@
       },
       "7783f526-dda5-4e3d-8f54-9840aa68a419": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "blessed-assurance",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristã",
+        "alias": "bendita-certeza",
+        "history": [
+          "/pt/articles/blessed-assurance/"
+        ],
+        "fallback": false
       },
       "7793006e-9b0e-4ad7-a803-59c7b9e16969": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -180449,11 +180479,12 @@
       },
       "6f2a677e-f161-4cf2-af5d-58fb97254702": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
-        "category_slug": "articles",
-        "alias": "the-vibrant-organic-church",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "igreja",
+        "alias": "a-igreja-orgânica-e-vibrante",
+        "history": [
+          "/pt/articles/the-vibrant-organic-church/"
+        ],
+        "fallback": false
       },
       "6f47869b-59cb-4c25-8754-44ac48de6098": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -186006,11 +186037,12 @@
       },
       "65ec4c0a-ea46-40fe-acbc-d50026df60f5": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "radiesthesia",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "духовное-различение",
+        "alias": "радиэстезия",
+        "history": [
+          "/ru/articles/radiesthesia/"
+        ],
+        "fallback": false
       },
       "663da224-39d7-4c13-8154-e155dc2aaffc": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -189799,11 +189831,12 @@
       },
       "e5b8d801-2044-43e8-a608-a7896996f346": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "cross-bearing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "несение-креста",
+        "history": [
+          "/ru/articles/cross-bearing/"
+        ],
+        "fallback": false
       },
       "e66a02d4-667c-4f50-b5e1-158ff98b82d5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -196836,11 +196869,12 @@
       },
       "7783f526-dda5-4e3d-8f54-9840aa68a419": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "blessed-assurance",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristet-liv",
+        "alias": "saliga-visshet",
+        "history": [
+          "/sv/articles/blessed-assurance/"
+        ],
+        "fallback": false
       },
       "7793006e-9b0e-4ad7-a803-59c7b9e16969": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -201170,11 +201204,12 @@
       },
       "6f2a677e-f161-4cf2-af5d-58fb97254702": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
-        "category_slug": "articles",
-        "alias": "the-vibrant-organic-church",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kyrkan",
+        "alias": "den-livfulla-organiska-kyrkan",
+        "history": [
+          "/sv/articles/the-vibrant-organic-church/"
+        ],
+        "fallback": false
       },
       "6f47869b-59cb-4c25-8754-44ac48de6098": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -202087,11 +202122,12 @@
       },
       "691f67b8-a430-4420-8b25-499101aec0c3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "amy-carmichael-of-dohnavur",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "berättelser-från-hemmen",
+        "alias": "amy-carmichael-från-dohnavur",
+        "history": [
+          "/sv/articles/amy-carmichael-of-dohnavur/"
+        ],
+        "fallback": false
       },
       "733b601a-ebf9-4754-a61f-ceff6ac13ace": {
         "category_id": "94dddad2-cc75-5292-86c4-8f450af98ad4",
@@ -207481,11 +207517,12 @@
       },
       "81a91478-5833-4e2a-939b-6149bf90af5d": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-mother-s-heart-cry-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "wanawake",
+        "alias": "kilio-cha-moyo-wa-mama-2",
+        "history": [
+          "/sw/articles/a-mother-s-heart-cry-2/"
+        ],
+        "fallback": false
       },
       "8217b078-a164-411f-bcbd-056253d4bb3e": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -211621,11 +211658,12 @@
       },
       "f3b6d2e3-f25b-42da-a140-5208ab236aa7": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ushairi",
+        "alias": "ukristo-wa-kanisa-la-kwanza",
+        "history": [
+          "/sw/articles/primitive-christianity-2/"
+        ],
+        "fallback": false
       },
       "1139bfb4-a17a-403a-8b56-182574cbf8dc": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -212402,11 +212440,12 @@
       },
       "7ce3bf43-b279-45a5-9805-11db5429a89e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-16",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "masuala-ya-kanisa",
+        "alias": "barua-za-thamani-kutoka-kwa-wasomaji-wetu-8",
+        "history": [
+          "/sw/articles/precious-letters-from-our-readers-16/"
+        ],
+        "fallback": false
       },
       "7dd42356-1c1b-47e5-935c-5768fa14684a": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -212516,11 +212555,12 @@
       },
       "a5232cdc-2e95-42b0-85f1-b2bfd9ad160c": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-sisters-holy-desires",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "wanawake",
+        "alias": "matamanio-matakatifu-ya-akina-dada",
+        "history": [
+          "/sw/articles/the-sisters-holy-desires/"
+        ],
+        "fallback": false
       },
       "acaa3e5a-9b5a-428e-87b6-7d7fb5a830fa": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -212629,11 +212669,12 @@
       },
       "d850e482-29b8-4e51-87a3-669504525ad2": {
         "category_id": "78d8ed5b-bad4-58ae-ae10-a49f738e29d8",
-        "category_slug": "articles",
-        "alias": "jerry-s-choice",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "watoto",
+        "alias": "uamuzi-wa-jerry",
+        "history": [
+          "/sw/articles/jerry-s-choice/"
+        ],
+        "fallback": false
       },
       "da3f11ff-c914-44c2-afe1-3c482a8d745e": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -214803,11 +214844,12 @@
       },
       "1fb11dd9-8813-4447-a91c-f33005907b91": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "letters-from-our-readers",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "کلیسیائی-امور",
+        "alias": "ہمارے-قارئین-کے-خطوط-2",
+        "history": [
+          "/ur/articles/letters-from-our-readers/"
+        ],
+        "fallback": false
       },
       "200fe7c6-0f3b-4e3a-82d0-47962413f574": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -217004,11 +217046,12 @@
       },
       "65ec4c0a-ea46-40fe-acbc-d50026df60f5": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "radiesthesia",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "امتیاز",
+        "alias": "ریڈیوایستھیزیا",
+        "history": [
+          "/ur/articles/radiesthesia/"
+        ],
+        "fallback": false
       },
       "663da224-39d7-4c13-8154-e155dc2aaffc": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -220802,11 +220845,12 @@
       },
       "e5b8d801-2044-43e8-a608-a7896996f346": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "cross-bearing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "صلیب-اٹھانا",
+        "history": [
+          "/ur/articles/cross-bearing/"
+        ],
+        "fallback": false
       },
       "e66a02d4-667c-4f50-b5e1-158ff98b82d5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -221730,11 +221774,12 @@
       },
       "194d7463-f32d-418e-a5df-b5669abd2a7d": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-revival-we-need-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "کتب-پر-تبصرے",
+        "alias": "وہ-احیا-جس-کی-ہمیں-ضرورت-ہے",
+        "history": [
+          "/ur/articles/the-revival-we-need-2/"
+        ],
+        "fallback": false
       },
       "275410f3-88d3-42c6-a774-edd7f30e7861": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -222407,11 +222452,12 @@
       },
       "b45a94a8-4c0d-4b2d-bd2f-a83417de194b": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "reacting-or-responding",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "ردِعمل-یا-جواب-دینا",
+        "history": [
+          "/ur/articles/reacting-or-responding/"
+        ],
+        "fallback": false
       },
       "bb70a7bb-68b1-4cdd-b85a-f732afefeaa2": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -224728,11 +224774,12 @@
       },
       "1140eb64-3891-46b1-9b3f-df09e2c02405": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "are-all-alternative-medicines-and-practices-equal",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "医疗",
+        "alias": "所有替代药物和疗法都一样吗",
+        "history": [
+          "/zh-Hans/articles/are-all-alternative-medicines-and-practices-equal/"
+        ],
+        "fallback": false
       },
       "116e8bc9-5f99-4595-a021-d1445e165fbd": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -225066,11 +225113,12 @@
       },
       "1fb11dd9-8813-4447-a91c-f33005907b91": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "letters-from-our-readers",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "教会事务",
+        "alias": "读者来信-3",
+        "history": [
+          "/zh-Hans/articles/letters-from-our-readers/"
+        ],
+        "fallback": false
       },
       "200fe7c6-0f3b-4e3a-82d0-47962413f574": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -231587,11 +231635,12 @@
       },
       "f7636acb-8866-40ab-a534-2984e0a0b890": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-32",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "编者的话",
+        "alias": "编者的话-16",
+        "history": [
+          "/zh-Hans/articles/from-the-editor-32/"
+        ],
+        "fallback": false
       },
       "f7ba4c67-7685-441e-ac39-867a12200eea": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -231971,11 +232020,12 @@
       },
       "0b740419-f5ec-4b0d-9baf-02e430cadbf8": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "samuel-logan-brengle-s-home-life",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "家园往事",
+        "alias": "塞缪尔-洛根-布伦格尔的家庭生活",
+        "history": [
+          "/zh-Hans/articles/samuel-logan-brengle-s-home-life/"
+        ],
+        "fallback": false
       },
       "0c49a927-0edf-4e8b-aef9-af0c273120ad": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -232220,11 +232270,12 @@
       },
       "ba78ab40-e1d1-4b82-9b71-194439cd6f86": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "god-s-faithfulness-through-tragedy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "蒙福园地",
+        "alias": "悲剧中上帝的信实",
+        "history": [
+          "/zh-Hans/articles/god-s-faithfulness-through-tragedy/"
+        ],
+        "fallback": false
       },
       "c9085861-93f5-4d48-9354-71c14df318cf": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -233077,11 +233128,12 @@
       },
       "7ce3bf43-b279-45a5-9805-11db5429a89e": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-16",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "教会事务",
+        "alias": "读者来信-字字珍贵",
+        "history": [
+          "/zh-Hans/articles/precious-letters-from-our-readers-16/"
+        ],
+        "fallback": false
       },
       "7dd42356-1c1b-47e5-935c-5768fa14684a": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
