@@ -100529,11 +100529,12 @@
       },
       "27d98489-2986-4710-bc1e-590b9ad02133": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "peter-riedemann-s-confessions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ביקורות-ספרים",
+        "alias": "הצהרות-האמונה-של-פטר-רידמן",
+        "history": [
+          "/he/articles/peter-riedemann-s-confessions/"
+        ],
+        "fallback": false
       },
       "28cd0392-f481-4e7c-9674-fbeb3c49fdf1": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -206359,11 +206360,12 @@
       },
       "4fa4c74d-d2b0-433f-8108-15ed3ef8a9db": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "disturb-us-lord",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ushairi",
+        "alias": "utusumbue-bwana",
+        "history": [
+          "/sw/articles/disturb-us-lord/"
+        ],
+        "fallback": false
       },
       "50068373-cc3d-4587-a605-3f37fc05b3ad": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -211421,11 +211423,12 @@
       },
       "f896076d-76e2-4e42-8532-6cb2a3c029f0": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "the-personal-testimony",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ushuhuda",
+        "alias": "ushuhuda-wangu-binafsi",
+        "history": [
+          "/sw/articles/the-personal-testimony/"
+        ],
+        "fallback": false
       },
       "f8bdf245-dcb2-4f35-8d31-9ad084ad4255": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
