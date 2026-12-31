@@ -15802,11 +15802,12 @@
       },
       "9e00796d-c208-41a6-afd0-4873b7ac1393": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "will-the-real-pagan-please-stand-up",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kerksake",
+        "alias": "sal-die-ware-heiden-asseblief-opstaan",
+        "history": [
+          "/af/articles/will-the-real-pagan-please-stand-up/"
+        ],
+        "fallback": false
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -61732,11 +61733,12 @@
       },
       "992b01b6-fa76-4785-84ee-045ff7ef6cc9": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-18",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "εκκλησιαστικά-ζητήματα",
+        "alias": "πολύτιμεσ-επιστολέσ-από-τουσ-αναγνώστεσ-μασ-8",
+        "history": [
+          "/el/articles/precious-letters-from-our-readers-18/"
+        ],
+        "fallback": false
       },
       "99dcd51d-1634-41ee-bd63-02deb6e8c9a4": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -139848,11 +139850,12 @@
       },
       "992b01b6-fa76-4785-84ee-045ff7ef6cc9": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-18",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "questioni-della-chiesa",
+        "alias": "lettere-preziose-dai-nostri-lettori-7",
+        "history": [
+          "/it/articles/precious-letters-from-our-readers-18/"
+        ],
+        "fallback": false
       },
       "99dcd51d-1634-41ee-bd63-02deb6e8c9a4": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -166678,11 +166681,12 @@
       },
       "8d329db2-4f64-4c9e-badb-7955e4c6f115": {
         "category_id": "94dddad2-cc75-5292-86c4-8f450af98ad4",
-        "category_slug": "articles",
-        "alias": "meditations-on-judging-and-doing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "oordeel",
+        "alias": "overdenkingen-over-oordelen-en-doen",
+        "history": [
+          "/nl/articles/meditations-on-judging-and-doing/"
+        ],
+        "fallback": false
       },
       "8d88b581-52ec-4ed7-97d9-400aee2348c8": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -219033,11 +219037,12 @@
       },
       "97efa86c-46a8-499e-850a-d626dce2fd7c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "when-all-thy-mercies-o-my-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "اے-میرے-خدا-جب-تیری-سب-رحمتیں",
+        "history": [
+          "/ur/articles/when-all-thy-mercies-o-my-god/"
+        ],
+        "fallback": false
       },
       "9839d90c-243d-4475-bda4-ef769be34134": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -223147,11 +223152,12 @@
       },
       "479fe3f1-65fb-437f-93b2-41f0794d47d2": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-church-and-the-world",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "کلیسیا-اور-دنیا",
+        "history": [
+          "/ur/articles/the-church-and-the-world/"
+        ],
+        "fallback": false
       },
       "494ad7cd-d4b9-41d4-b393-52c277f86298": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
