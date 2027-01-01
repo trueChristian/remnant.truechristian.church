@@ -15553,11 +15553,12 @@
       },
       "958da9ad-3de2-4e1f-a3dc-c777af6d11ab": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-is-the-gospel",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelike-lewe",
+        "alias": "wat-is-die-evangelie",
+        "history": [
+          "/af/articles/what-is-the-gospel/"
+        ],
+        "fallback": false
       },
       "95aac01a-bc7b-4c4b-a8c0-0c193488e249": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -17330,11 +17331,12 @@
       },
       "cee69319-ee10-424f-bdb3-b1fed948eee6": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "vaccinated-to-be-or-not-to-be",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelike-lewe",
+        "alias": "ingeënt-om-te-wees-of-nie-te-wees-nie",
+        "history": [
+          "/af/articles/vaccinated-to-be-or-not-to-be/"
+        ],
+        "fallback": false
       },
       "cf07f132-92d4-49ba-b318-52520f77ca67": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -22150,11 +22152,12 @@
       },
       "1b371612-06aa-4d84-8c43-2a2adcfd473a": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "i-will",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "المرأة",
+        "alias": "سأفعل",
+        "history": [
+          "/ar/articles/i-will/"
+        ],
+        "fallback": false
       },
       "1b59b086-09fb-46c6-98f1-e926f80f17ac": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -24224,11 +24227,12 @@
       },
       "5bf8da8e-cd24-40e9-97d0-319b00f6d0af": {
         "category_id": "64bf1f79-9265-5370-8de2-47084d62cece",
-        "category_slug": "articles",
-        "alias": "sober-minded",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الشخصية",
+        "alias": "رصين-الفكر",
+        "history": [
+          "/ar/articles/sober-minded/"
+        ],
+        "fallback": false
       },
       "5ceb9812-b69d-435f-8fad-34a0371ac0f3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -25414,11 +25418,12 @@
       },
       "8217b078-a164-411f-bcbd-056253d4bb3e": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
-        "category_slug": "articles",
-        "alias": "the-inconvenient-revival",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "النهضة-الروحية",
+        "alias": "النهضة-المزعجة",
+        "history": [
+          "/ar/articles/the-inconvenient-revival/"
+        ],
+        "fallback": false
       },
       "834dcbc2-39c5-4942-acc6-234ebca43d1c": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -27119,11 +27124,12 @@
       },
       "bab0c77b-3cb7-4792-9694-d823e3e93f0e": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-24",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الافتتاحية",
+        "alias": "من-المحرر-20",
+        "history": [
+          "/ar/articles/from-the-editor-24/"
+        ],
+        "fallback": false
       },
       "bac60748-ff7c-4801-8d67-4f5c2692bc16": {
         "category_id": "59e78031-c269-52d1-9b00-08dba0398cb4",
@@ -32788,11 +32794,12 @@
       },
       "21090339-b5d7-437e-9376-c299f8dbada9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "defcon-1",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "আধ্যাত্মিক-অনুশীলন",
+        "alias": "ডেফকন-১",
+        "history": [
+          "/bn/articles/defcon-1/"
+        ],
+        "fallback": false
       },
       "21180900-6bdd-4c06-a4ed-fd0f6b8a3571": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -38011,11 +38018,12 @@
       },
       "c8e8ffd0-a26f-45b5-b681-047c36258d73": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "give-me-thine-heart",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "তরুণসমাজ",
+        "alias": "আমাকে-তোমার-হৃদয়-দাও",
+        "history": [
+          "/bn/articles/give-me-thine-heart/"
+        ],
+        "fallback": false
       },
       "c93eb933-a776-4294-b21d-340cfbb192a8": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -38918,11 +38926,12 @@
       },
       "eab36978-f9e2-481d-a3cd-d6721f07a41e": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "christ-the-bread",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "খ্রিষ্ট-সেই-রুটি",
+        "history": [
+          "/bn/articles/christ-the-bread/"
+        ],
+        "fallback": false
       },
       "ead77cbc-fa20-4919-ad5d-a220d48d9f14": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -39510,11 +39519,12 @@
       },
       "fe1fac5f-5e0c-4074-a84f-c6afe94dc716": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-birth-life-and-death-of-the-bohemian-revival",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "গ্রন্থ-সমালোচনা",
+        "alias": "বোহেমীয়-পুনর্জাগরণের-জন্ম-জীবন-ও-মৃত্যু",
+        "history": [
+          "/bn/articles/the-birth-life-and-death-of-the-bohemian-revival/"
+        ],
+        "fallback": false
       },
       "fe244fd0-890a-4e96-a428-1e1aa1b2b53f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -45100,11 +45110,12 @@
       },
       "5ad40684-ea16-43ba-be8d-a8a1687a446c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-true-way-of-turning-to-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "der-wahre-weg-sich-gott-zuzuwenden",
+        "history": [
+          "/de/articles/the-true-way-of-turning-to-god/"
+        ],
+        "fallback": false
       },
       "5b9e0510-9f8d-4718-8531-8fcd60a4f1d3": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -49374,11 +49385,12 @@
       },
       "eab36978-f9e2-481d-a3cd-d6721f07a41e": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "christ-the-bread",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "christus-das-brot",
+        "history": [
+          "/de/articles/christ-the-bread/"
+        ],
+        "fallback": false
       },
       "ead77cbc-fa20-4919-ad5d-a220d48d9f14": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -60188,11 +60200,12 @@
       },
       "f7fad5cf-0f28-4c60-9a03-c352c34aa848": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "working-the-fields",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "γωνιά-ευλογιών",
+        "alias": "καλλιεργώντασ-τα-χωράφια",
+        "history": [
+          "/el/articles/working-the-fields/"
+        ],
+        "fallback": false
       },
       "f82c479a-345a-4ffa-98d9-f10ddef90777": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -110492,11 +110505,12 @@
       },
       "15543f73-d6cc-49f1-bd36-cf6693c2cfc2": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "our-readers-write",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "कलीसिया-के-विषय",
+        "alias": "हमारे-पाठक-लिखते-हैं",
+        "history": [
+          "/hi/articles/our-readers-write/"
+        ],
+        "fallback": false
       },
       "15567d7e-1146-48d9-9b34-a0f770ca06fc": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -121383,11 +121397,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kehidupan-kristen",
+        "alias": "dunia-kita-dan-kekayaan-kita",
+        "history": [
+          "/id/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -123390,11 +123405,12 @@
       },
       "6355a30b-fbbb-411c-8e9b-b4f2dc5f8b8d": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "in-the-secret-place",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "latihan-rohani",
+        "alias": "di-tempat-rahasia",
+        "history": [
+          "/id/articles/in-the-secret-place/"
+        ],
+        "fallback": false
       },
       "639a5712-42bb-4159-b0ce-723c9ee3b61b": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -133191,11 +133207,12 @@
       },
       "4c281a52-8d82-4455-9559-37d18c0a4a7b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "mennonite-nazis",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "non-resistenza",
+        "alias": "mennoniti-nazisti",
+        "history": [
+          "/it/articles/mennonite-nazis/"
+        ],
+        "fallback": false
       },
       "4c4494ea-2d0b-4c42-b501-f7b51385e712": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -143541,11 +143558,12 @@
       },
       "47fc224f-59d6-491f-83f9-bfd6a435bfe1": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "is-there-blood-on-the-doorpost",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "그리스도인의-삶",
+        "alias": "문설주에-피가-있습니까",
+        "history": [
+          "/ko/articles/is-there-blood-on-the-doorpost/"
+        ],
+        "fallback": false
       },
       "486eb0b4-74ad-40db-b53a-51a7b89036e2": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -143644,11 +143662,12 @@
       },
       "4c281a52-8d82-4455-9559-37d18c0a4a7b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "mennonite-nazis",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "비폭력",
+        "alias": "메노나이트-나치",
+        "history": [
+          "/ko/articles/mennonite-nazis/"
+        ],
+        "fallback": false
       },
       "4c4494ea-2d0b-4c42-b501-f7b51385e712": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -144136,11 +144155,12 @@
       },
       "5ad40684-ea16-43ba-be8d-a8a1687a446c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-true-way-of-turning-to-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "그리스도인의-삶",
+        "alias": "하나님께로-돌아가는-참된-길",
+        "history": [
+          "/ko/articles/the-true-way-of-turning-to-god/"
+        ],
+        "fallback": false
       },
       "5b9e0510-9f8d-4718-8531-8fcd60a4f1d3": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -144513,11 +144533,12 @@
       },
       "68ea86dd-7e55-416b-9bdc-07fce6e1aa44": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "tschoop",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "선교",
+        "alias": "추프",
+        "history": [
+          "/ko/articles/tschoop/"
+        ],
+        "fallback": false
       },
       "692419c1-b3f7-429e-ab4c-f87f23ef3cb4": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -144909,11 +144930,12 @@
       },
       "74eb7e32-78db-4e85-996a-4017e7df70d3": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "examining-reactive-attachment-disorder",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "자녀-양육",
+        "alias": "반응성-애착장애-살펴보기",
+        "history": [
+          "/ko/articles/examining-reactive-attachment-disorder/"
+        ],
+        "fallback": false
       },
       "74ee3fe8-f36a-40fc-8729-172a298c86a9": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -165707,11 +165729,12 @@
       },
       "6dc8b6bd-0d37-462e-9c0a-f8f735b56a0b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poëzie",
+        "alias": "het-oorspronkelijke-christendom-2",
+        "history": [
+          "/nl/articles/primitive-christianity/"
+        ],
+        "fallback": false
       },
       "6e5f1b2d-ac02-4271-bde1-5a8e375801a8": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -170049,11 +170072,12 @@
       },
       "fda998bc-fda9-4449-ac28-27e932f956ee": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "2006-charity-youth-bible-school-report",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "jeugd",
+        "alias": "verslag-van-de-charity-youth-bible-school-2006",
+        "history": [
+          "/nl/articles/2006-charity-youth-bible-school-report/"
+        ],
+        "fallback": false
       },
       "fdeac3b1-1f65-4a08-be46-c3bdca309210": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -176104,11 +176128,12 @@
       },
       "68ea86dd-7e55-416b-9bdc-07fce6e1aa44": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
+        "category_slug": "missões",
         "alias": "tschoop",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "history": [
+          "/pt/articles/tschoop/"
+        ],
+        "fallback": false
       },
       "692419c1-b3f7-429e-ab4c-f87f23ef3cb4": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -176208,11 +176233,12 @@
       },
       "6dc8b6bd-0d37-462e-9c0a-f8f735b56a0b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesia",
+        "alias": "cristianismo-primitivo-2",
+        "history": [
+          "/pt/articles/primitive-christianity/"
+        ],
+        "fallback": false
       },
       "6e5f1b2d-ac02-4271-bde1-5a8e375801a8": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -186148,11 +186174,12 @@
       },
       "5bf8da8e-cd24-40e9-97d0-319b00f6d0af": {
         "category_id": "64bf1f79-9265-5370-8de2-47084d62cece",
-        "category_slug": "articles",
-        "alias": "sober-minded",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "характер",
+        "alias": "трезвомыслие",
+        "history": [
+          "/ru/articles/sober-minded/"
+        ],
+        "fallback": false
       },
       "5ceb9812-b69d-435f-8fad-34a0371ac0f3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -194688,11 +194715,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristet-liv",
+        "alias": "vår-värld-och-våra-rikedomar",
+        "history": [
+          "/sv/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -204973,11 +205001,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "maisha-ya-kikristo",
+        "alias": "ulimwengu-wetu-na-utajiri-wetu",
+        "history": [
+          "/sw/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -205382,11 +205411,12 @@
       },
       "2e922d22-8801-4686-9c9f-2a123a258f7d": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "three-stories-of-grace",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ushuhuda",
+        "alias": "hadithi-tatu-za-neema",
+        "history": [
+          "/sw/articles/three-stories-of-grace/"
+        ],
+        "fallback": false
       },
       "2f529a90-827a-4d07-9c2d-1a4aa8fc0eb7": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -206276,11 +206306,12 @@
       },
       "4c281a52-8d82-4455-9559-37d18c0a4a7b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "mennonite-nazis",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kutolipiza-kisasi",
+        "alias": "wamennoniti-wanazi",
+        "history": [
+          "/sw/articles/mennonite-nazis/"
+        ],
+        "fallback": false
       },
       "4c4494ea-2d0b-4c42-b501-f7b51385e712": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -207980,11 +208011,12 @@
       },
       "8217b078-a164-411f-bcbd-056253d4bb3e": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
-        "category_slug": "articles",
-        "alias": "the-inconvenient-revival",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "uamsho",
+        "alias": "uamsho-unaosumbua",
+        "history": [
+          "/sw/articles/the-inconvenient-revival/"
+        ],
+        "fallback": false
       },
       "834dcbc2-39c5-4942-acc6-234ebca43d1c": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -211117,11 +211149,12 @@
       },
       "eccdcd73-d0b6-41d3-b1b9-846efb218233": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "offcasts-or-firstfruits",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "wanawake",
+        "alias": "waliotupwa-au-malimbuko",
+        "history": [
+          "/sw/articles/offcasts-or-firstfruits/"
+        ],
+        "fallback": false
       },
       "ece32d5b-520d-4cc9-a058-785f8d4a3fc0": {
         "category_id": "59e78031-c269-52d1-9b00-08dba0398cb4",
@@ -211425,11 +211458,12 @@
       },
       "f7fad5cf-0f28-4c60-9a03-c352c34aa848": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "working-the-fields",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kona-ya-baraka",
+        "alias": "kufanya-kazi-mashambani",
+        "history": [
+          "/sw/articles/working-the-fields/"
+        ],
+        "fallback": false
       },
       "f82c479a-345a-4ffa-98d9-f10ddef90777": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -211668,11 +211702,12 @@
       },
       "fe1fac5f-5e0c-4074-a84f-c6afe94dc716": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
-        "category_slug": "articles",
-        "alias": "the-birth-life-and-death-of-the-bohemian-revival",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "mapitio-ya-vitabu",
+        "alias": "kuzaliwa-maisha-na-kifo-cha-uamsho-wa-bohemia",
+        "history": [
+          "/sw/articles/the-birth-life-and-death-of-the-bohemian-revival/"
+        ],
+        "fallback": false
       },
       "fe244fd0-890a-4e96-a428-1e1aa1b2b53f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -221542,11 +221577,12 @@
       },
       "eccdcd73-d0b6-41d3-b1b9-846efb218233": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "offcasts-or-firstfruits",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "خواتین",
+        "alias": "دھتکارے-ہوئے-یا-پہلے-پھل",
+        "history": [
+          "/ur/articles/offcasts-or-firstfruits/"
+        ],
+        "fallback": false
       },
       "ece32d5b-520d-4cc9-a058-785f8d4a3fc0": {
         "category_id": "59e78031-c269-52d1-9b00-08dba0398cb4",
@@ -221754,11 +221790,12 @@
       },
       "f362a4bd-2f1c-496a-ac02-aa08c128d834": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "joyful-joyful-we-adore-thee",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "شادمانی-سے-شادمانی-سے-ہم-تیری-پرستش-کرتے-ہیں",
+        "history": [
+          "/ur/articles/joyful-joyful-we-adore-thee/"
+        ],
+        "fallback": false
       },
       "f3803ae2-ef28-4366-9d5b-37b3bf380de3": {
         "category_id": "94dddad2-cc75-5292-86c4-8f450af98ad4",
@@ -227545,11 +227582,12 @@
       },
       "5bf8da8e-cd24-40e9-97d0-319b00f6d0af": {
         "category_id": "64bf1f79-9265-5370-8de2-47084d62cece",
-        "category_slug": "articles",
-        "alias": "sober-minded",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "品格",
+        "alias": "清醒自守",
+        "history": [
+          "/zh-Hans/articles/sober-minded/"
+        ],
+        "fallback": false
       },
       "5ceb9812-b69d-435f-8fad-34a0371ac0f3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -231805,11 +231843,12 @@
       },
       "eab36978-f9e2-481d-a3cd-d6721f07a41e": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "christ-the-bread",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "基督徒生活",
+        "alias": "基督是粮",
+        "history": [
+          "/zh-Hans/articles/christ-the-bread/"
+        ],
+        "fallback": false
       },
       "ead77cbc-fa20-4919-ad5d-a220d48d9f14": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -232216,11 +232255,12 @@
       },
       "f957067f-a69c-4321-a3cd-b28fe861eb40": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "jesus-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "诗歌",
+        "alias": "耶稣",
+        "history": [
+          "/zh-Hans/articles/jesus-2/"
+        ],
+        "fallback": false
       },
       "f9795c71-c546-4d6e-8128-58312e400794": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
