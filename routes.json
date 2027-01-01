@@ -17131,11 +17131,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "artikels-oor-sedigheid",
+        "alias": "beskeidenheid-vir-mans",
+        "history": [
+          "/af/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -34415,11 +34416,12 @@
       },
       "545d5674-2e4f-4c25-9aa9-0cec6be58a2c": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "health-benefits-of-eating-whole-foods",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "চিকিৎসা",
+        "alias": "পূর্ণাঙ্গ-খাবার-খাওয়ার-স্বাস্থ্যগত-উপকারিতা",
+        "history": [
+          "/bn/articles/health-benefits-of-eating-whole-foods/"
+        ],
+        "fallback": false
       },
       "54a067b0-14dd-41ca-afb7-a109f69eb389": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
@@ -116899,11 +116901,12 @@
       },
       "eab36978-f9e2-481d-a3cd-d6721f07a41e": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "christ-the-bread",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "मसीही-जीवन",
+        "alias": "मसीह-रोटी",
+        "history": [
+          "/hi/articles/christ-the-bread/"
+        ],
+        "fallback": false
       },
       "ead77cbc-fa20-4919-ad5d-a220d48d9f14": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -159276,11 +159279,12 @@
       },
       "f7fad5cf-0f28-4c60-9a03-c352c34aa848": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "working-the-fields",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "velsignelseshjørnet",
+        "alias": "å-arbeide-på-markene",
+        "history": [
+          "/nb/articles/working-the-fields/"
+        ],
+        "fallback": false
       },
       "f82c479a-345a-4ffa-98d9-f10ddef90777": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -165198,11 +165202,12 @@
       },
       "5ad40684-ea16-43ba-be8d-a8a1687a446c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-true-way-of-turning-to-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelijk-leven",
+        "alias": "de-ware-weg-om-zich-tot-god-te-wenden",
+        "history": [
+          "/nl/articles/the-true-way-of-turning-to-god/"
+        ],
+        "fallback": false
       },
       "5b9e0510-9f8d-4718-8531-8fcd60a4f1d3": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -166959,11 +166964,12 @@
       },
       "958da9ad-3de2-4e1f-a3dc-c777af6d11ab": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-is-the-gospel",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelijk-leven",
+        "alias": "wat-is-het-evangelie",
+        "history": [
+          "/nl/articles/what-is-the-gospel/"
+        ],
+        "fallback": false
       },
       "95aac01a-bc7b-4c4b-a8c0-0c193488e249": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -173898,11 +173904,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristã",
+        "alias": "nosso-mundo-e-nossa-riqueza",
+        "history": [
+          "/pt/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -179032,11 +179039,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "artigos-sobre-o-recato",
+        "alias": "modéstia-para-os-homens",
+        "history": [
+          "/pt/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
