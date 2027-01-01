@@ -22804,11 +22804,12 @@
       },
       "2e922d22-8801-4686-9c9f-2a123a258f7d": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "three-stories-of-grace",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الشهادة",
+        "alias": "ثلاث-قصص-عن-النعمة",
+        "history": [
+          "/ar/articles/three-stories-of-grace/"
+        ],
+        "fallback": false
       },
       "2f529a90-827a-4d07-9c2d-1a4aa8fc0eb7": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -24206,11 +24207,12 @@
       },
       "5ad40684-ea16-43ba-be8d-a8a1687a446c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-true-way-of-turning-to-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الحياة-المسيحية",
+        "alias": "الطريق-الحق-إلى-الرجوع-إلى-الله",
+        "history": [
+          "/ar/articles/the-true-way-of-turning-to-god/"
+        ],
+        "fallback": false
       },
       "5b9e0510-9f8d-4718-8531-8fcd60a4f1d3": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -24985,11 +24987,12 @@
       },
       "74eb7e32-78db-4e85-996a-4017e7df70d3": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "examining-reactive-attachment-disorder",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "تربية-الأبناء",
+        "alias": "دراسة-اضطراب-التعلّق-التفاعلي",
+        "history": [
+          "/ar/articles/examining-reactive-attachment-disorder/"
+        ],
+        "fallback": false
       },
       "74ee3fe8-f36a-40fc-8729-172a298c86a9": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -28528,11 +28531,12 @@
       },
       "eccdcd73-d0b6-41d3-b1b9-846efb218233": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "offcasts-or-firstfruits",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "المرأة",
+        "alias": "منبوذات-أم-باكورة",
+        "history": [
+          "/ar/articles/offcasts-or-firstfruits/"
+        ],
+        "fallback": false
       },
       "ece32d5b-520d-4cc9-a058-785f8d4a3fc0": {
         "category_id": "59e78031-c269-52d1-9b00-08dba0398cb4",
@@ -35841,11 +35845,12 @@
       },
       "8217b078-a164-411f-bcbd-056253d4bb3e": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
-        "category_slug": "articles",
-        "alias": "the-inconvenient-revival",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "আধ্যাত্মিক-জাগরণ",
+        "alias": "অসুবিধাজনক-পুনর্জাগরণ",
+        "history": [
+          "/bn/articles/the-inconvenient-revival/"
+        ],
+        "fallback": false
       },
       "834dcbc2-39c5-4942-acc6-234ebca43d1c": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -38576,11 +38581,12 @@
       },
       "dda47f1b-68c2-491b-b85d-accf7a24f4db": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "letter-from-john-esh",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "সাক্ষ্য",
+        "alias": "জন-এশের-চিঠি",
+        "history": [
+          "/bn/articles/letter-from-john-esh/"
+        ],
+        "fallback": false
       },
       "ddbb14ba-ce9d-465c-b584-b8c824f7c522": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -43064,11 +43070,12 @@
       },
       "1b371612-06aa-4d84-8c43-2a2adcfd473a": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "i-will",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "frauen",
+        "alias": "ich-will",
+        "history": [
+          "/de/articles/i-will/"
+        ],
+        "fallback": false
       },
       "1b59b086-09fb-46c6-98f1-e926f80f17ac": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -43299,11 +43306,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "unsere-welt-und-unser-reichtum",
+        "history": [
+          "/de/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -45574,11 +45582,12 @@
       },
       "6dc8b6bd-0d37-462e-9c0a-f8f735b56a0b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gedichte",
+        "alias": "das-urchristentum-2",
+        "history": [
+          "/de/articles/primitive-christianity/"
+        ],
+        "fallback": false
       },
       "6e5f1b2d-ac02-4271-bde1-5a8e375801a8": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -53710,11 +53719,12 @@
       },
       "216f3f3f-af90-4920-88cb-5e950f320ecc": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "health-care",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ιατρικά-θέματα",
+        "alias": "φροντίδα-υγείασ",
+        "history": [
+          "/el/articles/health-care/"
+        ],
+        "fallback": false
       },
       "21853000-58b7-413f-b119-c9b1a6012369": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -60082,11 +60092,12 @@
       },
       "f362a4bd-2f1c-496a-ac02-aa08c128d834": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "joyful-joyful-we-adore-thee",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "χριστιανική-ζωή",
+        "alias": "με-χαρά-με-χαρά-σε-λατρεύουμε",
+        "history": [
+          "/el/articles/joyful-joyful-we-adore-thee/"
+        ],
+        "fallback": false
       },
       "f3803ae2-ef28-4366-9d5b-37b3bf380de3": {
         "category_id": "94dddad2-cc75-5292-86c4-8f450af98ad4",
@@ -81249,11 +81260,12 @@
       },
       "545d5674-2e4f-4c25-9aa9-0cec6be58a2c": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "health-benefits-of-eating-whole-foods",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "medicina",
+        "alias": "beneficios-para-la-salud-de-comer-alimentos-poco-procesados",
+        "history": [
+          "/es/articles/health-benefits-of-eating-whole-foods/"
+        ],
+        "fallback": false
       },
       "54a067b0-14dd-41ca-afb7-a109f69eb389": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
@@ -84802,11 +84814,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "artículos-sobre-el-recato",
+        "alias": "el-recato-en-los-hombres",
+        "history": [
+          "/es/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -90164,11 +90177,12 @@
       },
       "21090339-b5d7-437e-9376-c299f8dbada9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
+        "category_slug": "exercice-spirituel",
         "alias": "defcon-1",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "history": [
+          "/fr/articles/defcon-1/"
+        ],
+        "fallback": false
       },
       "21180900-6bdd-4c06-a4ed-fd0f6b8a3571": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -95362,11 +95376,12 @@
       },
       "c8e8ffd0-a26f-45b5-b681-047c36258d73": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "give-me-thine-heart",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "jeunesse",
+        "alias": "donne-moi-ton-cœur",
+        "history": [
+          "/fr/articles/give-me-thine-heart/"
+        ],
+        "fallback": false
       },
       "c93eb933-a776-4294-b21d-340cfbb192a8": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -106733,11 +106748,12 @@
       },
       "f362a4bd-2f1c-496a-ac02-aa08c128d834": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "joyful-joyful-we-adore-thee",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "חיים-נוצריים",
+        "alias": "שמחים-שמחים-אנו-מעריצים-אותך",
+        "history": [
+          "/he/articles/joyful-joyful-we-adore-thee/"
+        ],
+        "fallback": false
       },
       "f3803ae2-ef28-4366-9d5b-37b3bf380de3": {
         "category_id": "94dddad2-cc75-5292-86c4-8f450af98ad4",
@@ -112630,11 +112646,12 @@
       },
       "5ad40684-ea16-43ba-be8d-a8a1687a446c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-true-way-of-turning-to-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "मसीही-जीवन",
+        "alias": "परमेश्वर-की-ओर-लौटने-का-सच्चा-मार्ग",
+        "history": [
+          "/hi/articles/the-true-way-of-turning-to-god/"
+        ],
+        "fallback": false
       },
       "5b9e0510-9f8d-4718-8531-8fcd60a4f1d3": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -115953,11 +115970,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "शालीनता-पर-लेख",
+        "alias": "पुरुषों-के-लिए-शालीनता",
+        "history": [
+          "/hi/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -134144,11 +134162,12 @@
       },
       "6db27583-d595-4584-b197-549a13143c4b": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-12",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "editoriale",
+        "alias": "dalla-redazione-6",
+        "history": [
+          "/it/articles/from-the-editor-12/"
+        ],
+        "fallback": false
       },
       "6dc8b6bd-0d37-462e-9c0a-f8f735b56a0b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -152866,11 +152885,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristent-liv",
+        "alias": "vår-verden-og-vår-rikdom",
+        "history": [
+          "/nb/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -157976,11 +157996,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "sømmelighet",
+        "alias": "sømmelighet-for-menn",
+        "history": [
+          "/nb/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -163402,11 +163423,12 @@
       },
       "21e37c11-b16f-40bd-97a2-097867fa1ab3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "our-world-and-our-wealth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelijk-leven",
+        "alias": "onze-wereld-en-onze-rijkdom",
+        "history": [
+          "/nl/articles/our-world-and-our-wealth/"
+        ],
+        "fallback": false
       },
       "227e6467-8423-4bfd-a048-7b5be1151e79": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -166405,11 +166427,12 @@
       },
       "8217b078-a164-411f-bcbd-056253d4bb3e": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
-        "category_slug": "articles",
-        "alias": "the-inconvenient-revival",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "opwekking",
+        "alias": "opwekking-die-ongelegen-komt",
+        "history": [
+          "/nl/articles/the-inconvenient-revival/"
+        ],
+        "fallback": false
       },
       "834dcbc2-39c5-4942-acc6-234ebca43d1c": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -168521,11 +168544,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "artikelen-over-ingetogenheid",
+        "alias": "bescheidenheid-voor-mannen",
+        "history": [
+          "/nl/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -169827,11 +169851,12 @@
       },
       "f7fad5cf-0f28-4c60-9a03-c352c34aa848": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "working-the-fields",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "zegenhoekje",
+        "alias": "de-velden-bewerken",
+        "history": [
+          "/nl/articles/working-the-fields/"
+        ],
+        "fallback": false
       },
       "f82c479a-345a-4ffa-98d9-f10ddef90777": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
@@ -186106,11 +186131,12 @@
       },
       "5ad40684-ea16-43ba-be8d-a8a1687a446c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-true-way-of-turning-to-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "истинный-путь-обращения-к-богу",
+        "history": [
+          "/ru/articles/the-true-way-of-turning-to-god/"
+        ],
+        "fallback": false
       },
       "5b9e0510-9f8d-4718-8531-8fcd60a4f1d3": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -187045,11 +187071,12 @@
       },
       "79a88322-8779-4eee-bf0c-f230b07aeef5": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "in-the-image-of-christ",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "женщина",
+        "alias": "в-образе-христа",
+        "history": [
+          "/ru/articles/in-the-image-of-christ/"
+        ],
+        "fallback": false
       },
       "79ca2fbb-e8b9-49ad-a5b8-24a461cf1a8b": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -189467,11 +189494,12 @@
       },
       "c8e8ffd0-a26f-45b5-b681-047c36258d73": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "give-me-thine-heart",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "молодёжь",
+        "alias": "отдай-сердце-твое-мне",
+        "history": [
+          "/ru/articles/give-me-thine-heart/"
+        ],
+        "fallback": false
       },
       "c93eb933-a776-4294-b21d-340cfbb192a8": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -196931,11 +196959,12 @@
       },
       "6dc8b6bd-0d37-462e-9c0a-f8f735b56a0b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "primitive-christianity",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesi",
+        "alias": "ursprunglig-kristendom",
+        "history": [
+          "/sv/articles/primitive-christianity/"
+        ],
+        "fallback": false
       },
       "6e5f1b2d-ac02-4271-bde1-5a8e375801a8": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -211603,11 +211632,12 @@
       },
       "fda998bc-fda9-4449-ac28-27e932f956ee": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "2006-charity-youth-bible-school-report",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vijana",
+        "alias": "taarifa-ya-shule-ya-biblia-ya-vijana-ya-charity-ya-2006",
+        "history": [
+          "/sw/articles/2006-charity-youth-bible-school-report/"
+        ],
+        "fallback": false
       },
       "fdeac3b1-1f65-4a08-be46-c3bdca309210": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -215338,11 +215368,12 @@
       },
       "21090339-b5d7-437e-9376-c299f8dbada9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
+        "category_slug": "روحانی-مشق",
         "alias": "defcon-1",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "history": [
+          "/ur/articles/defcon-1/"
+        ],
+        "fallback": false
       },
       "21180900-6bdd-4c06-a4ed-fd0f6b8a3571": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -225657,11 +225688,12 @@
       },
       "216f3f3f-af90-4920-88cb-5e950f320ecc": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
-        "category_slug": "articles",
-        "alias": "health-care",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "医疗",
+        "alias": "医疗保健",
+        "history": [
+          "/zh-Hans/articles/health-care/"
+        ],
+        "fallback": false
       },
       "21853000-58b7-413f-b119-c9b1a6012369": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -230834,11 +230866,12 @@
       },
       "c830db53-56e5-4b70-8021-8471740a3aa3": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
-        "category_slug": "articles",
-        "alias": "modesty-for-men",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "端庄之道",
+        "alias": "男人的端庄穿着",
+        "history": [
+          "/zh-Hans/articles/modesty-for-men/"
+        ],
+        "fallback": false
       },
       "c865ee9b-c60f-4a93-915e-091fc7d6eae0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -232037,11 +232070,12 @@
       },
       "f362a4bd-2f1c-496a-ac02-aa08c128d834": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "joyful-joyful-we-adore-thee",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "基督徒生活",
+        "alias": "喜乐-喜乐-我们敬拜你",
+        "history": [
+          "/zh-Hans/articles/joyful-joyful-we-adore-thee/"
+        ],
+        "fallback": false
       },
       "f3803ae2-ef28-4366-9d5b-37b3bf380de3": {
         "category_id": "94dddad2-cc75-5292-86c4-8f450af98ad4",
@@ -232130,11 +232164,12 @@
       },
       "f7fad5cf-0f28-4c60-9a03-c352c34aa848": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "working-the-fields",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "蒙福园地",
+        "alias": "在田间作工",
+        "history": [
+          "/zh-Hans/articles/working-the-fields/"
+        ],
+        "fallback": false
       },
       "f82c479a-345a-4ffa-98d9-f10ddef90777": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
