@@ -15135,11 +15135,12 @@
       },
       "894895bc-1b0b-4f33-a9b9-b7242c114387": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "guilty",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poësie",
+        "alias": "skuldig",
+        "history": [
+          "/af/articles/guilty/"
+        ],
+        "fallback": false
       },
       "89ef3498-640e-4f99-b08c-08d08c62c3e8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -16827,11 +16828,12 @@
       },
       "bf2c6f52-5ca0-4cf1-b939-427d14230922": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-romans-road-without-detours-bypasses-and-dead-end-streets",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "onderskeidingsvermoë",
+        "alias": "die-romeinepad-sonder-ompaaie-verbypadroetes-en-doodloopstrate",
+        "history": [
+          "/af/articles/the-romans-road-without-detours-bypasses-and-dead-end-streets/"
+        ],
+        "fallback": false
       },
       "bf3fe140-80b2-4120-841d-f5e87a2f4a04": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -17767,11 +17769,12 @@
       },
       "de1ad3c0-8efc-4a93-a965-a92172801455": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-s-wrong-with-this-picture",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelike-lewe",
+        "alias": "wat-is-fout-met-hierdie-prent",
+        "history": [
+          "/af/articles/what-s-wrong-with-this-picture/"
+        ],
+        "fallback": false
       },
       "deabdd90-c842-4ed6-ad15-c2fa9870b099": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -19436,11 +19439,12 @@
       },
       "56d0d022-65e9-40de-b478-d7d701c03661": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-dangers-of-drama",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kerksake",
+        "alias": "die-gevare-van-drama",
+        "history": [
+          "/af/articles/the-dangers-of-drama/"
+        ],
+        "fallback": false
       },
       "56f87e8c-a689-40cd-95b1-57f12dac367a": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -19630,11 +19634,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "geestelike-oefening",
+        "alias": "groei-in-dankbaarheid",
+        "history": [
+          "/af/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -19654,11 +19659,12 @@
       },
       "fde2ec1d-a132-446d-a20b-c6cb645f3994": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-different-kind-of-war-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelike-lewe",
+        "alias": "n-ander-soort-oorlog-2",
+        "history": [
+          "/af/articles/a-different-kind-of-war-2/"
+        ],
+        "fallback": false
       },
       "012aa548-e949-4010-aa9f-12c3456afa62": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -22139,11 +22145,12 @@
       },
       "1944e033-c8f0-4f00-beda-b42bfc3e8bd5": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "the-potion-in-the-bottle",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "التدريب-الروحي",
+        "alias": "الشراب-في-الزجاجة",
+        "history": [
+          "/ar/articles/the-potion-in-the-bottle/"
+        ],
+        "fallback": false
       },
       "1a7d847f-2d8f-4b0e-be52-1d9eca925865": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -22981,11 +22988,12 @@
       },
       "33ae5d29-695e-4abe-91d0-fcc2722697c5": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "sober-mindedness-pressed-upon-youth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الشباب",
+        "alias": "الحث-على-التعقّل-لدى-الشباب",
+        "history": [
+          "/ar/articles/sober-mindedness-pressed-upon-youth/"
+        ],
+        "fallback": false
       },
       "33bbaaa4-dcf7-4f93-83a8-12baf57017d5": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -25199,11 +25207,12 @@
       },
       "7af6dfb2-a389-40eb-807b-682e81454dff": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الافتتاحية",
+        "alias": "من-المحرر-21",
+        "history": [
+          "/ar/articles/from-the-editor-14/"
+        ],
+        "fallback": false
       },
       "7b1e1ad6-5386-4f66-8a96-15b63dc633f7": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -27885,11 +27894,12 @@
       },
       "d2fe8c27-2ac0-493d-9f5c-5b295970c748": {
         "category_id": "729ef2d2-cb45-545b-b9a8-555cc7a423df",
-        "category_slug": "articles",
-        "alias": "the-matthew-road-to-the-kingdom-of-heaven",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الخداع",
+        "alias": "طريق-متى-إلى-ملكوت-السماوات",
+        "history": [
+          "/ar/articles/the-matthew-road-to-the-kingdom-of-heaven/"
+        ],
+        "fallback": false
       },
       "d32c37bf-1c0d-4643-8377-dddd2a7a0820": {
         "category_id": "2929e2be-19ce-58e2-97aa-0ab40108e60a",
@@ -29755,11 +29765,12 @@
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "caught-by-the-word",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "الشهادة",
+        "alias": "أسرتني-الكلمة",
+        "history": [
+          "/ar/articles/caught-by-the-word/"
+        ],
+        "fallback": false
       },
       "0ca003ef-8e17-446c-b2d2-c960a97258d2": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -30030,11 +30041,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "التدريب-الروحي",
+        "alias": "النمو-في-الامتنان",
+        "history": [
+          "/ar/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -33149,11 +33161,12 @@
       },
       "2bfd1dd0-1380-4ff7-a36e-5e6fed7df29a": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-cranky-self",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "কবিতা",
+        "alias": "আমার-খিটখিটে-স্বভাব",
+        "history": [
+          "/bn/articles/my-cranky-self/"
+        ],
+        "fallback": false
       },
       "2c1b0b8f-a276-4b44-b84d-53c0641fc121": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
@@ -34124,11 +34137,12 @@
       },
       "4ac0b49f-ab0e-4c97-a96c-a9a7765ad7d4": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-ordination-of-women-and-integrity-with-history",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "মণ্ডলীর-বিষয়",
+        "alias": "নারীদের-অভিষেক-ও-ইতিহাসের-প্রতি-সততা",
+        "history": [
+          "/bn/articles/the-ordination-of-women-and-integrity-with-history/"
+        ],
+        "fallback": false
       },
       "4bc19d23-f52d-49ce-83ae-225a547dc0b5": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -34624,11 +34638,12 @@
       },
       "5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "coca-cola-and-the-king",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "সুসমাচার-প্রচার",
+        "alias": "কোকা-কোলা-ও-রাজা",
+        "history": [
+          "/bn/articles/coca-cola-and-the-king/"
+        ],
+        "fallback": false
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -36210,11 +36225,12 @@
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "bondage-in-freedom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "স্বাধীনতার-বন্ধন",
+        "history": [
+          "/bn/articles/bondage-in-freedom/"
+        ],
+        "fallback": false
       },
       "90180fb7-c941-483c-a4e1-8d45335b1131": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -37266,11 +37282,12 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "খ্রিস্টানদের-অধিকার-সনদ",
+        "history": [
+          "/bn/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -37760,11 +37777,12 @@
       },
       "c0b4ca5f-79e2-4dd2-9528-437467095383": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-blessing-or-a-curse",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "আশীর্বাদ-নাকি-অভিশাপ",
+        "history": [
+          "/bn/articles/a-blessing-or-a-curse/"
+        ],
+        "fallback": false
       },
       "c16663c4-9436-466b-bffd-dd954a5f3442": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -37890,11 +37908,12 @@
       },
       "c5e1985d-acff-47f5-b58e-1af70746427c": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "god-is-so-faithful",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "আশীর্বাদের-কোণ",
+        "alias": "ঈশ্বর-কতই-না-বিশ্বস্ত",
+        "history": [
+          "/bn/articles/god-is-so-faithful/"
+        ],
+        "fallback": false
       },
       "c5edcd10-9eaa-473d-9a0d-45f0dce68aa2": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -38623,11 +38642,12 @@
       },
       "de1ad3c0-8efc-4a93-a965-a92172801455": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-s-wrong-with-this-picture",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "খ্রিষ্টীয়-জীবনযাপন",
+        "alias": "এই-ছবিতে-ভুলটা-কী",
+        "history": [
+          "/bn/articles/what-s-wrong-with-this-picture/"
+        ],
+        "fallback": false
       },
       "deabdd90-c842-4ed6-ad15-c2fa9870b099": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -38640,11 +38660,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "সম্পাদকীয়",
+        "alias": "সম্পাদকের-কাছ-থেকে-9",
+        "history": [
+          "/bn/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -40269,11 +40290,12 @@
       },
       "56d0d022-65e9-40de-b478-d7d701c03661": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-dangers-of-drama",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "মণ্ডলীর-বিষয়",
+        "alias": "নাটকের-বিপদ",
+        "history": [
+          "/bn/articles/the-dangers-of-drama/"
+        ],
+        "fallback": false
       },
       "56f87e8c-a689-40cd-95b1-57f12dac367a": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -43178,11 +43200,12 @@
       },
       "1cfeb61b-6e76-4758-b426-eb273653e70f": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "choices",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gedichte",
+        "alias": "entscheidungen",
+        "history": [
+          "/de/articles/choices/"
+        ],
+        "fallback": false
       },
       "1d58d8bb-729e-4936-a3b4-653b3bb89012": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -43467,11 +43490,12 @@
       },
       "2678f630-bcec-45a4-9588-0cc69f70de4e": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "in-pursuit-of-virtue",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gedichte",
+        "alias": "auf-der-suche-nach-tugend",
+        "history": [
+          "/de/articles/in-pursuit-of-virtue/"
+        ],
+        "fallback": false
       },
       "269bd2b1-418e-4d93-bd15-e7937c1adb85": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -43632,11 +43656,12 @@
       },
       "2bfd1dd0-1380-4ff7-a36e-5e6fed7df29a": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-cranky-self",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gedichte",
+        "alias": "mein-mürrisches-ich",
+        "history": [
+          "/de/articles/my-cranky-self/"
+        ],
+        "fallback": false
       },
       "2c1b0b8f-a276-4b44-b84d-53c0641fc121": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
@@ -44227,11 +44252,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "gottgefällige-entscheidungen-treffen",
+        "history": [
+          "/de/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -46100,11 +46126,12 @@
       },
       "7af6dfb2-a389-40eb-807b-682e81454dff": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "leitartikel",
+        "alias": "vom-herausgeber-14",
+        "history": [
+          "/de/articles/from-the-editor-14/"
+        ],
+        "fallback": false
       },
       "7b1e1ad6-5386-4f66-8a96-15b63dc633f7": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -47569,11 +47596,12 @@
       },
       "ae9c006d-0577-4fc9-acfa-868a4a7960f2": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "made-alive-by-the-blood",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "durch-das-blut-lebendig-gemacht",
+        "history": [
+          "/de/articles/made-alive-by-the-blood/"
+        ],
+        "fallback": false
       },
       "aec53018-3515-40c2-9347-8276571177cf": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -48992,11 +49020,12 @@
       },
       "d99bad0b-419b-4758-974f-3dfd642a1e2f": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "face-the-battle-singing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "geistliche-übung",
+        "alias": "stell-dich-dem-kampf-singend",
+        "history": [
+          "/de/articles/face-the-battle-singing/"
+        ],
+        "fallback": false
       },
       "d9e8d6f2-78d6-4225-928b-48cd3b6074fd": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
@@ -49103,11 +49132,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "leitartikel",
+        "alias": "vom-herausgeber-15",
+        "history": [
+          "/de/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -50757,11 +50787,12 @@
       },
       "5d827809-6784-42c9-9745-03944a506b5c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "if-you-faced-death-right-now",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christliches-leben",
+        "alias": "wenn-du-jetzt-dem-tod-begegnen-müsstest",
+        "history": [
+          "/de/articles/if-you-faced-death-right-now/"
+        ],
+        "fallback": false
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -54873,11 +54904,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ποίηση",
+        "alias": "μια-φορά-κι-έναν-καιρό-ήταν-ένα-στρείδι",
+        "history": [
+          "/el/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -55045,11 +55077,12 @@
       },
       "4ac0b49f-ab0e-4c97-a96c-a9a7765ad7d4": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-ordination-of-women-and-integrity-with-history",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "εκκλησιαστικά-ζητήματα",
+        "alias": "η-χειροτονία-των-γυναικών-και-η-ακεραιότητα-απέναντι-στην-ιστορία",
+        "history": [
+          "/el/articles/the-ordination-of-women-and-integrity-with-history/"
+        ],
+        "fallback": false
       },
       "4bc19d23-f52d-49ce-83ae-225a547dc0b5": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -56548,11 +56581,12 @@
       },
       "7af6dfb2-a389-40eb-807b-682e81454dff": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "από-τη-σύνταξη",
+        "alias": "από-τον-εκδότη-11",
+        "history": [
+          "/el/articles/from-the-editor-14/"
+        ],
+        "fallback": false
       },
       "7b1e1ad6-5386-4f66-8a96-15b63dc633f7": {
         "category_id": "400977eb-3421-51cc-992f-b947d2cda0f4",
@@ -58555,11 +58589,12 @@
       },
       "be0fa2a0-cbfc-4cf8-9c12-1f06e3f75e04": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-servant-s-role",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "γυναίκα",
+        "alias": "ο-ρόλοσ-τησ-υπηρέτριασ",
+        "history": [
+          "/el/articles/a-servant-s-role/"
+        ],
+        "fallback": false
       },
       "bece3e18-bd02-4763-ac9d-80aecaacc3c9": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -59546,11 +59581,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "από-τη-σύνταξη",
+        "alias": "από-τον-εκδότη-12",
+        "history": [
+          "/el/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -59795,11 +59831,12 @@
       },
       "e9f126ba-9346-4443-b985-c4042ccd5b95": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-5-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "μαρτυρίεσ",
+        "alias": "πολύτιμεσ-επιστολέσ-από-τουσ-αναγνώστεσ-μασ",
+        "history": [
+          "/el/articles/precious-letters-from-our-readers-5-2/"
+        ],
+        "fallback": false
       },
       "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -61104,11 +61141,12 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "οικογενειακέσ-ιστορίεσ",
+        "alias": "ιστορίεσ-σπιτιών",
+        "history": [
+          "/el/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
@@ -61227,11 +61265,12 @@
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "tape-ministry-road-team",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "από-τη-σύνταξη",
+        "alias": "ομαδα-περιοδειασ-τησ-διακονιασ-κασετασ",
+        "history": [
+          "/el/articles/tape-ministry-road-team/"
+        ],
+        "fallback": false
       },
       "6c54330e-c4e3-4ce1-a4ad-e1a016caa68b": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -61268,11 +61307,12 @@
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "εκκλησιαστικά-ζητήματα",
+        "alias": "πολύτιμεσ-επιστολέσ-από-τουσ-αναγνώστεσ-μασ-9",
+        "history": [
+          "/el/articles/precious-letters-from-our-readers-14/"
+        ],
+        "fallback": false
       },
       "8907c8c7-6949-4b6e-b023-3eb7fbd78b0d": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -61347,11 +61387,12 @@
       },
       "d53ed5d5-4e01-429e-b1a1-966f7137f2c4": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "hopes-and-dreams-under-his-wings",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ιεραποστολή",
+        "alias": "ελπίδεσ-και-όνειρα-κάτω-από-τα-φτερά-του",
+        "history": [
+          "/el/articles/hopes-and-dreams-under-his-wings/"
+        ],
+        "fallback": false
       },
       "d5e65bbb-a0fd-4996-894a-dc47d8af844b": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -79851,11 +79892,12 @@
       },
       "2678f630-bcec-45a4-9588-0cc69f70de4e": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "in-pursuit-of-virtue",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesía",
+        "alias": "en-busca-de-la-virtud",
+        "history": [
+          "/es/articles/in-pursuit-of-virtue/"
+        ],
+        "fallback": false
       },
       "269bd2b1-418e-4d93-bd15-e7937c1adb85": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -80280,19 +80322,21 @@
       },
       "33ae5d29-695e-4abe-91d0-fcc2722697c5": {
         "category_id": "85b345ae-ce23-56a2-9249-2cfa79293657",
-        "category_slug": "articles",
-        "alias": "sober-mindedness-pressed-upon-youth",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "jóvenes",
+        "alias": "la-sobriedad-de-mente-exhortación-a-los-jóvenes",
+        "history": [
+          "/es/articles/sober-mindedness-pressed-upon-youth/"
+        ],
+        "fallback": false
       },
       "33bbaaa4-dcf7-4f93-83a8-12baf57017d5": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "tool-or-toy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "crianza-de-los-hijos",
+        "alias": "herramienta-o-juguete",
+        "history": [
+          "/es/articles/tool-or-toy/"
+        ],
+        "fallback": false
       },
       "33c775e0-8571-46c9-8899-61716137ed49": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -80810,11 +80854,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesía",
+        "alias": "había-una-vez-una-ostra",
+        "history": [
+          "/es/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -81445,11 +81490,12 @@
       },
       "594e6de0-71ae-4367-8d81-2ae37c93b98b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "as-jesus-loved",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesía",
+        "alias": "como-jesús-amó",
+        "history": [
+          "/es/articles/as-jesus-loved/"
+        ],
+        "fallback": false
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -82848,11 +82894,12 @@
       },
       "894895bc-1b0b-4f33-a9b9-b7242c114387": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "guilty",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesía",
+        "alias": "culpable",
+        "history": [
+          "/es/articles/guilty/"
+        ],
+        "fallback": false
       },
       "89ef3498-640e-4f99-b08c-08d08c62c3e8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -83064,11 +83111,12 @@
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "bondage-in-freedom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "esclavitud-en-la-libertad",
+        "history": [
+          "/es/articles/bondage-in-freedom/"
+        ],
+        "fallback": false
       },
       "90180fb7-c941-483c-a4e1-8d45335b1131": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -84115,19 +84163,21 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "la-declaración-de-derechos-de-los-cristianos",
+        "history": [
+          "/es/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "did-jesus-do-it-all-on-the-cross",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "lo-hizo-todo-jesús-en-la-cruz",
+        "history": [
+          "/es/articles/did-jesus-do-it-all-on-the-cross/"
+        ],
+        "fallback": false
       },
       "b37f8111-4563-4b5b-ab9f-1f87bcd2b46a": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -84535,11 +84585,12 @@
       },
       "bf2c6f52-5ca0-4cf1-b939-427d14230922": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-romans-road-without-detours-bypasses-and-dead-end-streets",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "discernimiento",
+        "alias": "el-camino-romano-sin-desvíos-rutas-de-circunvalación-ni-calles-sin-salida",
+        "history": [
+          "/es/articles/the-romans-road-without-detours-bypasses-and-dead-end-streets/"
+        ],
+        "fallback": false
       },
       "bf3fe140-80b2-4120-841d-f5e87a2f4a04": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -85274,11 +85325,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "editorial",
+        "alias": "la-colonia-en-marte-o-el-reino-de-dios",
+        "history": [
+          "/es/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -85492,11 +85544,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "editorial",
+        "alias": "del-editor-19",
+        "history": [
+          "/es/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -85738,11 +85791,12 @@
       },
       "e9f126ba-9346-4443-b985-c4042ccd5b95": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-5-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "testimonio",
+        "alias": "preciosas-cartas-de-nuestros-lectores-3",
+        "history": [
+          "/es/articles/precious-letters-from-our-readers-5-2/"
+        ],
+        "fallback": false
       },
       "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -87046,11 +87100,12 @@
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "caught-by-the-word",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "testimonio",
+        "alias": "atrapada-por-la-palabra",
+        "history": [
+          "/es/articles/caught-by-the-word/"
+        ],
+        "fallback": false
       },
       "0ca003ef-8e17-446c-b2d2-c960a97258d2": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -87144,11 +87199,12 @@
       },
       "5d827809-6784-42c9-9745-03944a506b5c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "if-you-faced-death-right-now",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "si-te-enfrentaras-a-la-muerte-ahora-mismo",
+        "history": [
+          "/es/articles/if-you-faced-death-right-now/"
+        ],
+        "fallback": false
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -87322,11 +87378,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ejercicio-espiritual",
+        "alias": "crecer-en-gratitud",
+        "history": [
+          "/es/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -87346,11 +87403,12 @@
       },
       "fde2ec1d-a132-446d-a20b-c6cb645f3994": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-different-kind-of-war-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristiana",
+        "alias": "una-clase-diferente-de-guerra",
+        "history": [
+          "/es/articles/a-different-kind-of-war-2/"
+        ],
+        "fallback": false
       },
       "012aa548-e949-4010-aa9f-12c3456afa62": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -90398,11 +90456,12 @@
       },
       "2678f630-bcec-45a4-9588-0cc69f70de4e": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "in-pursuit-of-virtue",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poésie",
+        "alias": "à-la-recherche-de-la-vertu",
+        "history": [
+          "/fr/articles/in-pursuit-of-virtue/"
+        ],
+        "fallback": false
       },
       "269bd2b1-418e-4d93-bd15-e7937c1adb85": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -93594,11 +93653,12 @@
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "bondage-in-freedom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vie-chrétienne",
+        "alias": "l-asservissement-dans-la-liberté",
+        "history": [
+          "/fr/articles/bondage-in-freedom/"
+        ],
+        "fallback": false
       },
       "90180fb7-c941-483c-a4e1-8d45335b1131": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -94059,11 +94119,12 @@
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "you-won-t-find-those-here",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "non-résistance",
+        "alias": "vous-ne-trouverez-pas-ça-ici",
+        "history": [
+          "/fr/articles/you-won-t-find-those-here/"
+        ],
+        "fallback": false
       },
       "a028f656-cd41-4330-9633-2a4b4ce028e3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -94644,11 +94705,12 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vie-chrétienne",
+        "alias": "la-déclaration-des-droits-du-chrétien",
+        "history": [
+          "/fr/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -95910,11 +95972,12 @@
       },
       "d99bad0b-419b-4758-974f-3dfd642a1e2f": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "face-the-battle-singing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "exercice-spirituel",
+        "alias": "affronter-le-combat-en-chantant",
+        "history": [
+          "/fr/articles/face-the-battle-singing/"
+        ],
+        "fallback": false
       },
       "d9e8d6f2-78d6-4225-928b-48cd3b6074fd": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
@@ -96022,11 +96085,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "éditorial",
+        "alias": "de-la-part-du-rédacteur-en-chef",
+        "history": [
+          "/fr/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -97579,11 +97643,12 @@
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "caught-by-the-word",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "témoignage",
+        "alias": "saisi-par-la-parole",
+        "history": [
+          "/fr/articles/caught-by-the-word/"
+        ],
+        "fallback": false
       },
       "0ca003ef-8e17-446c-b2d2-c960a97258d2": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -97676,11 +97741,12 @@
       },
       "5d827809-6784-42c9-9745-03944a506b5c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "if-you-faced-death-right-now",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vie-chrétienne",
+        "alias": "si-vous-étiez-confronté-à-la-mort-à-l-instant-même",
+        "history": [
+          "/fr/articles/if-you-faced-death-right-now/"
+        ],
+        "fallback": false
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -97725,11 +97791,12 @@
       },
       "7598a2fc-0558-40c6-a62a-1d0395ac542f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-a-soldier",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vie-chrétienne",
+        "alias": "je-suis-un-soldat",
+        "history": [
+          "/fr/articles/i-am-a-soldier/"
+        ],
+        "fallback": false
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -97812,11 +97879,12 @@
       },
       "d53ed5d5-4e01-429e-b1a1-966f7137f2c4": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "hopes-and-dreams-under-his-wings",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "missions",
+        "alias": "espoirs-et-rêves-à-l-ombre-de-ses-ailes",
+        "history": [
+          "/fr/articles/hopes-and-dreams-under-his-wings/"
+        ],
+        "fallback": false
       },
       "d5e65bbb-a0fd-4996-894a-dc47d8af844b": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -97838,11 +97906,12 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "femmes",
+        "alias": "les-prières-ardentes-d-une-sœur",
+        "history": [
+          "/fr/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
@@ -97854,11 +97923,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "exercice-spirituel",
+        "alias": "grandir-dans-la-reconnaissance",
+        "history": [
+          "/fr/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -101294,11 +101364,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "חיים-נוצריים",
+        "alias": "קבלת-החלטות-על-פי-רצון-אלוהים",
+        "history": [
+          "/he/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -101506,11 +101577,12 @@
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "god-and-the-swearing-of-oaths",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "אי-התנגדות-באלימות",
+        "alias": "אלוהים-והשבועות",
+        "history": [
+          "/he/articles/god-and-the-swearing-of-oaths/"
+        ],
+        "fallback": false
       },
       "44a8fdc0-8f22-43d0-b406-fb9b47df1dc6": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -102146,11 +102218,12 @@
       },
       "594e6de0-71ae-4367-8d81-2ae37c93b98b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "as-jesus-loved",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "שירה",
+        "alias": "כפי-שישוע-אהב",
+        "history": [
+          "/he/articles/as-jesus-loved/"
+        ],
+        "fallback": false
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -103767,11 +103840,12 @@
       },
       "8feac87e-6a14-42da-adcd-19c74c2a89b6": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-law-of-kindness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "נשים",
+        "alias": "תורת-החסד",
+        "history": [
+          "/he/articles/the-law-of-kindness/"
+        ],
+        "fallback": false
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -104687,11 +104761,12 @@
       },
       "ae9c006d-0577-4fc9-acfa-868a4a7960f2": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "made-alive-by-the-blood",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "חיים-נוצריים",
+        "alias": "הוחיו-בדם",
+        "history": [
+          "/he/articles/made-alive-by-the-blood/"
+        ],
+        "fallback": false
       },
       "aec53018-3515-40c2-9347-8276571177cf": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -105228,11 +105303,12 @@
       },
       "be0fa2a0-cbfc-4cf8-9c12-1f06e3f75e04": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-servant-s-role",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "נשים",
+        "alias": "תפקידה-של-משרתת",
+        "history": [
+          "/he/articles/a-servant-s-role/"
+        ],
+        "fallback": false
       },
       "bece3e18-bd02-4763-ac9d-80aecaacc3c9": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -105903,11 +105979,12 @@
       },
       "d2fe8c27-2ac0-493d-9f5c-5b295970c748": {
         "category_id": "729ef2d2-cb45-545b-b9a8-555cc7a423df",
-        "category_slug": "articles",
-        "alias": "the-matthew-road-to-the-kingdom-of-heaven",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "הטעיה",
+        "alias": "דרך-מתי-אל-מלכות-השמים",
+        "history": [
+          "/he/articles/the-matthew-road-to-the-kingdom-of-heaven/"
+        ],
+        "fallback": false
       },
       "d32c37bf-1c0d-4643-8377-dddd2a7a0820": {
         "category_id": "2929e2be-19ce-58e2-97aa-0ab40108e60a",
@@ -106112,11 +106189,12 @@
       },
       "d99bad0b-419b-4758-974f-3dfd642a1e2f": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "face-the-battle-singing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "תרגול-רוחני",
+        "alias": "לצאת-לקרב-בשירה",
+        "history": [
+          "/he/articles/face-the-battle-singing/"
+        ],
+        "fallback": false
       },
       "d9e8d6f2-78d6-4225-928b-48cd3b6074fd": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
@@ -106469,11 +106547,12 @@
       },
       "e9f126ba-9346-4443-b985-c4042ccd5b95": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-5-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "עדות",
+        "alias": "מכתבים-יקרים-מקוראינו-2",
+        "history": [
+          "/he/articles/precious-letters-from-our-readers-5-2/"
+        ],
+        "fallback": false
       },
       "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -107809,11 +107888,12 @@
       },
       "307ef532-c67e-4056-9de6-770f1415b1cb": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-living-under-the-law",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "חיים-נוצריים",
+        "alias": "אני-חי-תחת-החוק",
+        "history": [
+          "/he/articles/i-am-living-under-the-law/"
+        ],
+        "fallback": false
       },
       "368fd086-cbcd-49d1-b50a-aa9c087e7f75": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -107931,11 +108011,12 @@
       },
       "7598a2fc-0558-40c6-a62a-1d0395ac542f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-a-soldier",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "חיים-נוצריים",
+        "alias": "אני-חייל",
+        "history": [
+          "/he/articles/i-am-a-soldier/"
+        ],
+        "fallback": false
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -108018,11 +108099,12 @@
       },
       "d53ed5d5-4e01-429e-b1a1-966f7137f2c4": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "hopes-and-dreams-under-his-wings",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "שליחות",
+        "alias": "תקוות-וחלומות-תחת-כנפיו",
+        "history": [
+          "/he/articles/hopes-and-dreams-under-his-wings/"
+        ],
+        "fallback": false
       },
       "d5e65bbb-a0fd-4996-894a-dc47d8af844b": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -108044,11 +108126,12 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "נשים",
+        "alias": "תפילות-הכמיהה-של-אחות",
+        "history": [
+          "/he/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
@@ -108060,11 +108143,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "תרגול-רוחני",
+        "alias": "צומחים-בהכרת-תודה",
+        "history": [
+          "/he/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -111459,11 +111543,12 @@
       },
       "33bbaaa4-dcf7-4f93-83a8-12baf57017d5": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "tool-or-toy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "बच्चों-का-पालन-पोषण",
+        "alias": "औज़ार-या-खिलौना",
+        "history": [
+          "/hi/articles/tool-or-toy/"
+        ],
+        "fallback": false
       },
       "33c775e0-8571-46c9-8899-61716137ed49": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -111978,11 +112063,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "कविता",
+        "alias": "एक-सीप-हुआ-करता-था",
+        "history": [
+          "/hi/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -114225,11 +114311,12 @@
       },
       "8feac87e-6a14-42da-adcd-19c74c2a89b6": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-law-of-kindness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "महिलाएँ",
+        "alias": "करुणा-का-नियम",
+        "history": [
+          "/hi/articles/the-law-of-kindness/"
+        ],
+        "fallback": false
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -114695,11 +114782,12 @@
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "you-won-t-find-those-here",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "अहिंसक-आचरण",
+        "alias": "आपको-वे-यहाँ-नहीं-मिलेंगे",
+        "history": [
+          "/hi/articles/you-won-t-find-those-here/"
+        ],
+        "fallback": false
       },
       "a028f656-cd41-4330-9633-2a4b4ce028e3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -115124,11 +115212,12 @@
       },
       "ae9c006d-0577-4fc9-acfa-868a4a7960f2": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "made-alive-by-the-blood",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "मसीही-जीवन",
+        "alias": "लहू-से-जीवित-किए-गए",
+        "history": [
+          "/hi/articles/made-alive-by-the-blood/"
+        ],
+        "fallback": false
       },
       "aec53018-3515-40c2-9347-8276571177cf": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -116664,11 +116753,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "संपादकीय",
+        "alias": "संपादक-की-ओर-से-17",
+        "history": [
+          "/hi/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -116910,11 +117000,12 @@
       },
       "e9f126ba-9346-4443-b985-c4042ccd5b95": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-5-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "गवाही",
+        "alias": "हमारे-पाठकों-के-अनमोल-पत्र",
+        "history": [
+          "/hi/articles/precious-letters-from-our-readers-5-2/"
+        ],
+        "fallback": false
       },
       "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -118204,19 +118295,21 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "घर-की-स्मृतियाँ",
+        "alias": "घर-का-इतिहास",
+        "history": [
+          "/hi/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "caught-by-the-word",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "गवाही",
+        "alias": "वचन-ने-मुझे-बाँध-लिया",
+        "history": [
+          "/hi/articles/caught-by-the-word/"
+        ],
+        "fallback": false
       },
       "0ca003ef-8e17-446c-b2d2-c960a97258d2": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -118237,11 +118330,12 @@
       },
       "307ef532-c67e-4056-9de6-770f1415b1cb": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-living-under-the-law",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "मसीही-जीवन",
+        "alias": "मैं-व्यवस्था-के-अधीन-जी-रहा-हूँ",
+        "history": [
+          "/hi/articles/i-am-living-under-the-law/"
+        ],
+        "fallback": false
       },
       "368fd086-cbcd-49d1-b50a-aa9c087e7f75": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -120743,11 +120837,12 @@
       },
       "082e4e7e-5c7f-4e6a-b924-c80d38900744": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-refining-of-a-burdened-and-unworthy-disciple",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kehidupan-kristen",
+        "alias": "pemurnian-seorang-murid-yang-terbebani-dan-tidak-layak",
+        "history": [
+          "/id/articles/the-refining-of-a-burdened-and-unworthy-disciple/"
+        ],
+        "fallback": false
       },
       "0862fd6d-7c62-456c-8b3f-abb513f498ce": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -121718,11 +121813,12 @@
       },
       "2bfd1dd0-1380-4ff7-a36e-5e6fed7df29a": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-cranky-self",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "puisi",
+        "alias": "diriku-yang-pemarah",
+        "history": [
+          "/id/articles/my-cranky-self/"
+        ],
+        "fallback": false
       },
       "2c1b0b8f-a276-4b44-b84d-53c0641fc121": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
@@ -122000,11 +122096,12 @@
       },
       "33bbaaa4-dcf7-4f93-83a8-12baf57017d5": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "tool-or-toy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "pengasuhan-anak",
+        "alias": "alat-atau-mainan",
+        "history": [
+          "/id/articles/tool-or-toy/"
+        ],
+        "fallback": false
       },
       "33c775e0-8571-46c9-8899-61716137ed49": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -122378,11 +122475,12 @@
       },
       "3fc29c64-2a0b-4a95-b78e-3e74faacab9d": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "are-you-dead-yet",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kehidupan-kristen",
+        "alias": "apakah-kamu-sudah-mati",
+        "history": [
+          "/id/articles/are-you-dead-yet/"
+        ],
+        "fallback": false
       },
       "3fdf7a9b-95d3-4da4-ae0a-03e44705caab": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -122960,11 +123058,12 @@
       },
       "53f0f887-3196-4d27-b314-9d7edbb37f78": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "a-letter-on-true-patriotism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "tidak-melawan-dengan-kekerasan",
+        "alias": "surat-tentang-patriotisme-sejati",
+        "history": [
+          "/id/articles/a-letter-on-true-patriotism/"
+        ],
+        "fallback": false
       },
       "54086013-0a47-42d5-a77e-ff870901bb89": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -125818,11 +125917,12 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kehidupan-kristen",
+        "alias": "piagam-hak-hak-orang-kristen",
+        "history": [
+          "/id/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -126432,11 +126532,12 @@
       },
       "c5e1985d-acff-47f5-b58e-1af70746427c": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "god-is-so-faithful",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "sudut-berkat",
+        "alias": "allah-sungguh-setia",
+        "history": [
+          "/id/articles/god-is-so-faithful/"
+        ],
+        "fallback": false
       },
       "c5edcd10-9eaa-473d-9a0d-45f0dce68aa2": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -126864,11 +126965,12 @@
       },
       "d2fe8c27-2ac0-493d-9f5c-5b295970c748": {
         "category_id": "729ef2d2-cb45-545b-b9a8-555cc7a423df",
-        "category_slug": "articles",
-        "alias": "the-matthew-road-to-the-kingdom-of-heaven",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "penyesatan",
+        "alias": "jalan-matius-menuju-kerajaan-surga",
+        "history": [
+          "/id/articles/the-matthew-road-to-the-kingdom-of-heaven/"
+        ],
+        "fallback": false
       },
       "d32c37bf-1c0d-4643-8377-dddd2a7a0820": {
         "category_id": "2929e2be-19ce-58e2-97aa-0ab40108e60a",
@@ -126966,11 +127068,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "tajuk-redaksi",
+        "alias": "koloni-mars-atau-kerajaan-allah",
+        "history": [
+          "/id/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -126990,11 +127093,12 @@
       },
       "d69509c1-b5b2-4dc2-9d57-2bba7791639b": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-snare-of-reactionism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "pembedaan-rohani",
+        "alias": "jerat-sikap-reaktif",
+        "history": [
+          "/id/articles/the-snare-of-reactionism/"
+        ],
+        "fallback": false
       },
       "d6a9dbdb-afea-45fa-b973-7c924e4cf3e8": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -128824,11 +128928,12 @@
       },
       "56d0d022-65e9-40de-b478-d7d701c03661": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-dangers-of-drama",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "urusan-gereja",
+        "alias": "bahaya-drama",
+        "history": [
+          "/id/articles/the-dangers-of-drama/"
+        ],
+        "fallback": false
       },
       "56f87e8c-a689-40cd-95b1-57f12dac367a": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -129002,11 +129107,12 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "perempuan",
+        "alias": "doa-doa-kerinduan-seorang-saudari",
+        "history": [
+          "/id/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
@@ -129043,11 +129149,12 @@
       },
       "fde2ec1d-a132-446d-a20b-c6cb645f3994": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-different-kind-of-war-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kehidupan-kristen",
+        "alias": "jenis-perang-yang-berbeda-2",
+        "history": [
+          "/id/articles/a-different-kind-of-war-2/"
+        ],
+        "fallback": false
       },
       "012aa548-e949-4010-aa9f-12c3456afa62": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -132501,11 +132608,12 @@
       },
       "33bbaaa4-dcf7-4f93-83a8-12baf57017d5": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "tool-or-toy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "educazione-dei-figli",
+        "alias": "strumento-o-giocattolo",
+        "history": [
+          "/it/articles/tool-or-toy/"
+        ],
+        "fallback": false
       },
       "33c775e0-8571-46c9-8899-61716137ed49": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -133031,11 +133139,12 @@
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "god-and-the-swearing-of-oaths",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "non-resistenza",
+        "alias": "dio-e-il-prestare-giuramenti",
+        "history": [
+          "/it/articles/god-and-the-swearing-of-oaths/"
+        ],
+        "fallback": false
       },
       "44a8fdc0-8f22-43d0-b406-fb9b47df1dc6": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -135286,11 +135395,12 @@
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "bondage-in-freedom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vita-cristiana",
+        "alias": "la-schiavitù-nella-libertà",
+        "history": [
+          "/it/articles/bondage-in-freedom/"
+        ],
+        "fallback": false
       },
       "90180fb7-c941-483c-a4e1-8d45335b1131": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -136332,11 +136442,12 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vita-cristiana",
+        "alias": "la-dichiarazione-dei-diritti-del-cristiano",
+        "history": [
+          "/it/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -137481,11 +137592,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "editoriale",
+        "alias": "la-colonia-su-marte-o-il-regno-di-dio",
+        "history": [
+          "/it/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -139282,11 +139394,12 @@
       },
       "307ef532-c67e-4056-9de6-770f1415b1cb": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-living-under-the-law",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vita-cristiana",
+        "alias": "vivo-sotto-la-legge",
+        "history": [
+          "/it/articles/i-am-living-under-the-law/"
+        ],
+        "fallback": false
       },
       "368fd086-cbcd-49d1-b50a-aa9c087e7f75": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -139355,11 +139468,12 @@
       },
       "5d827809-6784-42c9-9745-03944a506b5c": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "if-you-faced-death-right-now",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vita-cristiana",
+        "alias": "se-dovessi-affrontare-la-morte-proprio-adesso",
+        "history": [
+          "/it/articles/if-you-faced-death-right-now/"
+        ],
+        "fallback": false
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -139404,11 +139518,12 @@
       },
       "7598a2fc-0558-40c6-a62a-1d0395ac542f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-a-soldier",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vita-cristiana",
+        "alias": "sono-un-soldato",
+        "history": [
+          "/it/articles/i-am-a-soldier/"
+        ],
+        "fallback": false
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -139491,11 +139606,12 @@
       },
       "d53ed5d5-4e01-429e-b1a1-966f7137f2c4": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "hopes-and-dreams-under-his-wings",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "missioni",
+        "alias": "speranze-e-sogni-all-ombra-delle-sue-ali",
+        "history": [
+          "/it/articles/hopes-and-dreams-under-his-wings/"
+        ],
+        "fallback": false
       },
       "d5e65bbb-a0fd-4996-894a-dc47d8af844b": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -139517,11 +139633,12 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "donna",
+        "alias": "le-preghiere-ardenti-di-una-sorella",
+        "history": [
+          "/it/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
@@ -142238,11 +142355,12 @@
       },
       "1cfeb61b-6e76-4758-b426-eb273653e70f": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "choices",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "시",
+        "alias": "선택",
+        "history": [
+          "/ko/articles/choices/"
+        ],
+        "fallback": false
       },
       "1d58d8bb-729e-4936-a3b4-653b3bb89012": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -143284,11 +143402,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "그리스도인의-삶",
+        "alias": "하나님을-기쁘시게-하는-결정-내리기",
+        "history": [
+          "/ko/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -143943,11 +144062,12 @@
       },
       "53f0f887-3196-4d27-b314-9d7edbb37f78": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "a-letter-on-true-patriotism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "비폭력",
+        "alias": "참된-애국심에-관한-편지",
+        "history": [
+          "/ko/articles/a-letter-on-true-patriotism/"
+        ],
+        "fallback": false
       },
       "54086013-0a47-42d5-a77e-ff870901bb89": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -144157,11 +144277,12 @@
       },
       "5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "coca-cola-and-the-king",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "선교",
+        "alias": "코카콜라와-왕",
+        "history": [
+          "/ko/articles/coca-cola-and-the-king/"
+        ],
+        "fallback": false
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -147831,11 +147952,12 @@
       },
       "d2fe8c27-2ac0-493d-9f5c-5b295970c748": {
         "category_id": "729ef2d2-cb45-545b-b9a8-555cc7a423df",
-        "category_slug": "articles",
-        "alias": "the-matthew-road-to-the-kingdom-of-heaven",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "미혹",
+        "alias": "천국에-이르는-마태복음의-길",
+        "history": [
+          "/ko/articles/the-matthew-road-to-the-kingdom-of-heaven/"
+        ],
+        "fallback": false
       },
       "d32c37bf-1c0d-4643-8377-dddd2a7a0820": {
         "category_id": "2929e2be-19ce-58e2-97aa-0ab40108e60a",
@@ -148399,11 +148521,12 @@
       },
       "e9f126ba-9346-4443-b985-c4042ccd5b95": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-5-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "간증",
+        "alias": "독자들이-보내온-소중한-편지-2",
+        "history": [
+          "/ko/articles/precious-letters-from-our-readers-5-2/"
+        ],
+        "fallback": false
       },
       "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -149701,11 +149824,12 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "가정의-발자취",
+        "alias": "가정의-역사",
+        "history": [
+          "/ko/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
@@ -149790,11 +149914,12 @@
       },
       "56d0d022-65e9-40de-b478-d7d701c03661": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-dangers-of-drama",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "교회-이야기",
+        "alias": "연극의-위험성",
+        "history": [
+          "/ko/articles/the-dangers-of-drama/"
+        ],
+        "fallback": false
       },
       "56f87e8c-a689-40cd-95b1-57f12dac367a": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -149942,11 +150067,12 @@
       },
       "d53ed5d5-4e01-429e-b1a1-966f7137f2c4": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "hopes-and-dreams-under-his-wings",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "선교",
+        "alias": "그분의-날개-아래-품은-소망과-꿈",
+        "history": [
+          "/ko/articles/hopes-and-dreams-under-his-wings/"
+        ],
+        "fallback": false
       },
       "d5e65bbb-a0fd-4996-894a-dc47d8af844b": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -152684,11 +152810,12 @@
       },
       "1944e033-c8f0-4f00-beda-b42bfc3e8bd5": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "the-potion-in-the-bottle",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "åndelig-øvelse",
+        "alias": "drikken-i-flasken",
+        "history": [
+          "/nb/articles/the-potion-in-the-bottle/"
+        ],
+        "fallback": false
       },
       "1a7d847f-2d8f-4b0e-be52-1d9eca925865": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -153827,11 +153954,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristent-liv",
+        "alias": "å-ta-gudfryktige-beslutninger",
+        "history": [
+          "/nb/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -154033,11 +154161,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesi",
+        "alias": "det-var-en-gang-en-østers",
+        "history": [
+          "/nb/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -157327,11 +157456,12 @@
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "did-jesus-do-it-all-on-the-cross",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristent-liv",
+        "alias": "gjorde-jesus-alt-på-korset",
+        "history": [
+          "/nb/articles/did-jesus-do-it-all-on-the-cross/"
+        ],
+        "fallback": false
       },
       "b37f8111-4563-4b5b-ab9f-1f87bcd2b46a": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -158476,11 +158606,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "lederartikkel",
+        "alias": "mars-kolonien-eller-guds-rike",
+        "history": [
+          "/nb/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -160251,11 +160382,12 @@
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "caught-by-the-word",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vitnesbyrd",
+        "alias": "grepet-av-ordet",
+        "history": [
+          "/nb/articles/caught-by-the-word/"
+        ],
+        "fallback": false
       },
       "0ca003ef-8e17-446c-b2d2-c960a97258d2": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -160357,19 +160489,21 @@
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-name-is-i-am",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesi",
+        "alias": "mitt-navn-er-jeg-er",
+        "history": [
+          "/nb/articles/my-name-is-i-am/"
+        ],
+        "fallback": false
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "tape-ministry-road-team",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "lederartikkel",
+        "alias": "båndtjenestens-reiseteam",
+        "history": [
+          "/nb/articles/tape-ministry-road-team/"
+        ],
+        "fallback": false
       },
       "6c54330e-c4e3-4ce1-a4ad-e1a016caa68b": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -160485,11 +160619,12 @@
       },
       "d53ed5d5-4e01-429e-b1a1-966f7137f2c4": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "hopes-and-dreams-under-his-wings",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "misjon",
+        "alias": "håp-og-drømmer-under-hans-vinger",
+        "history": [
+          "/nb/articles/hopes-and-dreams-under-his-wings/"
+        ],
+        "fallback": false
       },
       "d5e65bbb-a0fd-4996-894a-dc47d8af844b": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
@@ -160511,19 +160646,21 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kvinner",
+        "alias": "en-søsters-inderlige-bønner",
+        "history": [
+          "/nb/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "the-world-didn-t-satisfy-me",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "velsignelseshjørnet",
+        "alias": "verden-tilfredsstilte-meg-ikke",
+        "history": [
+          "/nb/articles/the-world-didn-t-satisfy-me/"
+        ],
+        "fallback": false
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -164062,11 +164199,12 @@
       },
       "33bbaaa4-dcf7-4f93-83a8-12baf57017d5": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
-        "category_slug": "articles",
-        "alias": "tool-or-toy",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "opvoeding",
+        "alias": "gereedschap-of-speelgoed",
+        "history": [
+          "/nl/articles/tool-or-toy/"
+        ],
+        "fallback": false
       },
       "33c775e0-8571-46c9-8899-61716137ed49": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -164584,11 +164722,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poëzie",
+        "alias": "er-was-eens-een-oester",
+        "history": [
+          "/nl/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -165036,11 +165175,12 @@
       },
       "53f0f887-3196-4d27-b314-9d7edbb37f78": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "a-letter-on-true-patriotism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "weerloosheid",
+        "alias": "een-brief-over-waar-patriottisme",
+        "history": [
+          "/nl/articles/a-letter-on-true-patriotism/"
+        ],
+        "fallback": false
       },
       "54086013-0a47-42d5-a77e-ff870901bb89": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -165220,11 +165360,12 @@
       },
       "594e6de0-71ae-4367-8d81-2ae37c93b98b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "as-jesus-loved",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poëzie",
+        "alias": "zoals-jezus-liefhad",
+        "history": [
+          "/nl/articles/as-jesus-loved/"
+        ],
+        "fallback": false
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -166835,11 +166976,12 @@
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "bondage-in-freedom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelijk-leven",
+        "alias": "gebonden-in-vrijheid",
+        "history": [
+          "/nl/articles/bondage-in-freedom/"
+        ],
+        "fallback": false
       },
       "90180fb7-c941-483c-a4e1-8d45335b1131": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -169042,11 +169184,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "redactioneel",
+        "alias": "de-marskolonie-of-het-koninkrijk-van-god",
+        "history": [
+          "/nl/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -169244,11 +169387,12 @@
       },
       "de1ad3c0-8efc-4a93-a965-a92172801455": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-s-wrong-with-this-picture",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelijk-leven",
+        "alias": "wat-is-er-mis-met-deze-afbeelding",
+        "history": [
+          "/nl/articles/what-s-wrong-with-this-picture/"
+        ],
+        "fallback": false
       },
       "deabdd90-c842-4ed6-ad15-c2fa9870b099": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -169261,11 +169405,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "redactioneel",
+        "alias": "van-de-redactie-9",
+        "history": [
+          "/nl/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -170799,11 +170944,12 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "gezinsgeschiedenissen",
+        "alias": "geschiedenissen-van-gezinnen",
+        "history": [
+          "/nl/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
@@ -170914,11 +171060,12 @@
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-name-is-i-am",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poëzie",
+        "alias": "mijn-naam-is-ik-ben",
+        "history": [
+          "/nl/articles/my-name-is-i-am/"
+        ],
+        "fallback": false
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -170955,19 +171102,21 @@
       },
       "7598a2fc-0558-40c6-a62a-1d0395ac542f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-a-soldier",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "christelijk-leven",
+        "alias": "ik-ben-een-soldaat",
+        "history": [
+          "/nl/articles/i-am-a-soldier/"
+        ],
+        "fallback": false
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kerkelijke-zaken",
+        "alias": "kostbare-brieven-van-onze-lezers-14",
+        "history": [
+          "/nl/articles/precious-letters-from-our-readers-14/"
+        ],
+        "fallback": false
       },
       "8907c8c7-6949-4b6e-b023-3eb7fbd78b0d": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -171076,11 +171225,12 @@
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "the-world-didn-t-satisfy-me",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "zegenhoekje",
+        "alias": "de-wereld-gaf-me-geen-voldoening",
+        "history": [
+          "/nl/articles/the-world-didn-t-satisfy-me/"
+        ],
+        "fallback": false
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -173734,11 +173884,12 @@
       },
       "1944e033-c8f0-4f00-beda-b42bfc3e8bd5": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "the-potion-in-the-bottle",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "exercício-espiritual",
+        "alias": "a-poção-na-garrafa",
+        "history": [
+          "/pt/articles/the-potion-in-the-bottle/"
+        ],
+        "fallback": false
       },
       "1a7d847f-2d8f-4b0e-be52-1d9eca925865": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
@@ -174883,11 +175034,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristã",
+        "alias": "tomando-decisões-segundo-a-vontade-de-deus",
+        "history": [
+          "/pt/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -175091,11 +175243,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesia",
+        "alias": "era-uma-vez-uma-ostra",
+        "history": [
+          "/pt/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -175543,11 +175696,12 @@
       },
       "53f0f887-3196-4d27-b314-9d7edbb37f78": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "a-letter-on-true-patriotism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "não-resistência",
+        "alias": "uma-carta-sobre-o-verdadeiro-patriotismo",
+        "history": [
+          "/pt/articles/a-letter-on-true-patriotism/"
+        ],
+        "fallback": false
       },
       "54086013-0a47-42d5-a77e-ff870901bb89": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -177345,19 +177499,21 @@
       },
       "8feac87e-6a14-42da-adcd-19c74c2a89b6": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-law-of-kindness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "mulher",
+        "alias": "a-lei-da-bondade",
+        "history": [
+          "/pt/articles/the-law-of-kindness/"
+        ],
+        "fallback": false
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "bondage-in-freedom",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristã",
+        "alias": "escravidão-na-liberdade",
+        "history": [
+          "/pt/articles/bondage-in-freedom/"
+        ],
+        "fallback": false
       },
       "90180fb7-c941-483c-a4e1-8d45335b1131": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -177816,11 +177972,12 @@
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "you-won-t-find-those-here",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "não-resistência",
+        "alias": "você-não-vai-encontrar-isso-aqui",
+        "history": [
+          "/pt/articles/you-won-t-find-those-here/"
+        ],
+        "fallback": false
       },
       "a028f656-cd41-4330-9633-2a4b4ce028e3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -178896,11 +179053,12 @@
       },
       "c0b4ca5f-79e2-4dd2-9528-437467095383": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-blessing-or-a-curse",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristã",
+        "alias": "uma-bênção-ou-uma-maldição",
+        "history": [
+          "/pt/articles/a-blessing-or-a-curse/"
+        ],
+        "fallback": false
       },
       "c16663c4-9436-466b-bffd-dd954a5f3442": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -179559,11 +179717,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "editorial",
+        "alias": "a-colônia-em-marte-ou-o-reino-de-deus",
+        "history": [
+          "/pt/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -179761,11 +179920,12 @@
       },
       "de1ad3c0-8efc-4a93-a965-a92172801455": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-s-wrong-with-this-picture",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "vida-cristã",
+        "alias": "o-que-há-de-errado-com-esta-imagem",
+        "history": [
+          "/pt/articles/what-s-wrong-with-this-picture/"
+        ],
+        "fallback": false
       },
       "deabdd90-c842-4ed6-ad15-c2fa9870b099": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -181316,11 +181476,12 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "histórias-do-lar",
+        "alias": "histórias-do-lar",
+        "history": [
+          "/pt/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
@@ -181430,11 +181591,12 @@
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-name-is-i-am",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesia",
+        "alias": "meu-nome-é-eu-sou",
+        "history": [
+          "/pt/articles/my-name-is-i-am/"
+        ],
+        "fallback": false
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -181600,11 +181762,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "exercício-espiritual",
+        "alias": "crescendo-em-gratidão",
+        "history": [
+          "/pt/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -183721,11 +183884,12 @@
       },
       "082e4e7e-5c7f-4e6a-b924-c80d38900744": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-refining-of-a-burdened-and-unworthy-disciple",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "очищение-обременённого-и-недостойного-ученика",
+        "history": [
+          "/ru/articles/the-refining-of-a-burdened-and-unworthy-disciple/"
+        ],
+        "fallback": false
       },
       "0862fd6d-7c62-456c-8b3f-abb513f498ce": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -184701,11 +184865,12 @@
       },
       "2bfd1dd0-1380-4ff7-a36e-5e6fed7df29a": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-cranky-self",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "поэзия",
+        "alias": "моя-ворчливая-сторона",
+        "history": [
+          "/ru/articles/my-cranky-self/"
+        ],
+        "fallback": false
       },
       "2c1b0b8f-a276-4b44-b84d-53c0641fc121": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
@@ -185952,11 +186117,12 @@
       },
       "53f0f887-3196-4d27-b314-9d7edbb37f78": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "a-letter-on-true-patriotism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "непротивление",
+        "alias": "письмо-об-истинном-патриотизме",
+        "history": [
+          "/ru/articles/a-letter-on-true-patriotism/"
+        ],
+        "fallback": false
       },
       "54086013-0a47-42d5-a77e-ff870901bb89": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -186168,11 +186334,12 @@
       },
       "5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "coca-cola-and-the-king",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "миссионерство",
+        "alias": "coca-cola-и-король",
+        "history": [
+          "/ru/articles/coca-cola-and-the-king/"
+        ],
+        "fallback": false
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -187882,11 +188049,12 @@
       },
       "928398a6-8e23-4cd3-8069-33a9cfd68f23": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-godly-woman",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "женщина",
+        "alias": "благочестивая-женщина",
+        "history": [
+          "/ru/articles/a-godly-woman/"
+        ],
+        "fallback": false
       },
       "92c60bf3-4ec7-49de-8315-4ec25b5d89ea": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -188798,11 +188966,12 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "билль-о-правах-христианина",
+        "history": [
+          "/ru/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -189979,11 +190148,12 @@
       },
       "d69509c1-b5b2-4dc2-9d57-2bba7791639b": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-snare-of-reactionism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "духовное-различение",
+        "alias": "ловушка-реакционизма",
+        "history": [
+          "/ru/articles/the-snare-of-reactionism/"
+        ],
+        "fallback": false
       },
       "d6a9dbdb-afea-45fa-b973-7c924e4cf3e8": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -191879,19 +192049,21 @@
       },
       "7598a2fc-0558-40c6-a62a-1d0395ac542f": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "i-am-a-soldier",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "я-солдат",
+        "history": [
+          "/ru/articles/i-am-a-soldier/"
+        ],
+        "fallback": false
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "церковные-вопросы",
+        "alias": "драгоценные-письма-наших-читателей-11",
+        "history": [
+          "/ru/articles/precious-letters-from-our-readers-14/"
+        ],
+        "fallback": false
       },
       "8907c8c7-6949-4b6e-b023-3eb7fbd78b0d": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -192031,11 +192203,12 @@
       },
       "fde2ec1d-a132-446d-a20b-c6cb645f3994": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-different-kind-of-war-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "христианская-жизнь",
+        "alias": "иной-род-войны",
+        "history": [
+          "/ru/articles/a-different-kind-of-war-2/"
+        ],
+        "fallback": false
       },
       "012aa548-e949-4010-aa9f-12c3456afa62": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -194059,11 +194232,12 @@
       },
       "082e4e7e-5c7f-4e6a-b924-c80d38900744": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-refining-of-a-burdened-and-unworthy-disciple",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristet-liv",
+        "alias": "en-tyngdbelastad-och-ovärdig-lärjunge-luttras",
+        "history": [
+          "/sv/articles/the-refining-of-a-burdened-and-unworthy-disciple/"
+        ],
+        "fallback": false
       },
       "0862fd6d-7c62-456c-8b3f-abb513f498ce": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -195652,11 +195826,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristet-liv",
+        "alias": "att-fatta-gudfruktiga-beslut",
+        "history": [
+          "/sv/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -195859,11 +196034,12 @@
       },
       "436c4216-73af-44ee-b363-dac6656bdd1b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "there-once-was-an-oyster",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesi",
+        "alias": "det-var-en-gång-ett-ostron",
+        "history": [
+          "/sv/articles/there-once-was-an-oyster/"
+        ],
+        "fallback": false
       },
       "449a7206-f838-4c18-b6f3-813adb2cb9ae": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -197086,11 +197262,12 @@
       },
       "6fe6456f-cc06-4a20-af0b-efaf0033942c": {
         "category_id": "dda0cbb3-457a-5412-a60f-abb389b827e0",
-        "category_slug": "articles",
-        "alias": "the-personal-experience-of-the-soul-winner",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "väckelse",
+        "alias": "själavinnarens-personliga-erfarenhet",
+        "history": [
+          "/sv/articles/the-personal-experience-of-the-soul-winner/"
+        ],
+        "fallback": false
       },
       "7065efe5-66f5-44c1-bf03-3f88d5ad2c74": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -197894,11 +198071,12 @@
       },
       "894895bc-1b0b-4f33-a9b9-b7242c114387": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "guilty",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "poesi",
+        "alias": "skyldig",
+        "history": [
+          "/sv/articles/guilty/"
+        ],
+        "fallback": false
       },
       "89ef3498-640e-4f99-b08c-08d08c62c3e8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -198238,11 +198416,12 @@
       },
       "928398a6-8e23-4cd3-8069-33a9cfd68f23": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-godly-woman",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kvinnor",
+        "alias": "en-gudfruktig-kvinna",
+        "history": [
+          "/sv/articles/a-godly-woman/"
+        ],
+        "fallback": false
       },
       "92c60bf3-4ec7-49de-8315-4ec25b5d89ea": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
@@ -199164,11 +199343,12 @@
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "did-jesus-do-it-all-on-the-cross",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kristet-liv",
+        "alias": "gjorde-jesus-allt-på-korset",
+        "history": [
+          "/sv/articles/did-jesus-do-it-all-on-the-cross/"
+        ],
+        "fallback": false
       },
       "b37f8111-4563-4b5b-ab9f-1f87bcd2b46a": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -200322,11 +200502,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ledare",
+        "alias": "marskolonin-eller-guds-rike",
+        "history": [
+          "/sv/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -200346,11 +200527,12 @@
       },
       "d69509c1-b5b2-4dc2-9d57-2bba7791639b": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-snare-of-reactionism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "urskiljning",
+        "alias": "reaktionismens-snara",
+        "history": [
+          "/sv/articles/the-snare-of-reactionism/"
+        ],
+        "fallback": false
       },
       "d6a9dbdb-afea-45fa-b973-7c924e4cf3e8": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -200541,11 +200723,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ledare",
+        "alias": "från-redaktören-20",
+        "history": [
+          "/sv/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -202368,11 +202551,12 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kvinnor",
+        "alias": "en-systers-innerliga-böner",
+        "history": [
+          "/sv/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
@@ -206810,11 +206994,12 @@
       },
       "5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "coca-cola-and-the-king",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "umisheni",
+        "alias": "coca-cola-na-mfalme",
+        "history": [
+          "/sw/articles/coca-cola-and-the-king/"
+        ],
+        "fallback": false
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -208868,11 +209053,12 @@
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "you-won-t-find-those-here",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kutolipiza-kisasi",
+        "alias": "hutazipata-hizo-hapa",
+        "history": [
+          "/sw/articles/you-won-t-find-those-here/"
+        ],
+        "fallback": false
       },
       "a028f656-cd41-4330-9633-2a4b4ce028e3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -209849,11 +210035,12 @@
       },
       "be0fa2a0-cbfc-4cf8-9c12-1f06e3f75e04": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-servant-s-role",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "wanawake",
+        "alias": "wajibu-wa-mtumishi",
+        "history": [
+          "/sw/articles/a-servant-s-role/"
+        ],
+        "fallback": false
       },
       "bece3e18-bd02-4763-ac9d-80aecaacc3c9": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -210629,11 +210816,12 @@
       },
       "d64d4376-6bd8-4660-9dfb-1989a92a642f": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "the-mars-colony-or-the-kingdom-of-god",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "tahariri",
+        "alias": "koloni-la-mirihi-au-ufalme-wa-mungu",
+        "history": [
+          "/sw/articles/the-mars-colony-or-the-kingdom-of-god/"
+        ],
+        "fallback": false
       },
       "d65a26eb-df2a-4ae5-8dbf-425d54a76418": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -210736,11 +210924,12 @@
       },
       "d99bad0b-419b-4758-974f-3dfd642a1e2f": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "face-the-battle-singing",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "mazoezi-ya-kiroho",
+        "alias": "kabiliana-na-vita-huku-ukiimba",
+        "history": [
+          "/sw/articles/face-the-battle-singing/"
+        ],
+        "fallback": false
       },
       "d9e8d6f2-78d6-4225-928b-48cd3b6074fd": {
         "category_id": "976a7e08-e662-50b6-a13d-c787f72c7666",
@@ -210848,11 +211037,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "tahariri",
+        "alias": "kutoka-kwa-mhariri-19",
+        "history": [
+          "/sw/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -212402,19 +212592,21 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "historia-za-nyumbani",
+        "alias": "historia-za-nyumba",
+        "history": [
+          "/sw/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "caught-by-the-word",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ushuhuda",
+        "alias": "kushikwa-na-neno",
+        "history": [
+          "/sw/articles/caught-by-the-word/"
+        ],
+        "fallback": false
       },
       "0ca003ef-8e17-446c-b2d2-c960a97258d2": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
@@ -212516,11 +212708,12 @@
       },
       "69583771-9cc5-4b3e-aff1-e6c5968f7f50": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-name-is-i-am",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "ushairi",
+        "alias": "jina-langu-ni-mimi-niko",
+        "history": [
+          "/sw/articles/my-name-is-i-am/"
+        ],
+        "fallback": false
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -212678,11 +212871,12 @@
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
-        "category_slug": "articles",
-        "alias": "the-world-didn-t-satisfy-me",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "kona-ya-baraka",
+        "alias": "ulimwengu-haukuniridhisha",
+        "history": [
+          "/sw/articles/the-world-didn-t-satisfy-me/"
+        ],
+        "fallback": false
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
@@ -216400,11 +216594,12 @@
       },
       "3c9c7a4c-bac3-4a87-a871-b9573b711e40": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "making-godly-decisions",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "خدا-پرست-فیصلے-کرنا",
+        "history": [
+          "/ur/articles/making-godly-decisions/"
+        ],
+        "fallback": false
       },
       "3d6f4ab9-ef64-4028-aa3c-d51f3d03a04b": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -217264,11 +217459,12 @@
       },
       "5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "coca-cola-and-the-king",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مشن",
+        "alias": "کوکا-کولا-اور-بادشاہ",
+        "history": [
+          "/ur/articles/coca-cola-and-the-king/"
+        ],
+        "fallback": false
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -218637,11 +218833,12 @@
       },
       "894895bc-1b0b-4f33-a9b9-b7242c114387": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "guilty",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "شاعری",
+        "alias": "مجرم",
+        "history": [
+          "/ur/articles/guilty/"
+        ],
+        "fallback": false
       },
       "89ef3498-640e-4f99-b08c-08d08c62c3e8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -218844,11 +219041,12 @@
       },
       "8feac87e-6a14-42da-adcd-19c74c2a89b6": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-law-of-kindness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "خواتین",
+        "alias": "مہربانی-کا-قانون",
+        "history": [
+          "/ur/articles/the-law-of-kindness/"
+        ],
+        "fallback": false
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -219324,11 +219522,12 @@
       },
       "9eeae65c-9e43-4059-aea3-dc57633a3e8d": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
-        "category_slug": "articles",
-        "alias": "you-won-t-find-those-here",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "عدمِ-تشدد",
+        "alias": "آپ-کو-وہ-چیزیں-یہاں-نہیں-ملیں-گی",
+        "history": [
+          "/ur/articles/you-won-t-find-those-here/"
+        ],
+        "fallback": false
       },
       "a028f656-cd41-4330-9633-2a4b4ce028e3": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -219907,11 +220106,12 @@
       },
       "b30729af-eb81-4460-ac31-f6f917fe2dc8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "the-christian-s-bill-of-rights",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "مسیحیوں-کا-حقوق-نامہ",
+        "history": [
+          "/ur/articles/the-christian-s-bill-of-rights/"
+        ],
+        "fallback": false
       },
       "b32a49a3-8f33-48e6-ab28-126e11b4cfbe": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -220280,11 +220480,12 @@
       },
       "be0fa2a0-cbfc-4cf8-9c12-1f06e3f75e04": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "a-servant-s-role",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "خواتین",
+        "alias": "ایک-خادم-کا-کردار",
+        "history": [
+          "/ur/articles/a-servant-s-role/"
+        ],
+        "fallback": false
       },
       "bece3e18-bd02-4763-ac9d-80aecaacc3c9": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -220390,11 +220591,12 @@
       },
       "c0b4ca5f-79e2-4dd2-9528-437467095383": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "a-blessing-or-a-curse",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "مسیحی-زندگی",
+        "alias": "برکت-یا-لعنت",
+        "history": [
+          "/ur/articles/a-blessing-or-a-curse/"
+        ],
+        "fallback": false
       },
       "c16663c4-9436-466b-bffd-dd954a5f3442": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
@@ -221081,11 +221283,12 @@
       },
       "d69509c1-b5b2-4dc2-9d57-2bba7791639b": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-snare-of-reactionism",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "امتیاز",
+        "alias": "ردِعمل-کے-رجحان-کا-پھندا",
+        "history": [
+          "/ur/articles/the-snare-of-reactionism/"
+        ],
+        "fallback": false
       },
       "d6a9dbdb-afea-45fa-b973-7c924e4cf3e8": {
         "category_id": "0648d4df-242a-5815-8d22-08b555d1b542",
@@ -221282,11 +221485,12 @@
       },
       "dee169a7-ef99-43fe-a45f-72e02184a475": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "from-the-editor-28",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "اداریہ",
+        "alias": "مدیر-کی-جانب-سے-14",
+        "history": [
+          "/ur/articles/from-the-editor-28/"
+        ],
+        "fallback": false
       },
       "df617a56-01b8-4099-bbcd-137a08cbfb95": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -221522,11 +221726,12 @@
       },
       "e9f126ba-9346-4443-b985-c4042ccd5b95": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-5-2",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "گواہی",
+        "alias": "ہمارے-قارئین-کے-قیمتی-خطوط-3",
+        "history": [
+          "/ur/articles/precious-letters-from-our-readers-5-2/"
+        ],
+        "fallback": false
       },
       "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -222950,11 +223155,12 @@
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "tape-ministry-road-team",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "اداریہ",
+        "alias": "ٹیپ-منسٹری-کی-روڈ-ٹیم",
+        "history": [
+          "/ur/articles/tape-ministry-road-team/"
+        ],
+        "fallback": false
       },
       "6c54330e-c4e3-4ce1-a4ad-e1a016caa68b": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -222990,11 +223196,12 @@
       },
       "868090cf-a78d-4dee-b495-fae65e5b30e6": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "precious-letters-from-our-readers-14",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "کلیسیائی-امور",
+        "alias": "ہمارے-قارئین-کے-قیمتی-خطوط-13",
+        "history": [
+          "/ur/articles/precious-letters-from-our-readers-14/"
+        ],
+        "fallback": false
       },
       "8907c8c7-6949-4b6e-b023-3eb7fbd78b0d": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -223111,11 +223318,12 @@
       },
       "e32f63e4-1228-4a9c-9af1-8207097ca4b9": {
         "category_id": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
-        "category_slug": "articles",
-        "alias": "growing-in-gratitude",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "روحانی-مشق",
+        "alias": "شکرگزاری-میں-بڑھنا",
+        "history": [
+          "/ur/articles/growing-in-gratitude/"
+        ],
+        "fallback": false
       },
       "f28f6204-a98e-4786-8190-834b58aabadb": {
         "category_id": "ef4f5581-8e5a-5cf6-933e-ac68e8b55839",
@@ -225813,11 +226021,12 @@
       },
       "22957e4c-ccce-4a76-b982-60e61ec6b998": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "nero-life-of-an-emperor",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "家园往事",
+        "alias": "尼禄-一位皇帝的一生",
+        "history": [
+          "/zh-Hans/articles/nero-life-of-an-emperor/"
+        ],
+        "fallback": false
       },
       "22aeddf9-1c5e-42b7-a70e-4521362293c4": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
@@ -226102,11 +226311,12 @@
       },
       "2bfd1dd0-1380-4ff7-a36e-5e6fed7df29a": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "my-cranky-self",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "诗歌",
+        "alias": "暴躁的我",
+        "history": [
+          "/zh-Hans/articles/my-cranky-self/"
+        ],
+        "fallback": false
       },
       "2c1b0b8f-a276-4b44-b84d-53c0641fc121": {
         "category_id": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
@@ -227081,11 +227291,12 @@
       },
       "4ac0b49f-ab0e-4c97-a96c-a9a7765ad7d4": {
         "category_id": "58468dbc-a7ad-56bc-aa5f-12bdbbed4e61",
-        "category_slug": "articles",
-        "alias": "the-ordination-of-women-and-integrity-with-history",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "教会事务",
+        "alias": "妇女按立与对历史的诚信",
+        "history": [
+          "/zh-Hans/articles/the-ordination-of-women-and-integrity-with-history/"
+        ],
+        "fallback": false
       },
       "4bc19d23-f52d-49ce-83ae-225a547dc0b5": {
         "category_id": "44a970cf-d23c-5e24-a196-0b08595d01ba",
@@ -227551,11 +227762,12 @@
       },
       "594e6de0-71ae-4367-8d81-2ae37c93b98b": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "as-jesus-loved",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "诗歌",
+        "alias": "像耶稣那样去爱",
+        "history": [
+          "/zh-Hans/articles/as-jesus-loved/"
+        ],
+        "fallback": false
       },
       "598a388a-7ddf-451e-95a5-626e530d27e5": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -227585,11 +227797,12 @@
       },
       "5a09fdc4-fb9e-4bdb-9501-bd4d5dfb1b5e": {
         "category_id": "11f3b229-ad6c-5d69-b529-82d977f8d000",
-        "category_slug": "articles",
-        "alias": "coca-cola-and-the-king",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "宣教",
+        "alias": "可口可乐与国王",
+        "history": [
+          "/zh-Hans/articles/coca-cola-and-the-king/"
+        ],
+        "fallback": false
       },
       "5a87c21f-cce9-4033-8a43-5458311bc7f0": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -228965,11 +229178,12 @@
       },
       "894895bc-1b0b-4f33-a9b9-b7242c114387": {
         "category_id": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
-        "category_slug": "articles",
-        "alias": "guilty",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "诗歌",
+        "alias": "有罪",
+        "history": [
+          "/zh-Hans/articles/guilty/"
+        ],
+        "fallback": false
       },
       "89ef3498-640e-4f99-b08c-08d08c62c3e8": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -229169,11 +229383,12 @@
       },
       "8feac87e-6a14-42da-adcd-19c74c2a89b6": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-law-of-kindness",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "姊妹",
+        "alias": "仁慈的法则",
+        "history": [
+          "/zh-Hans/articles/the-law-of-kindness/"
+        ],
+        "fallback": false
       },
       "90100e26-9fe9-40a7-bfed-8a44154b0d27": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -230064,11 +230279,12 @@
       },
       "ae9c006d-0577-4fc9-acfa-868a4a7960f2": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "made-alive-by-the-blood",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "基督徒生活",
+        "alias": "因血得以活过来",
+        "history": [
+          "/zh-Hans/articles/made-alive-by-the-blood/"
+        ],
+        "fallback": false
       },
       "aec53018-3515-40c2-9347-8276571177cf": {
         "category_id": "69c79b4c-4584-59d0-8d07-a27005d6f940",
@@ -230641,11 +230857,12 @@
       },
       "bf2c6f52-5ca0-4cf1-b939-427d14230922": {
         "category_id": "cb0c6e89-5a7b-5693-b6b6-0b47f5e46408",
-        "category_slug": "articles",
-        "alias": "the-romans-road-without-detours-bypasses-and-dead-end-streets",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "分辨",
+        "alias": "没有绕行道-岔路和死胡同的-罗马书之路",
+        "history": [
+          "/zh-Hans/articles/the-romans-road-without-detours-bypasses-and-dead-end-streets/"
+        ],
+        "fallback": false
       },
       "bf3fe140-80b2-4120-841d-f5e87a2f4a04": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -231589,11 +231806,12 @@
       },
       "de1ad3c0-8efc-4a93-a965-a92172801455": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
-        "category_slug": "articles",
-        "alias": "what-s-wrong-with-this-picture",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "基督徒生活",
+        "alias": "这幅图错在哪里",
+        "history": [
+          "/zh-Hans/articles/what-s-wrong-with-this-picture/"
+        ],
+        "fallback": false
       },
       "deabdd90-c842-4ed6-ad15-c2fa9870b099": {
         "category_id": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
@@ -233144,11 +233362,12 @@
       },
       "0bf1b51d-876c-4dea-b470-2be1ea1bfbe3": {
         "category_id": "9514e8ea-e431-5806-a5f3-0953a922c074",
-        "category_slug": "articles",
-        "alias": "home-histories",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "家园往事",
+        "alias": "家园史",
+        "history": [
+          "/zh-Hans/articles/home-histories/"
+        ],
+        "fallback": false
       },
       "0c60bcb6-1921-4744-9f4b-5f4128b27e9e": {
         "category_id": "14be14fb-c6ac-5ea1-bfb5-f899109c5ca9",
@@ -233265,11 +233484,12 @@
       },
       "6af6714c-d807-49da-b0fd-d0ee20c37915": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
-        "category_slug": "articles",
-        "alias": "tape-ministry-road-team",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "编者的话",
+        "alias": "磁带事工巡回团队",
+        "history": [
+          "/zh-Hans/articles/tape-ministry-road-team/"
+        ],
+        "fallback": false
       },
       "6c54330e-c4e3-4ce1-a4ad-e1a016caa68b": {
         "category_id": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
@@ -233410,11 +233630,12 @@
       },
       "e082db11-12b2-4198-be95-1fa751c3cbff": {
         "category_id": "917c7782-d876-59a2-9959-e33a50d14cca",
-        "category_slug": "articles",
-        "alias": "the-longing-prayers-of-a-sister",
-        "history": [],
-        "fallback": false,
-        "placeholder": true
+        "category_slug": "姊妹",
+        "alias": "一位姊妹恳切的祷告",
+        "history": [
+          "/zh-Hans/articles/the-longing-prayers-of-a-sister/"
+        ],
+        "fallback": false
       },
       "e284aecb-ae49-4104-8a5c-065b053dda57": {
         "category_id": "1c75ca28-4f99-5339-b594-085359f81d18",
